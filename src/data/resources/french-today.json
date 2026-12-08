@@ -1,0 +1,48 @@
+{
+  "id": "french-today",
+  "order": 63,
+  "name": "French Today",
+  "purpose": "Hear how written French sounds in real conversation",
+  "description": "An audio-based French method combining pronunciation work, a bilingual story, explanations in English, and exercises. It focuses on the gap between formal textbook language and French used in everyday life.",
+  "audience": "English-speaking learners who want audio and a longer story to study together.",
+  "tryThis": "Listen to a sample passage, read its support text, then repeat a few everyday expressions.",
+  "accessNotes": [
+    "The main audiobooks are paid, with samples and public lessons available separately. Check device and app requirements."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "reading",
+    "pronunciation",
+    "shadowing",
+    "grammar"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading",
+    "app"
+  ],
+  "tags": [
+    "French",
+    "Course",
+    "Reading"
+  ],
+  "url": "https://www.frenchtoday.com/",
+  "domain": "frenchtoday.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-french-today.jpg",
+  "imageAlt": "French Today official page screenshot",
+  "search": "French Today https://www.frenchtoday.com/ Hear how written French sounds in real conversation An audio-based French method combining pronunciation work, a bilingual story, explanations in English, and exercises. It focuses on the gap between formal textbook language and French used in everyday life. English-speaking learners who want audio and a longer story to study together. Listen to a sample passage, read its support text, then repeat a few everyday expressions. listening reading pronunciation shadowing grammar website course reading app 法语 法文 听力 阅读 发音 跟读 影子跟读 语法 阅读 应用 软件",
+  "listing": "editorial"
+}

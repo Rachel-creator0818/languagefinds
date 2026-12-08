@@ -1,0 +1,17 @@
+{
+  "name": "language-finds",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.6.0",
+    "@fontsource/instrument-sans": "^5.2.8",
+    "@fontsource/literata": "^5.2.8",
+    "astro": "^5.16.0",
+    "rehype-raw": "^7.0.0"
+  }
+}

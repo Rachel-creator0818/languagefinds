@@ -1,0 +1,45 @@
+{
+  "id": "easy-spanish",
+  "order": 102,
+  "name": "Easy Spanish",
+  "purpose": "Hear Spanish in real conversations",
+  "description": "Spanish-learning videos and podcast conversations connecting language with everyday life. Follow the official links to choose video or audio practice.",
+  "audience": "Learners who want a variety of real voices and topics.",
+  "tryThis": "Choose one short exchange, check its meaning, and practise the phrasing aloud.",
+  "accessNotes": [
+    "Free episodes and member study materials have different access conditions."
+  ],
+  "cost": "free",
+  "costLabel": "Free videos + membership extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "es"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "speaking",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast"
+  ],
+  "tags": [
+    "Spanish",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://www.easy-spanish.org/",
+  "domain": "easy-spanish.org",
+  "captured": "Official page · notices visible",
+  "image": "/media/uploads/2026/10/lf-directory-easy-spanish.jpg",
+  "imageAlt": "Easy Spanish official page screenshot",
+  "search": "Easy Spanish Spanish-learning videos and podcast conversations connecting language with everyday life. Follow the official links to choose video or audio practice. 西班牙语街访、视频和播客 Hear Spanish in real conversations listening speaking shadowing website youtube podcast Learners who want a variety of real voices and topics. Choose one short exchange, check its meaning, and practise the phrasing aloud.",
+  "listing": "editorial"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "write-improve",
+  "order": 77,
+  "name": "Write & Improve",
+  "purpose": "Revise English writing with feedback",
+  "description": "Cambridge’s writing practice tool gives feedback on submitted English and a result linked to CEFR. Rewrite the same piece to work on the areas highlighted.",
+  "audience": "English learners who want a cycle of writing, feedback, and revision.",
+  "tryThis": "Pick one task, write a first draft, then revise it before starting another task.",
+  "accessNotes": [
+    "The free learner tool can be used without registration; a profile saves work. Teacher and organisational products are separate."
+  ],
+  "cost": "public",
+  "costLabel": "Free learner tool",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "writing",
+    "grammar"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "English",
+    "Writing"
+  ],
+  "url": "https://writeandimprove.com/",
+  "domain": "writeandimprove.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-write-improve.jpg",
+  "imageAlt": "Write & Improve official page screenshot",
+  "search": "Write & Improve Cambridge’s writing practice tool gives feedback on submitted English and a result linked to CEFR. Rewrite the same piece to work on the areas highlighted. 剑桥英语写作练习与自动反馈 Revise English writing with feedback writing grammar website English learners who want a cycle of writing, feedback, and revision. Pick one task, write a first draft, then revise it before starting another task.",
+  "listing": "editorial"
+}

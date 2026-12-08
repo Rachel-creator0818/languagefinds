@@ -1,0 +1,44 @@
+{
+  "id": "japanese-ammo",
+  "order": 95,
+  "name": "Japanese Ammo with Misa",
+  "purpose": "Japanese grammar explained through examples",
+  "description": "Misa’s Japanese lessons explore grammar, expressions, and how people phrase things in real situations. The site provides a route into her video teaching library.",
+  "audience": "Learners who want detailed explanations alongside conversational examples.",
+  "tryThis": "Choose one expression from a lesson and write your own short dialogue using it.",
+  "accessNotes": [
+    "Public videos and any paid support materials should be checked separately."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "listening",
+    "speaking",
+    "courses"
+  ],
+  "formats": [
+    "website",
+    "youtube"
+  ],
+  "tags": [
+    "Japanese",
+    "YouTube"
+  ],
+  "url": "https://www.japaneseammo.com/",
+  "domain": "japaneseammo.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-japanese-ammo.jpg",
+  "imageAlt": "Japanese Ammo with Misa official page screenshot",
+  "search": "Japanese Ammo with Misa Misa’s Japanese lessons explore grammar, expressions, and how people phrase things in real situations. The site provides a route into her video teaching library. Misa日语语法、表达和油管教学 Japanese grammar explained through examples grammar listening speaking courses website youtube Learners who want detailed explanations alongside conversational examples. Choose one expression from a lesson and write your own short dialogue using it.",
+  "listing": "editorial"
+}

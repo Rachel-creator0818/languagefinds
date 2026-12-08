@@ -1,0 +1,47 @@
+{
+  "id": "irodori",
+  "order": 7,
+  "name": "Irodori: Japanese for Life in Japan",
+  "purpose": "Learn Japanese for everyday life in Japan",
+  "description": "Japan Foundation materials organized around practical communication, with Starter, Elementary, and Pre-Intermediate books. The site provides textbook resources and an entry to the related online course.",
+  "audience": "Learners preparing for daily life, work, and local interactions in Japan.",
+  "tryThis": "Pick one everyday task, study its model conversation, and adapt it to your own situation.",
+  "accessNotes": [
+    "Textbook resources and the linked online course are separate services. Check the access instructions for each."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "courses",
+    "listening",
+    "reading",
+    "speaking",
+    "grammar"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "Japanese",
+    "Course",
+    "Reading"
+  ],
+  "url": "https://www.irodori.jpf.go.jp/en/",
+  "domain": "irodori.jpf.go.jp",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-irodori.jpg",
+  "imageAlt": "Irodori: Japanese for Life in Japan official page screenshot",
+  "search": "Irodori: Japanese for Life in Japan https://www.irodori.jpf.go.jp/en/ Learn Japanese for everyday life in Japan Japan Foundation materials organized around practical communication, with Starter, Elementary, and Pre-Intermediate books. The site provides textbook resources and an entry to the related online course. Learners preparing for daily life, work, and local interactions in Japan. Pick one everyday task, study its model conversation, and adapt it to your own situation. courses listening reading speaking grammar website course reading 日语 日本語 课程 听力 阅读 口语 语法 阅读",
+  "listing": "editorial"
+}

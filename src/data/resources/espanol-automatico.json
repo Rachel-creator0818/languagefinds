@@ -1,0 +1,47 @@
+{
+  "id": "espanol-automatico",
+  "order": 35,
+  "name": "Español Automático",
+  "purpose": "Practise responding in Spanish more readily",
+  "description": "A Spanish learning site focused on understanding conversations and speaking with less hesitation. Its programs emphasize useful structures and expressions, while the linked podcast and videos provide more listening material.",
+  "audience": "Learners who understand some Spanish but still pause to translate.",
+  "tryThis": "Choose a short extract and answer a question about it aloud before replaying it.",
+  "accessNotes": [
+    "Free guides or classes can require registration. Paid programs and publicly available podcast content have different conditions."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "es"
+  ],
+  "uiLanguages": [
+    "es"
+  ],
+  "categories": [
+    "listening",
+    "speaking",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast",
+    "course"
+  ],
+  "tags": [
+    "Spanish",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://www.espanolautomatico.com/",
+  "domain": "espanolautomatico.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-espanol-automatico.jpg",
+  "imageAlt": "Español Automático official page screenshot",
+  "search": "Español Automático https://www.espanolautomatico.com/ Practise responding in Spanish more readily A Spanish learning site focused on understanding conversations and speaking with less hesitation. Its programs emphasize useful structures and expressions, while the linked podcast and videos provide more listening material. Learners who understand some Spanish but still pause to translate. Choose a short extract and answer a question about it aloud before replaying it. listening speaking vocabulary shadowing website youtube podcast course 西语 西班牙语 听力 口语 词汇 单词 跟读 影子跟读 油管 频道 视频 播客 音频",
+  "listing": "editorial"
+}

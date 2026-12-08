@@ -1,0 +1,152 @@
+---
+import Base from "../layouts/Base.astro";
+import { homePage, resourceById, resources } from "../lib/content";
+import { splitCount, withBase } from "../lib/paths";
+
+const home = homePage;
+const heroSource = home.heroLines.join(" ");
+const heroParts = heroSource.includes(". ") ? heroSource.split(". ") : [heroSource];
+const heroLead = heroParts[0].endsWith(".") ? heroParts[0] : `${heroParts[0]}.`;
+const heroRest = heroParts.slice(1).join(". ");
+const leads = home.featured.slice(0, 3);
+const compact = home.featured.slice(3);
+---
+
+<Base title="Home - Language Finds" description={home.description}>
+  <section class="hero shell">
+    <p class="kicker">Language Finds</p>
+    <h1>{heroLead}{heroRest && <em>{heroRest}</em>}</h1>
+    <p class="lede">{home.lede}</p>
+    <form class="search-form" action={withBase("/resources/")} method="get">
+      <input type="search" name="q" placeholder={home.searchPlaceholder} aria-label={home.searchPlaceholder} />
+      <button type="submit">Search</button>
+    </form>
+    <p class="search-note">
+      <a href={withBase("/resources/")}>{resources.length} resources in the complete directory</a>. Start with one that fits your routine.
+    </p>
+  </section>
+
+  <section class="section shell" id="languages">
+    <div class="section-head">
+      <div>
+        <h2>{home.languagesHeading}</h2>
+        <p class="section-copy">{home.languagesLede}</p>
+      </div>
+    </div>
+    <div class="language-grid">
+      {home.languages.map((language) => (
+        <a class="language-card" href={withBase(language.href)}>
+          <strong>{language.name}</strong>
+          {language.endonym !== language.name && <span class="endonym">{language.endonym}</span>}
+          <span>{language.count} resources</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section shell">
+    <div class="task-layout">
+      <div>
+        <h2>{home.practiceHeading}</h2>
+        <p class="section-copy">{home.practiceLede}</p>
+        <div class="chip-row" style="margin-top:1rem">
+          {home.practiceExtra.map((link) => <a class="chip" href={withBase(link.href)}>{link.label}</a>)}
+        </div>
+      </div>
+      <ul class="task-list">
+        {home.practiceTasks.map((task) => {
+          const parts = splitCount(task.label);
+          return (
+            <li>
+              <a href={withBase(task.href)}>
+                <span>{parts.label}</span>
+                {parts.count && <span class="count">{parts.count}</span>}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section shell" id="picks">
+    <div class="section-head">
+      <h2>{home.featuredHeading}</h2>
+      <a href={withBase(home.featuredHref)}>{home.featuredLinkLabel}</a>
+    </div>
+    <p class="section-copy">{home.featuredNote}</p>
+    <div class="featured-lead">
+      {leads.map((id, index) => {
+        const resource = resourceById(id);
+        if (!resource) return null;
+        return (
+          <article class:list={["pick", index % 2 === 1 && "reverse"]}>
+            <figure class="shot">
+              <img src={withBase(resource.image)} alt={resource.imageAlt} />
+              <figcaption><span>{resource.domain}</span><span>{resource.captured}</span></figcaption>
+            </figure>
+            <div class="pick-copy">
+              <h3>{resource.name}</h3>
+              <p class="purpose">{resource.purpose}</p>
+              <p>{resource.description}</p>
+              {resource.tryThis && <p><strong>Try this:</strong> {resource.tryThis}</p>}
+              <div class="actions">
+                <a href={resource.url} rel="noopener noreferrer" target="_blank">Visit website</a>
+                <a href={withBase(`/resources/#resource-${resource.id}`)}>Study tips & access</a>
+              </div>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+    <div class="card-grid compact-grid">
+      {compact.map((id) => {
+        const resource = resourceById(id);
+        if (!resource) return null;
+        return (
+          <a class="plain-card" href={withBase(`/resources/#resource-${resource.id}`)}>
+            <strong>{resource.name}</strong>
+            <span>{resource.purpose}</span>
+          </a>
+        );
+      })}
+    </div>
+    <p class="section-copy" style="margin-top:1.4rem">
+      Looking for something else? Combine language, task, format, and access in the directory.
+      <a href={withBase("/resources/")}> Open the full directory</a>
+    </p>
+  </section>
+
+  <section class="section shell" id="guides">
+    <div class="section-head">
+      <div>
+        <h2>{home.editorialHeading}</h2>
+        <p class="section-copy">{home.editorialLede}</p>
+      </div>
+    </div>
+    <div class="editorial-groups">
+      {home.editorialGroups.map((group) => (
+        <div class="editorial-group">
+          <h3>{group.title}</h3>
+          {group.links.map((link) => (
+            <a href={withBase(link.href)}>
+              <strong>{link.title}</strong>
+              <span>{link.blurb}</span>
+              <span class="action-label">{link.action}</span>
+            </a>
+          ))}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="shell routine">
+    <h2>{home.routineHeading}</h2>
+    <p>{home.routineLede}</p>
+    <ul>
+      {home.routineLinks.map((link) => (
+        <li><a href={withBase(link.href)}>{link.label}</a></li>
+      ))}
+    </ul>
+  </section>
+</Base>

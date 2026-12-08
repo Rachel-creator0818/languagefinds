@@ -1,0 +1,48 @@
+{
+  "id": "frenchpod101",
+  "order": 51,
+  "name": "FrenchPod101",
+  "purpose": "Study French through explained conversations",
+  "description": "Short audio and video lessons break down French dialogues into words and phrases. The site also describes vocabulary review, slower audio, pronunciation recording, and optional teacher guidance.",
+  "audience": "Learners who prefer explanations alongside the audio they hear.",
+  "tryThis": "Listen to a short exchange, practise its pronunciation, and adapt it to your own situation.",
+  "accessNotes": [
+    "Free registration is available. Library access and personal teacher feedback depend on the subscription."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "courses",
+    "listening",
+    "speaking",
+    "grammar",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "video"
+  ],
+  "tags": [
+    "French",
+    "Course",
+    "Video"
+  ],
+  "url": "https://www.frenchpod101.com/",
+  "domain": "frenchpod101.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-frenchpod101.jpg",
+  "imageAlt": "FrenchPod101 official page screenshot",
+  "search": "FrenchPod101 https://www.frenchpod101.com/ Study French through explained conversations Short audio and video lessons break down French dialogues into words and phrases. The site also describes vocabulary review, slower audio, pronunciation recording, and optional teacher guidance. Learners who prefer explanations alongside the audio they hear. Listen to a short exchange, practise its pronunciation, and adapt it to your own situation. courses listening speaking grammar vocabulary shadowing website course video 法语 法文 课程 听力 口语 语法 词汇 单词 跟读 影子跟读",
+  "listing": "editorial"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "miku-real-japanese",
+  "order": 49,
+  "name": "Miku Real Japanese",
+  "purpose": "Turn Japanese grammar into spoken sentences",
+  "description": "Miku’s courses connect grammar, verb conjugation drills, sentence building, and shadowing. Her linked YouTube channel and podcast also provide natural Japanese listening and conversations about everyday life and culture.",
+  "audience": "Learners who recognize grammar but need help using it when speaking.",
+  "tryThis": "Copy a short model sentence, repeat its rhythm, then change the verb or subject.",
+  "accessNotes": [
+    "The full speaking course is paid. Public videos, podcast episodes, and any trial have separate access conditions."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "listening",
+    "speaking",
+    "pronunciation",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast",
+    "course"
+  ],
+  "tags": [
+    "Japanese",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://www.mikurealjapanese.com/",
+  "domain": "mikurealjapanese.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-miku-real-japanese.jpg",
+  "imageAlt": "Miku Real Japanese official page screenshot",
+  "search": "Miku Real Japanese https://www.mikurealjapanese.com/ Turn Japanese grammar into spoken sentences Miku’s courses connect grammar, verb conjugation drills, sentence building, and shadowing. Her linked YouTube channel and podcast also provide natural Japanese listening and conversations about everyday life and culture. Learners who recognize grammar but need help using it when speaking. Copy a short model sentence, repeat its rhythm, then change the verb or subject. grammar listening speaking pronunciation shadowing website youtube podcast course 日语 日本語 语法 听力 口语 发音 跟读 影子跟读 油管 频道 视频 播客 音频",
+  "listing": "editorial"
+}

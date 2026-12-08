@@ -1,0 +1,40 @@
+{
+  "id": "removebg",
+  "order": 118,
+  "name": "remove.bg",
+  "purpose": "Remove backgrounds from images",
+  "description": "Remove image backgrounds automatically for a quick cutout.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Check current download resolution, credits, and account requirements.",
+    "Website languages confirmed: Chinese.",
+    "The official homepage announces a move to Canva and says the standalone site will stop working on 1 Dec 2026 at 09:00 CET."
+  ],
+  "cost": "free",
+  "costLabel": "Free options",
+  "kinds": [
+    "tools"
+  ],
+  "languages": [],
+  "uiLanguages": [
+    "zh"
+  ],
+  "categories": [
+    "images"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Images",
+    "Background removal"
+  ],
+  "url": "https://www.remove.bg/zh",
+  "domain": "remove.bg",
+  "captured": "Homepage · notices visible",
+  "image": "/media/uploads/2026/10/lf-directory-removebg.jpg",
+  "imageAlt": "remove.bg homepage screenshot",
+  "search": "remove.bg remove.bg Remove image backgrounds automatically for a quick cutout. Check current download resolution, credits, and account requirements. Background removal Free options 图片 抠图 去背景 去背 背景删除 透明",
+  "listing": "editorial"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lengalia",
+  "order": 71,
+  "name": "Lengalia",
+  "purpose": "Follow Spanish courses with tools for review",
+  "description": "A Spanish self-study platform with courses for different levels, vocabulary tools, a verb conjugator, pronunciation recording, and a support system. Its course list also includes podcast-based Spanish learning material.",
+  "audience": "Learners who want a structured online course rather than a collection of links.",
+  "tryThis": "Choose a course at your level and combine one lesson with its vocabulary and verb review.",
+  "accessNotes": [
+    "A trial is advertised, followed by paid access. The screenshot shows the German-language homepage; inspect the current trial terms."
+  ],
+  "cost": "trial",
+  "costLabel": "Trial / paid access",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "es"
+  ],
+  "uiLanguages": [
+    "de"
+  ],
+  "categories": [
+    "courses",
+    "grammar",
+    "listening",
+    "speaking",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "Spanish",
+    "Course"
+  ],
+  "url": "https://www.lengalia.com/de/spanisch-online-lernen.html",
+  "domain": "lengalia.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-lengalia.jpg",
+  "imageAlt": "Lengalia official page screenshot",
+  "search": "Lengalia https://www.lengalia.com/de/spanisch-online-lernen.html Follow Spanish courses with tools for review A Spanish self-study platform with courses for different levels, vocabulary tools, a verb conjugator, pronunciation recording, and a support system. Its course list also includes podcast-based Spanish learning material. Learners who want a structured online course rather than a collection of links. Choose a course at your level and combine one lesson with its vocabulary and verb review. courses grammar listening speaking vocabulary website course 西语 西班牙语 课程 语法 听力 口语 词汇 单词",
+  "listing": "editorial"
+}

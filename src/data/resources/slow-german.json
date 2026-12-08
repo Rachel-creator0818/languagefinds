@@ -1,0 +1,47 @@
+{
+  "id": "slow-german",
+  "order": 28,
+  "name": "Slow German",
+  "purpose": "Slow down German listening without losing the topic",
+  "description": "Annik Rubens presents clear, slower German podcasts about everyday life, society, and culture. The site currently identifies its main material with B1/B2 study and links videos where learners can read along.",
+  "audience": "Intermediate learners who need more manageable German audio.",
+  "tryThis": "Listen once for meaning, read along on a second pass, then shadow a few sentences.",
+  "accessNotes": [
+    "The podcast is described as free. Additional PDFs, exercises, and other premium material are separate."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "de"
+  ],
+  "categories": [
+    "listening",
+    "reading",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "podcast",
+    "youtube",
+    "reading"
+  ],
+  "tags": [
+    "German",
+    "Podcast",
+    "YouTube"
+  ],
+  "url": "https://slowgerman.com/",
+  "domain": "slowgerman.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-slow-german.jpg",
+  "imageAlt": "Slow German official page screenshot",
+  "search": "Slow German https://slowgerman.com/ Slow down German listening without losing the topic Annik Rubens presents clear, slower German podcasts about everyday life, society, and culture. The site currently identifies its main material with B1/B2 study and links videos where learners can read along. Intermediate learners who need more manageable German audio. Listen once for meaning, read along on a second pass, then shadow a few sentences. listening reading vocabulary shadowing website podcast youtube reading 德语 德文 听力 阅读 词汇 单词 跟读 影子跟读 播客 音频 油管 频道 视频 阅读",
+  "listing": "editorial"
+}

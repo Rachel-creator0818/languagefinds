@@ -1,0 +1,46 @@
+{
+  "id": "easy-deutsch",
+  "order": 58,
+  "name": "EasyDeutsch",
+  "purpose": "Make German grammar easier to apply",
+  "description": "A German grammar teaching site with explanations, exercises, and a linked video channel. Its courses add stories, dialogues, and further practice around the grammar you are trying to use.",
+  "audience": "Learners who want practical examples of cases and sentence patterns.",
+  "tryThis": "Study one rule, make a sentence, then change the noun or tense and check what changes.",
+  "accessNotes": [
+    "Public explanations and channel material coexist with paid Pro plans, e-books, and other offers."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "de"
+  ],
+  "categories": [
+    "grammar",
+    "writing",
+    "reading",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "course"
+  ],
+  "tags": [
+    "German",
+    "YouTube",
+    "Course"
+  ],
+  "url": "https://easy-deutsch.de/",
+  "domain": "easy-deutsch.de",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-easy-deutsch.jpg",
+  "imageAlt": "EasyDeutsch official page screenshot",
+  "search": "EasyDeutsch https://easy-deutsch.de/ Make German grammar easier to apply A German grammar teaching site with explanations, exercises, and a linked video channel. Its courses add stories, dialogues, and further practice around the grammar you are trying to use. Learners who want practical examples of cases and sentence patterns. Study one rule, make a sentence, then change the noun or tense and check what changes. grammar writing reading vocabulary website youtube course 德语 德文 语法 写作 作文 阅读 词汇 单词 油管 频道 视频",
+  "listing": "editorial"
+}

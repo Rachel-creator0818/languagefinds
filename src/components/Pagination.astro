@@ -1,0 +1,19 @@
+---
+import { withBase } from "../lib/paths";
+
+interface Props {
+  page: number;
+  pages: number;
+}
+
+const { page, pages } = Astro.props;
+const hrefFor = (value: number) => (value <= 1 ? "/blog/" : `/blog/page/${value}/`);
+---
+
+{pages > 1 && (
+  <nav class="pager" aria-label="Pagination">
+    {page > 1 ? <a href={withBase(hrefFor(page - 1))}>Newer</a> : <span></span>}
+    <span>Page {page} of {pages}</span>
+    {page < pages ? <a href={withBase(hrefFor(page + 1))}>Older</a> : <span></span>}
+  </nav>
+)}

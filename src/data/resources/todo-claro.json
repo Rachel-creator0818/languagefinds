@@ -1,0 +1,43 @@
+{
+  "id": "todo-claro",
+  "order": 17,
+  "name": "Todo-claro",
+  "purpose": "Practise Spanish with immediate exercise answers",
+  "description": "A Spanish exercise library with gap fills, matching tasks, mixed-up sentences, quizzes, and word games. A verb trainer and conjugator add focused revision of the forms you need for your own sentences.",
+  "audience": "Learners who want short grammar and vocabulary drills.",
+  "tryThis": "Complete one mixed-up sentence activity, then write a similar sentence without prompts.",
+  "accessNotes": [
+    "The site advertises its exercises as free. Interactive activities were not individually function-tested."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "es"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "writing",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "Spanish",
+    "Course"
+  ],
+  "url": "https://www.todo-claro.com/e_index.php",
+  "domain": "todo-claro.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-todo-claro.jpg",
+  "imageAlt": "Todo-claro official page screenshot",
+  "search": "Todo-claro https://www.todo-claro.com/e_index.php Practise Spanish with immediate exercise answers A Spanish exercise library with gap fills, matching tasks, mixed-up sentences, quizzes, and word games. A verb trainer and conjugator add focused revision of the forms you need for your own sentences. Learners who want short grammar and vocabulary drills. Complete one mixed-up sentence activity, then write a similar sentence without prompts. grammar writing vocabulary website course 西语 西班牙语 语法 写作 作文 词汇 单词",
+  "listing": "editorial"
+}

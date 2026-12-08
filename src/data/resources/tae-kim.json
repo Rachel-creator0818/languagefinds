@@ -1,0 +1,43 @@
+{
+  "id": "tae-kim",
+  "order": 82,
+  "name": "Tae Kim’s Guide",
+  "purpose": "Build Japanese grammar from the basics",
+  "description": "Free Japanese guides that explain grammar through examples and dialogues. The grammar guide works as a reference alongside a class or another study programme.",
+  "audience": "Self-directed learners who are comfortable reading explanations in English.",
+  "tryThis": "Read a single grammar point, then write two original example sentences.",
+  "accessNotes": [
+    "The Complete Guide is described as a work in progress; the separate Grammar Guide is the main reference."
+  ],
+  "cost": "public",
+  "costLabel": "Free online guides",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "reading",
+    "courses"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "Japanese",
+    "Course"
+  ],
+  "url": "https://guidetojapanese.org/learn/",
+  "domain": "guidetojapanese.org",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-tae-kim.jpg",
+  "imageAlt": "Tae Kim’s Guide official page screenshot",
+  "search": "Tae Kim’s Guide Free Japanese guides that explain grammar through examples and dialogues. The grammar guide works as a reference alongside a class or another study programme. 日语基础语法、自学指南和例句 Build Japanese grammar from the basics grammar reading courses website course Self-directed learners who are comfortable reading explanations in English. Read a single grammar point, then write two original example sentences.",
+  "listing": "editorial"
+}

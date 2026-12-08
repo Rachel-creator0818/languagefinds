@@ -1,0 +1,47 @@
+{
+  "id": "dw",
+  "order": 111,
+  "name": "DW Learn German",
+  "purpose": "German courses, video & news",
+  "description": "Learn German with free courses, Nicos Weg videos, music, and news.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Chinese guidance is available; some resources are in German.",
+    "Website languages confirmed: Chinese, German."
+  ],
+  "cost": "public",
+  "costLabel": "Free courses",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "zh",
+    "de"
+  ],
+  "categories": [
+    "courses",
+    "reading",
+    "pronunciation",
+    "listening"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "German",
+    "Courses & news"
+  ],
+  "url": "https://learngerman.dw.com/",
+  "domain": "learngerman.dw.com",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-dw.jpg",
+  "imageAlt": "DW Learn German homepage screenshot",
+  "search": "DW Learn German learngerman.dw.com Learn German with free courses, Nicos Weg videos, music, and news. Chinese guidance is available; some resources are in German. Courses & reading Free courses 德语 德文 德国之声 新闻 阅读 课程 deutsch",
+  "listing": "editorial"
+}

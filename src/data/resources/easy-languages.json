@@ -1,0 +1,52 @@
+{
+  "id": "easy-languages",
+  "order": 94,
+  "name": "Easy Languages",
+  "purpose": "Explore language channels through everyday life",
+  "description": "A network of video and podcast creators documenting language on the street and among friends. Use its language directory to find a series and voices that interest you.",
+  "audience": "Learners looking for authentic conversations and cultural context across languages.",
+  "tryThis": "Choose a language series and return to the same speakers so their style becomes familiar.",
+  "accessNotes": [
+    "Language coverage varies across the network; not every language has the same video, podcast, or member features."
+  ],
+  "cost": "free",
+  "costLabel": "Free content + member materials",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "ja",
+    "ko",
+    "zh",
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast"
+  ],
+  "tags": [
+    "Multiple languages",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://www.easy-languages.org/",
+  "domain": "easy-languages.org",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-easy-languages.jpg",
+  "imageAlt": "Easy Languages official page screenshot",
+  "search": "Easy Languages A network of video and podcast creators documenting language on the street and among friends. Use its language directory to find a series and voices that interest you. 多语种街访视频与播客网络 Explore language channels through everyday life listening speaking website youtube podcast Learners looking for authentic conversations and cultural context across languages. Choose a language series and return to the same speakers so their style becomes familiar.",
+  "listing": "editorial"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "language-reactor",
+  "order": 76,
+  "name": "Language Reactor",
+  "purpose": "Study with subtitles and video",
+  "description": "A language-learning toolbox for working with subtitled video. Use the supported video workflow to connect listening with reading and vocabulary study.",
+  "audience": "Learners who want to study video rather than only watch it passively.",
+  "tryThis": "Choose a short supported video and work through a few lines before watching the full scene.",
+  "accessNotes": [
+    "Check supported browsers, streaming services, subtitle availability, and current Pro conditions. A streaming subscription may be separate."
+  ],
+  "cost": "free",
+  "costLabel": "Free features + Pro",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "zh"
+  ],
+  "categories": [
+    "shadowing",
+    "listening",
+    "reading",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "extension"
+  ],
+  "tags": [
+    "English",
+    "Extension"
+  ],
+  "url": "https://www.languagereactor.com/",
+  "domain": "languagereactor.com",
+  "captured": "Official page · setup dialog visible",
+  "image": "/media/uploads/2026/10/lf-directory-language-reactor.jpg",
+  "imageAlt": "Language Reactor official page screenshot",
+  "search": "Language Reactor A language-learning toolbox for working with subtitled video. Use the supported video workflow to connect listening with reading and vocabulary study. 视频字幕、听读和跟读辅助 Study with subtitles and video shadowing listening reading vocabulary website extension Learners who want to study video rather than only watch it passively. Choose a short supported video and work through a few lines before watching the full scene.",
+  "listing": "editorial"
+}

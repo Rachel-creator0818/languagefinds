@@ -1,0 +1,47 @@
+{
+  "id": "lawless-french",
+  "order": 3,
+  "name": "Lawless French",
+  "purpose": "Find a clear explanation for a French rule",
+  "description": "Laura K. Lawless organizes French lessons by level, grammar topic, pronunciation, and vocabulary. Reading, listening, writing, verb tables, and quizzes provide several ways to revisit a difficult point.",
+  "audience": "Learners who want English explanations and a detailed French reference.",
+  "tryThis": "Study one grammar rule, write three examples, and return to it after your next reading session.",
+  "accessNotes": [
+    "Many lessons are free. Some tests require an account, and linked personalized learning services have separate plans."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "writing",
+    "reading",
+    "listening",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "course"
+  ],
+  "tags": [
+    "French",
+    "Reading",
+    "Course"
+  ],
+  "url": "https://www.lawlessfrench.com/",
+  "domain": "lawlessfrench.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-lawless-french.jpg",
+  "imageAlt": "Lawless French official page screenshot",
+  "search": "Lawless French https://www.lawlessfrench.com/ Find a clear explanation for a French rule Laura K. Lawless organizes French lessons by level, grammar topic, pronunciation, and vocabulary. Reading, listening, writing, verb tables, and quizzes provide several ways to revisit a difficult point. Learners who want English explanations and a detailed French reference. Study one grammar rule, write three examples, and return to it after your next reading session. grammar writing reading listening vocabulary website reading course 法语 法文 语法 写作 作文 阅读 听力 词汇 单词 阅读",
+  "listing": "editorial"
+}

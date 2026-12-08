@@ -1,0 +1,44 @@
+{
+  "id": "randall-esl-lab",
+  "order": 18,
+  "name": "Randall’s ESL Cyber Listening Lab",
+  "purpose": "Check what you actually understood",
+  "description": "Everyday listening activities with easy, intermediate, and difficult sections. Topic-based study paths, interviews, culture videos, and grammar lessons help turn passive listening into comprehension and discussion practice.",
+  "audience": "Learners who want questions and a clear task after listening.",
+  "tryThis": "Listen once without reading, answer the quiz, then replay the exchanges you missed.",
+  "accessNotes": [
+    "The public lesson library was reviewed. The homepage contains advertising; individual activities were not functionally tested."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "speaking",
+    "grammar",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "English",
+    "Course"
+  ],
+  "url": "https://www.esl-lab.com/",
+  "domain": "esl-lab.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-randall-esl-lab.jpg",
+  "imageAlt": "Randall’s ESL Cyber Listening Lab official page screenshot",
+  "search": "Randall’s ESL Cyber Listening Lab https://www.esl-lab.com/ Check what you actually understood Everyday listening activities with easy, intermediate, and difficult sections. Topic-based study paths, interviews, culture videos, and grammar lessons help turn passive listening into comprehension and discussion practice. Learners who want questions and a clear task after listening. Listen once without reading, answer the quiz, then replay the exchanges you missed. listening speaking grammar shadowing website course 英语 英文 听力 口语 语法 跟读 影子跟读",
+  "listing": "editorial"
+}

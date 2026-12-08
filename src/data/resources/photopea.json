@@ -1,0 +1,39 @@
+{
+  "id": "photopea",
+  "order": 117,
+  "name": "Photopea",
+  "purpose": "A full image editor in your browser",
+  "description": "Edit images and PSD files in your browser, with layers, masks, and editing tools.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "The website describes local editing; AI feature terms may differ.",
+    "Website languages confirmed: English."
+  ],
+  "cost": "free",
+  "costLabel": "Free options",
+  "kinds": [
+    "tools"
+  ],
+  "languages": [],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "images"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Images",
+    "PSD editor"
+  ],
+  "url": "https://www.photopea.com/",
+  "domain": "photopea.com",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-photopea.jpg",
+  "imageAlt": "Photopea homepage screenshot",
+  "search": "Photopea photopea.com Edit images and PSD files in your browser, with layers, masks, and editing tools. The website describes local editing; AI feature terms may differ. Image editing Free options 图片 图像 修图 图层 设计 编辑 ps photoshop",
+  "listing": "editorial"
+}

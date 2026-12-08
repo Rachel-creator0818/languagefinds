@@ -1,0 +1,44 @@
+{
+  "id": "elllo",
+  "order": 75,
+  "name": "ELLLO",
+  "purpose": "Short conversations with transcripts",
+  "description": "Browse English listening lessons organised by level. Most lessons combine audio or video with a transcript, vocabulary support, and a quiz.",
+  "audience": "Learners who want manageable conversations rather than a full-length film or lecture.",
+  "tryThis": "Listen without the transcript, check what you missed, then repeat a short section aloud.",
+  "accessNotes": [
+    "Lesson components vary. Shadowing is an editorial use suggestion, not a claim that every lesson has recording tools."
+  ],
+  "cost": "public",
+  "costLabel": "Free listening lessons",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "shadowing",
+    "pronunciation",
+    "grammar"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "English",
+    "Course"
+  ],
+  "url": "https://elllo.org/",
+  "domain": "elllo.org",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-elllo.jpg",
+  "imageAlt": "ELLLO official page screenshot",
+  "search": "ELLLO Browse English listening lessons organised by level. Most lessons combine audio or video with a transcript, vocabulary support, and a quiz. 英语分级听力、文本和跟读材料 Short conversations with transcripts listening shadowing pronunciation grammar website course Learners who want manageable conversations rather than a full-length film or lecture. Listen without the transcript, check what you missed, then repeat a short section aloud.",
+  "listing": "editorial"
+}

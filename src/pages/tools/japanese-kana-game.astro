@@ -1,0 +1,14 @@
+---
+import Base from "../../layouts/Base.astro";
+import game from "../../data/kana-game.html?raw";
+import { withBase } from "../../lib/paths";
+
+const description = "Learn and practise hiragana and katakana, from a single row to real katakana words.";
+const markup = game.replace("<main ", "<div ").replace(/<\/main>\s*$/, "</div>");
+---
+
+<Base title="Japanese Kana Game" description={description}>
+  <link slot="head" rel="stylesheet" href={withBase("/tools/japanese-kana-game/kana-challenge.css")} />
+  <div set:html={markup} />
+  <script is:inline src={withBase("/tools/japanese-kana-game/kana-challenge.js")}></script>
+</Base>

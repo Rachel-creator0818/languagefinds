@@ -1,0 +1,53 @@
+{
+  "id": "linguno",
+  "order": 109,
+  "name": "Linguno",
+  "purpose": "Conjugation, listening & vocabulary practice",
+  "description": "Practice conjugation, listening, vocabulary, and crosswords in six languages.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Try demo exercises; account and pricing conditions vary.",
+    "Website languages confirmed: English, French, German, Spanish, Italian, Portuguese."
+  ],
+  "cost": "check",
+  "costLabel": "Check pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "pt"
+  ],
+  "uiLanguages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "pt"
+  ],
+  "categories": [
+    "grammar",
+    "pronunciation",
+    "listening"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "6 languages",
+    "Practice"
+  ],
+  "url": "https://www.linguno.com/",
+  "domain": "linguno.com",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-linguno.jpg",
+  "imageAlt": "Linguno homepage screenshot",
+  "search": "Linguno linguno.com Practice conjugation, listening, vocabulary, and crosswords in six languages. Try demo exercises; account and pricing conditions vary. Practice Check pricing 变位 听力 单词 练习 法语 德语 西语 意语 葡语",
+  "listing": "editorial"
+}

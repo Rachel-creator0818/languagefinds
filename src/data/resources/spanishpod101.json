@@ -1,0 +1,48 @@
+{
+  "id": "spanishpod101",
+  "order": 11,
+  "name": "SpanishPod101",
+  "purpose": "Break Spanish conversations into learnable parts",
+  "description": "Audio and video lessons explain dialogues phrase by phrase, with slower listening and vocabulary review tools. Selected plans add pronunciation recording and personal teacher feedback.",
+  "audience": "Learners who want guided audio and explanations rather than audio alone.",
+  "tryThis": "Repeat one exchange and change the place, person, or time to make it relevant to you.",
+  "accessNotes": [
+    "Free registration is offered. Full library access and teacher support depend on the current subscription."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "es"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "courses",
+    "grammar",
+    "listening",
+    "speaking",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "video"
+  ],
+  "tags": [
+    "Spanish",
+    "Course",
+    "Video"
+  ],
+  "url": "https://www.spanishpod101.com/",
+  "domain": "spanishpod101.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-spanishpod101.jpg",
+  "imageAlt": "SpanishPod101 official page screenshot",
+  "search": "SpanishPod101 https://www.spanishpod101.com/ Break Spanish conversations into learnable parts Audio and video lessons explain dialogues phrase by phrase, with slower listening and vocabulary review tools. Selected plans add pronunciation recording and personal teacher feedback. Learners who want guided audio and explanations rather than audio alone. Repeat one exchange and change the place, person, or time to make it relevant to you. courses grammar listening speaking vocabulary shadowing website course video 西语 西班牙语 课程 语法 听力 口语 词汇 单词 跟读 影子跟读",
+  "listing": "editorial"
+}

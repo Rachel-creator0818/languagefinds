@@ -1,0 +1,47 @@
+{
+  "id": "topik-guide",
+  "order": 26,
+  "name": "TOPIK Guide",
+  "purpose": "Practise Korean with an exam plan",
+  "description": "A TOPIK preparation site with mock tests, past papers, learning guides, and paid courses. It separates starting Korean from preparing for TOPIK I or II, helping you choose material for a particular exam goal.",
+  "audience": "Learners who want reading, listening, and writing practice for TOPIK.",
+  "tryThis": "Try one timed practice section, then review every answer before attempting another.",
+  "accessNotes": [
+    "Free tests and study resources coexist with paid courses. It is a preparation provider, not the official exam organizer."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "writing",
+    "listening",
+    "grammar",
+    "courses"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "Korean",
+    "Course",
+    "Reading"
+  ],
+  "url": "https://www.topikguide.com/",
+  "domain": "topikguide.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-topik-guide.jpg",
+  "imageAlt": "TOPIK Guide official page screenshot",
+  "search": "TOPIK Guide https://www.topikguide.com/ Practise Korean with an exam plan A TOPIK preparation site with mock tests, past papers, learning guides, and paid courses. It separates starting Korean from preparing for TOPIK I or II, helping you choose material for a particular exam goal. Learners who want reading, listening, and writing practice for TOPIK. Try one timed practice section, then review every answer before attempting another. reading writing listening grammar courses website course reading 韩语 한국어 阅读 写作 作文 听力 语法 课程 阅读",
+  "listing": "editorial"
+}

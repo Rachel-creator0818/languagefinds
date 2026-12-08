@@ -1,0 +1,52 @@
+{
+  "id": "coffee-break-languages",
+  "order": 99,
+  "name": "Coffee Break Languages",
+  "purpose": "Make a short language lesson part of the day",
+  "description": "A family of language-learning podcasts and courses with guided lessons. Choose a language series and follow its sequence instead of picking unrelated episodes.",
+  "audience": "Learners who enjoy teacher-led explanations and short, repeatable study sessions.",
+  "tryThis": "Follow one series in order and say the example phrases aloud during review.",
+  "accessNotes": [
+    "Public podcasts and premium course materials are separate. Languages and lesson structures vary by series."
+  ],
+  "cost": "free",
+  "costLabel": "Free podcasts + paid courses",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr",
+    "es",
+    "de",
+    "it",
+    "zh",
+    "en",
+    "pt"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "courses",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "podcast",
+    "course",
+    "youtube"
+  ],
+  "tags": [
+    "Multiple languages",
+    "Podcast",
+    "Course"
+  ],
+  "url": "https://coffeebreaklanguages.com/",
+  "domain": "coffeebreaklanguages.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-coffee-break-languages.jpg",
+  "imageAlt": "Coffee Break Languages official page screenshot",
+  "search": "Coffee Break Languages A family of language-learning podcasts and courses with guided lessons. Choose a language series and follow its sequence instead of picking unrelated episodes. 多语种Coffee Break播客和音频课程 Make a short language lesson part of the day listening courses speaking website podcast course youtube Learners who enjoy teacher-led explanations and short, repeatable study sessions. Follow one series in order and say the example phrases aloud during review.",
+  "listing": "editorial"
+}

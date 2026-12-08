@@ -1,0 +1,47 @@
+{
+  "id": "nuri-sejong",
+  "order": 62,
+  "name": "Nuri King Sejong Institute",
+  "purpose": "Find Korean learning materials from King Sejong Institute",
+  "description": "An official portal for Korean and Korean culture learning materials. Its entry points include a learning roadmap, a level test, an e-library, and links to related King Sejong Institute learning services.",
+  "audience": "Learners who want official materials and a structured place to start.",
+  "tryThis": "Choose material for your current stage and complete one short section before moving on.",
+  "accessNotes": [
+    "Some resources or linked services may require registration. Availability and conditions differ between the portal, courses, and apps."
+  ],
+  "cost": "check",
+  "costLabel": "Check access & pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "courses",
+    "reading",
+    "listening",
+    "grammar",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "Korean",
+    "Course",
+    "Reading"
+  ],
+  "url": "https://nuri.iksi.or.kr/front/main/main.do",
+  "domain": "nuri.iksi.or.kr",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-nuri-sejong.jpg",
+  "imageAlt": "Nuri King Sejong Institute official page screenshot",
+  "search": "Nuri King Sejong Institute https://nuri.iksi.or.kr/front/main/main.do Find Korean learning materials from King Sejong Institute An official portal for Korean and Korean culture learning materials. Its entry points include a learning roadmap, a level test, an e-library, and links to related King Sejong Institute learning services. Learners who want official materials and a structured place to start. Choose material for your current stage and complete one short section before moving on. courses reading listening grammar vocabulary website course reading 韩语 한국어 课程 阅读 听力 语法 词汇 单词 阅读",
+  "listing": "editorial"
+}

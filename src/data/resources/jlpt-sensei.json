@@ -1,0 +1,43 @@
+{
+  "id": "jlpt-sensei",
+  "order": 61,
+  "name": "JLPT Sensei",
+  "purpose": "Find a grammar point by JLPT level",
+  "description": "A Japanese reference site organized into JLPT N5–N1 grammar lists, with additional kanji and vocabulary sections. It is useful for locating an explanation or building a checklist while revising for an exam.",
+  "audience": "JLPT learners who need a searchable supplement to their main textbook.",
+  "tryThis": "Choose one grammar point, study its examples, and write a sentence you would actually say.",
+  "accessNotes": [
+    "Public reference pages coexist with downloadable products and membership offers. This is an independent study site."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "vocabulary",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "reading"
+  ],
+  "tags": [
+    "Japanese",
+    "Reading"
+  ],
+  "url": "https://jlptsensei.com/",
+  "domain": "jlptsensei.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-jlpt-sensei.jpg",
+  "imageAlt": "JLPT Sensei official page screenshot",
+  "search": "JLPT Sensei https://jlptsensei.com/ Find a grammar point by JLPT level A Japanese reference site organized into JLPT N5–N1 grammar lists, with additional kanji and vocabulary sections. It is useful for locating an explanation or building a checklist while revising for an exam. JLPT learners who need a searchable supplement to their main textbook. Choose one grammar point, study its examples, and write a sentence you would actually say. grammar vocabulary reading website reading 日语 日本語 语法 词汇 单词 阅读 阅读",
+  "listing": "editorial"
+}

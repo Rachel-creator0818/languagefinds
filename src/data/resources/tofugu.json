@@ -1,0 +1,43 @@
+{
+  "id": "tofugu",
+  "order": 31,
+  "name": "Tofugu",
+  "purpose": "Understand why a Japanese expression works",
+  "description": "Long-form Japanese learning articles explain grammar distinctions, kana, kanji study, and practical questions that come up during self-study. Resource guides help you choose a next step when a textbook explanation feels too brief.",
+  "audience": "Learners who want detailed English explanations and comparisons.",
+  "tryThis": "Read one comparison article and write paired examples showing the difference.",
+  "accessNotes": [
+    "Articles are public. Resource recommendations may point to separate paid products; this is a reference blog, not a graded Japanese reader."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "vocabulary",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "reading"
+  ],
+  "tags": [
+    "Japanese",
+    "Reading"
+  ],
+  "url": "https://www.tofugu.com/",
+  "domain": "tofugu.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-tofugu.jpg",
+  "imageAlt": "Tofugu official page screenshot",
+  "search": "Tofugu https://www.tofugu.com/ Understand why a Japanese expression works Long-form Japanese learning articles explain grammar distinctions, kana, kanji study, and practical questions that come up during self-study. Resource guides help you choose a next step when a textbook explanation feels too brief. Learners who want detailed English explanations and comparisons. Read one comparison article and write paired examples showing the difference. grammar vocabulary reading website reading 日语 日本語 语法 词汇 单词 阅读 阅读",
+  "listing": "editorial"
+}

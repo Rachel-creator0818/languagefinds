@@ -1,0 +1,44 @@
+{
+  "id": "listen-a-minute",
+  "order": 60,
+  "name": "Listen A Minute",
+  "purpose": "Use a one-minute topic for focused practice",
+  "description": "An alphabetical collection of short English listening topics, from everyday habits to social issues. The site advertises lesson handouts and online quizzes, giving each small listening passage several possible follow-up tasks.",
+  "audience": "Learners who find a full podcast episode too long for close listening.",
+  "tryThis": "Listen, write down what you hear, compare with the text, and repeat the hardest sentence.",
+  "accessNotes": [
+    "An older-style resource library. Public pages were reviewed; downloads and every quiz were not individually tested."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "reading"
+  ],
+  "tags": [
+    "English",
+    "Reading"
+  ],
+  "url": "https://listenaminute.com/",
+  "domain": "listenaminute.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-listen-a-minute.jpg",
+  "imageAlt": "Listen A Minute official page screenshot",
+  "search": "Listen A Minute https://listenaminute.com/ Use a one-minute topic for focused practice An alphabetical collection of short English listening topics, from everyday habits to social issues. The site advertises lesson handouts and online quizzes, giving each small listening passage several possible follow-up tasks. Learners who find a full podcast episode too long for close listening. Listen, write down what you hear, compare with the text, and repeat the hardest sentence. listening reading writing shadowing website reading 英语 英文 听力 阅读 写作 作文 跟读 影子跟读 阅读",
+  "listing": "editorial"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chinesepod",
+  "order": 101,
+  "name": "ChinesePod",
+  "purpose": "Study Mandarin through dialogue lessons",
+  "description": "Mandarin learning content centred on audio lessons and dialogues. Browse the official lesson library to find topics and study material suited to your stage.",
+  "audience": "Chinese learners who prefer learning expressions inside a conversation.",
+  "tryThis": "Listen to one dialogue before reading its study material, then reuse a useful expression.",
+  "accessNotes": [
+    "Preview, account, lesson-library, and paid-plan access should be checked on the official service."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "courses",
+    "speaking",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "podcast",
+    "course"
+  ],
+  "tags": [
+    "Chinese",
+    "Podcast",
+    "Course"
+  ],
+  "url": "https://www.chinesepod.com/",
+  "domain": "chinesepod.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-chinesepod.jpg",
+  "imageAlt": "ChinesePod official page screenshot",
+  "search": "ChinesePod Mandarin learning content centred on audio lessons and dialogues. Browse the official lesson library to find topics and study material suited to your stage. 中文播客、对话课程和日常表达 Study Mandarin through dialogue lessons listening courses speaking vocabulary website podcast course Chinese learners who prefer learning expressions inside a conversation. Listen to one dialogue before reading its study material, then reuse a useful expression.",
+  "listing": "editorial"
+}

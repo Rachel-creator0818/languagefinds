@@ -1,0 +1,47 @@
+{
+  "id": "englishclub",
+  "order": 0,
+  "name": "EnglishClub",
+  "purpose": "Look up a rule, then put it into practice",
+  "description": "An English study library organized by grammar, vocabulary, pronunciation, listening, reading, and writing. Lessons, quizzes, and games make it easy to work on one specific weakness without following a whole course.",
+  "audience": "Self-study learners who want a reference library and short exercises.",
+  "tryThis": "Choose one grammar topic, take its quiz, and write three examples about your own life.",
+  "accessNotes": [
+    "The site describes its online learning materials as free. Books and external products have separate conditions."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "writing",
+    "reading",
+    "listening",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "English",
+    "Course",
+    "Reading"
+  ],
+  "url": "https://www.englishclub.com/",
+  "domain": "englishclub.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-englishclub.jpg",
+  "imageAlt": "EnglishClub official page screenshot",
+  "search": "EnglishClub https://www.englishclub.com/ Look up a rule, then put it into practice An English study library organized by grammar, vocabulary, pronunciation, listening, reading, and writing. Lessons, quizzes, and games make it easy to work on one specific weakness without following a whole course. Self-study learners who want a reference library and short exercises. Choose one grammar topic, take its quiz, and write three examples about your own life. grammar writing reading listening vocabulary website course reading 英语 英文 语法 写作 作文 阅读 听力 词汇 单词 阅读",
+  "listing": "editorial"
+}

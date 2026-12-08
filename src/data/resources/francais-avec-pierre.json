@@ -1,0 +1,48 @@
+{
+  "id": "francais-avec-pierre",
+  "order": 33,
+  "name": "Français avec Pierre",
+  "purpose": "Combine French explanations with spoken practice",
+  "description": "Pierre’s site brings together free introductory material, videos, podcasts, stories, and dialogues. Structured self-study courses and conversation classes provide separate options for learners who want a longer program.",
+  "audience": "Learners who want teaching mainly in French and practical examples.",
+  "tryThis": "Watch one explanation, copy a short model, and record an answer using the same pattern.",
+  "accessNotes": [
+    "Public content is separate from academy membership, intensive courses, and private tuition."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "fr"
+  ],
+  "categories": [
+    "grammar",
+    "speaking",
+    "listening",
+    "pronunciation",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast",
+    "course"
+  ],
+  "tags": [
+    "French",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://www.francaisavecpierre.com/",
+  "domain": "francaisavecpierre.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-francais-avec-pierre.jpg",
+  "imageAlt": "Français avec Pierre official page screenshot",
+  "search": "Français avec Pierre https://www.francaisavecpierre.com/ Combine French explanations with spoken practice Pierre’s site brings together free introductory material, videos, podcasts, stories, and dialogues. Structured self-study courses and conversation classes provide separate options for learners who want a longer program. Learners who want teaching mainly in French and practical examples. Watch one explanation, copy a short model, and record an answer using the same pattern. grammar speaking listening pronunciation shadowing website youtube podcast course 法语 法文 语法 口语 听力 发音 跟读 影子跟读 油管 频道 视频 播客 音频",
+  "listing": "editorial"
+}

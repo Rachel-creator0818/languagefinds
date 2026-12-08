@@ -1,0 +1,44 @@
+{
+  "id": "marugoto",
+  "order": 37,
+  "name": "Marugoto",
+  "purpose": "Follow a course built around communication",
+  "description": "The official companion site for the Japan Foundation’s Marugoto materials. It organizes learning-resource downloads, audio access, e-learning links, and teacher support around the textbook series.",
+  "audience": "Learners already using Marugoto or looking for a structured course path.",
+  "tryThis": "Choose the resource for your textbook lesson and rehearse its communication task aloud.",
+  "accessNotes": [
+    "The site moved to marugoto.jpf.go.jp. Textbooks, companion downloads, and linked e-learning have separate access terms; audio use may require agreeing to site terms."
+  ],
+  "cost": "check",
+  "costLabel": "Check access & pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "ja"
+  ],
+  "categories": [
+    "courses",
+    "listening",
+    "speaking",
+    "grammar"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "Japanese",
+    "Course"
+  ],
+  "url": "https://www.marugoto.jpf.go.jp/",
+  "domain": "marugoto.jpf.go.jp",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-marugoto.jpg",
+  "imageAlt": "Marugoto official page screenshot",
+  "search": "Marugoto https://www.marugoto.jpf.go.jp/ Follow a course built around communication The official companion site for the Japan Foundation’s Marugoto materials. It organizes learning-resource downloads, audio access, e-learning links, and teacher support around the textbook series. Learners already using Marugoto or looking for a structured course path. Choose the resource for your textbook lesson and rehearse its communication task aloud. courses listening speaking grammar website course 日语 日本語 课程 听力 口语 语法",
+  "listing": "editorial"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "korean-topik",
+  "order": 32,
+  "name": "Korean Topik",
+  "purpose": "Study Korean writing examples and exam material",
+  "description": "Learning articles include TOPIK writing questions, sample answers, grammar explanations, and KIIP-related study material. The site also publishes Korean culture and entertainment news, so use its learning categories for focused study.",
+  "audience": "TOPIK II learners looking for writing models and explanation articles.",
+  "tryThis": "Draft your own answer before reading a writing example, then compare the structure.",
+  "accessNotes": [
+    "Public articles were reviewed. This is an independent study site; sample answers are not official examiner feedback."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "writing",
+    "grammar",
+    "reading",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "youtube"
+  ],
+  "tags": [
+    "Korean",
+    "Reading",
+    "YouTube"
+  ],
+  "url": "https://www.koreantopik.com/",
+  "domain": "koreantopik.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-korean-topik.jpg",
+  "imageAlt": "Korean Topik official page screenshot",
+  "search": "Korean Topik https://www.koreantopik.com/ Study Korean writing examples and exam material Learning articles include TOPIK writing questions, sample answers, grammar explanations, and KIIP-related study material. The site also publishes Korean culture and entertainment news, so use its learning categories for focused study. TOPIK II learners looking for writing models and explanation articles. Draft your own answer before reading a writing example, then compare the structure. writing grammar reading vocabulary website reading youtube 韩语 한국어 写作 作文 语法 阅读 词汇 单词 阅读 油管 频道 视频",
+  "listing": "editorial"
+}

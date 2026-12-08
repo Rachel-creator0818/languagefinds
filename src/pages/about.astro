@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+import { withBase } from "../lib/paths";
+
+const description = "Language learning tools, thoughtful reviews, and small ways to practise with real content.";
+---
+
+<Base title="About" description={description}>
+  <article class="page-hero narrow">
+    <p class="kicker">About</p>
+    <h1 class="page-title">Find, understand, practise, remember.</h1>
+    <p class="lede">{description}</p>
+    <p>
+      Find a tool, a course, or a voice you want to keep listening to. Browse by language, choose a study task, and see what each resource is for.
+    </p>
+    <p>
+      Editorial picks are starting points, not a ranked best-of list. Study tips and suitability are editorial suggestions. The directory includes access notes; plans, accounts, and paid extras vary by provider.
+    </p>
+    <p>
+      <a href={withBase("/resources/")}>Open the directory</a> · <a href={withBase("/blog/")}>Read the blog</a>
+    </p>
+  </article>
+</Base>

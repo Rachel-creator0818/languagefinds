@@ -1,0 +1,62 @@
+{
+  "id": "ttsmaker",
+  "order": 115,
+  "name": "TTSMaker",
+  "purpose": "Turn written text into spoken audio",
+  "description": "Turn text into speech for listening practice, reading aloud, or voiceovers.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Free quotas and per-conversion limits depend on the voice.",
+    "Website languages confirmed: English."
+  ],
+  "cost": "free",
+  "costLabel": "Free + paid",
+  "kinds": [
+    "learn",
+    "tools"
+  ],
+  "languages": [
+    "zh",
+    "en",
+    "ja",
+    "ko",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "it",
+    "ru",
+    "ar",
+    "th",
+    "vi",
+    "id",
+    "hi",
+    "nl",
+    "pl",
+    "tr",
+    "uk"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "pronunciation",
+    "audio",
+    "listening"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Many languages",
+    "Text to speech"
+  ],
+  "url": "https://ttsmaker.com/",
+  "domain": "ttsmaker.com",
+  "captured": "Homepage · notices visible",
+  "image": "/media/uploads/2026/10/lf-directory-ttsmaker.jpg",
+  "imageAlt": "TTSMaker homepage screenshot",
+  "search": "TTSMaker ttsmaker.com Turn text into speech for listening practice, reading aloud, or voiceovers. Free quotas and per-conversion limits depend on the voice. Text to speech Free + paid 朗读 配音 语音 合成 文字转语音 泰语 ไทย 印尼 印地语 音频",
+  "listing": "editorial"
+}

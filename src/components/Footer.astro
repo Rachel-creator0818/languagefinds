@@ -1,0 +1,29 @@
+---
+import { languages } from "../lib/content";
+import { withBase } from "../lib/paths";
+const year = 2026;
+---
+
+<footer class="site-footer">
+  <div class="shell footer-panel">
+    <div>
+      <a class="wordmark" href={withBase("/")}>Language Finds</a>
+      <p>Language learning tools, thoughtful reviews, and small ways to practise with real content.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href={withBase("/")}>Home</a>
+      <a href={withBase("/resources/")}>Directory</a>
+      <a href={withBase("/blog/")}>Blog</a>
+      {languages.map((language) => (
+        <a href={withBase(`/${language.slug}/`)}>{language.name}</a>
+      ))}
+      <a href={withBase("/tools/")}>Tools</a>
+      <a href={withBase("/about/")}>About</a>
+      <a href={withBase("/submit/")}>Submit a listing</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <small>© {year} Language Finds</small>
+    <span>Find · Understand · Practise · Remember</span>
+  </div>
+</footer>

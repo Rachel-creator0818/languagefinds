@@ -1,0 +1,45 @@
+{
+  "id": "deutsch-perfekt",
+  "order": 16,
+  "name": "Deutsch perfekt",
+  "purpose": "Read about life in German-speaking countries",
+  "description": "A German learning magazine site with reading, listening, vocabulary, and practice sections. Culture and everyday-life topics offer a bridge from course exercises to more sustained German reading.",
+  "audience": "Learners who want magazine-style content rather than only grammar drills.",
+  "tryThis": "Read a short article, collect a few useful expressions, and write a brief reaction.",
+  "accessNotes": [
+    "Public web content, magazine issues, audio trainers, and subscription material have different access conditions."
+  ],
+  "cost": "check",
+  "costLabel": "Check access & pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "de"
+  ],
+  "categories": [
+    "reading",
+    "listening",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "course"
+  ],
+  "tags": [
+    "German",
+    "Reading",
+    "Course"
+  ],
+  "url": "https://www.deutsch-perfekt.com/",
+  "domain": "deutsch-perfekt.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-deutsch-perfekt.jpg",
+  "imageAlt": "Deutsch perfekt official page screenshot",
+  "search": "Deutsch perfekt https://www.deutsch-perfekt.com/ Read about life in German-speaking countries A German learning magazine site with reading, listening, vocabulary, and practice sections. Culture and everyday-life topics offer a bridge from course exercises to more sustained German reading. Learners who want magazine-style content rather than only grammar drills. Read a short article, collect a few useful expressions, and write a brief reaction. reading listening vocabulary website reading course 德语 德文 阅读 听力 词汇 单词 阅读",
+  "listing": "editorial"
+}

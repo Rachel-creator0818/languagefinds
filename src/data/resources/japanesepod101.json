@@ -1,0 +1,48 @@
+{
+  "id": "japanesepod101",
+  "order": 43,
+  "name": "JapanesePod101",
+  "purpose": "Break an audio dialogue into useful phrases",
+  "description": "Audio and video lessons use Japanese conversations with slowed explanations and phrase-by-phrase breakdowns. The learning system also offers word lists, review tools, and teacher support at selected subscription levels.",
+  "audience": "Learners who want guided listening alongside vocabulary review.",
+  "tryThis": "Repeat a few lines from one dialogue, then replace the personal details with your own.",
+  "accessNotes": [
+    "Free account registration is advertised. Lesson access and teacher feedback depend on plan; do not assume the full library is free."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "courses",
+    "listening",
+    "speaking",
+    "vocabulary",
+    "grammar",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "video"
+  ],
+  "tags": [
+    "Japanese",
+    "Course",
+    "Video"
+  ],
+  "url": "https://www.japanesepod101.com/",
+  "domain": "japanesepod101.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-japanesepod101.jpg",
+  "imageAlt": "JapanesePod101 official page screenshot",
+  "search": "JapanesePod101 https://www.japanesepod101.com/ Break an audio dialogue into useful phrases Audio and video lessons use Japanese conversations with slowed explanations and phrase-by-phrase breakdowns. The learning system also offers word lists, review tools, and teacher support at selected subscription levels. Learners who want guided listening alongside vocabulary review. Repeat a few lines from one dialogue, then replace the personal details with your own. courses listening speaking vocabulary grammar shadowing website course video 日语 日本語 课程 听力 口语 词汇 单词 语法 跟读 影子跟读",
+  "listing": "editorial"
+}

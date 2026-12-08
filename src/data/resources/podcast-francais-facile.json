@@ -1,0 +1,48 @@
+{
+  "id": "podcast-francais-facile",
+  "order": 15,
+  "name": "Podcast Français Facile",
+  "purpose": "Practise French with dialogues and short exercises",
+  "description": "A French-as-a-foreign-language resource site with beginner and intermediate course paths and learning materials. Dialogue-based audio and exercises make it useful for close listening, reading aloud, and reviewing a single grammar point.",
+  "audience": "Learners who want short, focused French practice rather than long interviews.",
+  "tryThis": "Work with one dialogue: understand it first, then rehearse the two speakers’ lines.",
+  "accessNotes": [
+    "Public learning resources coexist with books and external purchase links. Check the conditions of each downloadable resource."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "fr"
+  ],
+  "categories": [
+    "grammar",
+    "listening",
+    "reading",
+    "speaking",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "podcast",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "French",
+    "Podcast",
+    "Course"
+  ],
+  "url": "https://www.podcastfrancaisfacile.com/",
+  "domain": "podcastfrancaisfacile.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-podcast-francais-facile.jpg",
+  "imageAlt": "Podcast Français Facile official page screenshot",
+  "search": "Podcast Français Facile https://www.podcastfrancaisfacile.com/ Practise French with dialogues and short exercises A French-as-a-foreign-language resource site with beginner and intermediate course paths and learning materials. Dialogue-based audio and exercises make it useful for close listening, reading aloud, and reviewing a single grammar point. Learners who want short, focused French practice rather than long interviews. Work with one dialogue: understand it first, then rehearse the two speakers’ lines. grammar listening reading speaking shadowing website podcast course reading 法语 法文 语法 听力 阅读 口语 跟读 影子跟读 播客 音频 阅读",
+  "listing": "editorial"
+}

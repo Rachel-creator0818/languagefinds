@@ -1,0 +1,46 @@
+{
+  "id": "breaking-news-english",
+  "order": 6,
+  "name": "Breaking News English",
+  "purpose": "Read the news at a manageable level",
+  "description": "News-based English lessons arranged across seven numbered levels. Choose an easier or harder version of a topic, then use the accompanying lesson materials to connect reading with listening and vocabulary practice.",
+  "audience": "Learners who prefer current affairs to textbook dialogues.",
+  "tryThis": "Read one short story, listen again, and give a two-sentence spoken summary.",
+  "accessNotes": [
+    "News lessons are advertised as free. The numbered levels belong to this site and are not CEFR certificates."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "listening",
+    "shadowing",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "podcast"
+  ],
+  "tags": [
+    "English",
+    "Reading",
+    "Podcast"
+  ],
+  "url": "https://breakingnewsenglish.com/",
+  "domain": "breakingnewsenglish.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-breaking-news-english.jpg",
+  "imageAlt": "Breaking News English official page screenshot",
+  "search": "Breaking News English https://breakingnewsenglish.com/ Read the news at a manageable level News-based English lessons arranged across seven numbered levels. Choose an easier or harder version of a topic, then use the accompanying lesson materials to connect reading with listening and vocabulary practice. Learners who prefer current affairs to textbook dialogues. Read one short story, listen again, and give a two-sentence spoken summary. reading listening shadowing vocabulary website reading podcast 英语 英文 阅读 听力 跟读 影子跟读 词汇 单词 阅读 播客 音频",
+  "listing": "editorial"
+}

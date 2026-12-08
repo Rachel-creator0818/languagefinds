@@ -1,0 +1,21 @@
+---
+import { withBase } from "../lib/paths";
+const links = [
+  { href: "/#languages", label: "Languages" },
+  { href: "/resources/", label: "Directory" },
+  { href: "/blog/", label: "Blog" },
+  { href: "/tools/", label: "Tools" },
+  { href: "/about/", label: "About" },
+];
+---
+
+<header class="site-header">
+  <div class="shell header-bar">
+    <a class="wordmark" href={withBase("/")}>Language Finds</a>
+    <input class="nav-check" id="nav-toggle" type="checkbox" />
+    <label class="nav-button" for="nav-toggle">Menu</label>
+    <nav class="site-nav" aria-label="Primary">
+      {links.map((link) => <a href={withBase(link.href)}>{link.label}</a>)}
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,47 @@
+{
+  "id": "hoy-hablamos",
+  "order": 53,
+  "name": "Hoy Hablamos",
+  "purpose": "Build a Spanish listening routine around interesting topics",
+  "description": "A podcast platform with everyday topics, native conversations, a grammar series, and a separate basic-level program. Premium study materials connect the audio with transcripts and deliberate practice.",
+  "audience": "Learners who want recurring Spanish listening with a choice of difficulty.",
+  "tryThis": "Listen to one episode, note a useful expression, and use it in a written or spoken response.",
+  "accessNotes": [
+    "Full catalogue access, transcripts, exercises, and premium episodes are subscription features. Check what is publicly available before choosing a plan."
+  ],
+  "cost": "check",
+  "costLabel": "Check access & pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "es"
+  ],
+  "uiLanguages": [
+    "es"
+  ],
+  "categories": [
+    "listening",
+    "reading",
+    "grammar",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "podcast",
+    "course"
+  ],
+  "tags": [
+    "Spanish",
+    "Podcast",
+    "Course"
+  ],
+  "url": "https://www.hoyhablamos.com/",
+  "domain": "hoyhablamos.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-hoy-hablamos.jpg",
+  "imageAlt": "Hoy Hablamos official page screenshot",
+  "search": "Hoy Hablamos https://www.hoyhablamos.com/ Build a Spanish listening routine around interesting topics A podcast platform with everyday topics, native conversations, a grammar series, and a separate basic-level program. Premium study materials connect the audio with transcripts and deliberate practice. Learners who want recurring Spanish listening with a choice of difficulty. Listen to one episode, note a useful expression, and use it in a written or spoken response. listening reading grammar vocabulary shadowing website podcast course 西语 西班牙语 听力 阅读 语法 词汇 单词 跟读 影子跟读 播客 音频",
+  "listing": "editorial"
+}

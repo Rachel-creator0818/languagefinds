@@ -1,0 +1,48 @@
+{
+  "id": "voa-learning-english",
+  "order": 12,
+  "name": "VOA Learning English",
+  "purpose": "Build an American English listening habit",
+  "description": "VOA groups learner content into beginning, intermediate, and advanced sections. Its video and audio programs include everyday grammar, pronunciation, short expressions, stories, and lessons for people starting English.",
+  "audience": "Learners looking for American English and regular listening material.",
+  "tryThis": "Choose a short pronunciation or expression video and repeat one useful sentence with the speaker.",
+  "accessNotes": [
+    "Public program pages were reviewed; availability of individual media can vary by region."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "listening",
+    "pronunciation",
+    "shadowing",
+    "grammar"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "youtube",
+    "podcast"
+  ],
+  "tags": [
+    "English",
+    "Reading",
+    "YouTube"
+  ],
+  "url": "https://learningenglish.voanews.com/",
+  "domain": "learningenglish.voanews.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-voa-learning-english.jpg",
+  "imageAlt": "VOA Learning English official page screenshot",
+  "search": "VOA Learning English https://learningenglish.voanews.com/ Build an American English listening habit VOA groups learner content into beginning, intermediate, and advanced sections. Its video and audio programs include everyday grammar, pronunciation, short expressions, stories, and lessons for people starting English. Learners looking for American English and regular listening material. Choose a short pronunciation or expression video and repeat one useful sentence with the speaker. reading listening pronunciation shadowing grammar website reading youtube podcast 英语 英文 阅读 听力 发音 跟读 影子跟读 语法 阅读 油管 频道 视频 播客 音频",
+  "listing": "editorial"
+}

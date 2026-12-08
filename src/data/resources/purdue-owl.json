@@ -1,0 +1,45 @@
+{
+  "id": "purdue-owl",
+  "order": 105,
+  "name": "Purdue OWL",
+  "purpose": "Find guidance for academic and professional writing",
+  "description": "Purdue University’s Online Writing Lab provides writing guidance and reference materials. Use it to look up writing processes, academic conventions, and citation styles.",
+  "audience": "Students and writers preparing essays, research papers, or formal English documents.",
+  "tryThis": "Use the relevant writing or citation guide while revising a real draft.",
+  "accessNotes": [
+    "A reference library, not a service that marks or rewrites your paper. Check the required style edition for your assignment."
+  ],
+  "cost": "public",
+  "costLabel": "Public writing reference",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "writing",
+    "grammar",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "youtube"
+  ],
+  "tags": [
+    "English",
+    "Reading",
+    "YouTube"
+  ],
+  "url": "https://owl.purdue.edu/",
+  "domain": "owl.purdue.edu",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-purdue-owl.jpg",
+  "imageAlt": "Purdue OWL official page screenshot",
+  "search": "Purdue OWL Purdue University’s Online Writing Lab provides writing guidance and reference materials. Use it to look up writing processes, academic conventions, and citation styles. 普渡大学英语学术写作、论文和引用指南 Find guidance for academic and professional writing writing grammar reading website reading youtube Students and writers preparing essays, research papers, or formal English documents. Use the relevant writing or citation guide while revising a real draft.",
+  "listing": "editorial"
+}

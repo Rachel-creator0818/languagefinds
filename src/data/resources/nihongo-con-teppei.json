@@ -1,0 +1,42 @@
+{
+  "id": "nihongo-con-teppei",
+  "order": 100,
+  "name": "Nihongo con Teppei",
+  "purpose": "Keep Japanese in your ears every day",
+  "description": "Japanese podcast episodes built around everyday topics and the host’s conversational style. The official site links to listening options and different series.",
+  "audience": "Learners looking for regular Japanese listening beyond textbook dialogue.",
+  "tryThis": "Start with a short episode, listen for the topic, then repeat it on another day.",
+  "accessNotes": [
+    "Choose a series that matches your level. Episode length, transcript availability, and support options vary."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "podcast"
+  ],
+  "tags": [
+    "Japanese",
+    "Podcast"
+  ],
+  "url": "https://nihongoconteppei.com/",
+  "domain": "nihongoconteppei.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-nihongo-con-teppei.jpg",
+  "imageAlt": "Nihongo con Teppei official page screenshot",
+  "search": "Nihongo con Teppei Japanese podcast episodes built around everyday topics and the host’s conversational style. The official site links to listening options and different series. Teppei日语日常播客和泛听 Keep Japanese in your ears every day listening vocabulary website podcast Learners looking for regular Japanese listening beyond textbook dialogue. Start with a short episode, listen for the topic, then repeat it on another day.",
+  "listing": "editorial"
+}

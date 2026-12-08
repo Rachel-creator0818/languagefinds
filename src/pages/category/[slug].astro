@@ -1,0 +1,35 @@
+---
+import Base from "../../layouts/Base.astro";
+import PostList from "../../components/PostList.astro";
+import { categories, guidesBySlug } from "../../lib/content";
+import { withBase } from "../../lib/paths";
+
+export function getStaticPaths() {
+  return categories.map((category) => ({
+    params: { slug: category.slug },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+const bySlug = await guidesBySlug();
+const guides = category.posts.map((slug) => bySlug.get(slug)).filter((guide) => guide !== undefined);
+---
+
+<Base title={category.label} description={category.description}>
+  <section class="page-hero shell">
+    <p class="crumbs"><a href={withBase("/blog/")}>Blog</a></p>
+    <h1 class="page-title">{category.label}</h1>
+    <p class="lede">{category.description}</p>
+    <div class="chip-row">
+      {categories.map((item) => (
+        <a class:list={["chip", item.slug === category.slug && "is-current"]} href={withBase(`/category/${item.slug}/`)}>
+          {item.label}
+        </a>
+      ))}
+    </div>
+  </section>
+  <section class="section shell">
+    <PostList guides={guides} />
+  </section>
+</Base>

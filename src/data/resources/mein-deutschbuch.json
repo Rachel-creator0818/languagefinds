@@ -1,0 +1,46 @@
+{
+  "id": "mein-deutschbuch",
+  "order": 10,
+  "name": "Mein Deutschbuch",
+  "purpose": "Look up German grammar and practise sentence structure",
+  "description": "A German learning reference with grammar explanations, verb lists, online exercises, reading comprehension, and dictation material. Its examples and case information help when checking a sentence you want to write.",
+  "audience": "Learners who can follow explanations in German and want a detailed reference.",
+  "tryThis": "Check one verb and its required case, then write examples with two different subjects.",
+  "accessNotes": [
+    "Public learning pages were reviewed. The site reports that it is being updated, so some sections may change."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "de"
+  ],
+  "categories": [
+    "grammar",
+    "reading",
+    "writing",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "course"
+  ],
+  "tags": [
+    "German",
+    "Reading",
+    "Course"
+  ],
+  "url": "https://mein-deutschbuch.de/",
+  "domain": "mein-deutschbuch.de",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-mein-deutschbuch.jpg",
+  "imageAlt": "Mein Deutschbuch official page screenshot",
+  "search": "Mein Deutschbuch https://mein-deutschbuch.de/ Look up German grammar and practise sentence structure A German learning reference with grammar explanations, verb lists, online exercises, reading comprehension, and dictation material. Its examples and case information help when checking a sentence you want to write. Learners who can follow explanations in German and want a detailed reference. Check one verb and its required case, then write examples with two different subjects. grammar reading writing vocabulary website reading course 德语 德文 语法 阅读 写作 作文 词汇 单词 阅读",
+  "listing": "editorial"
+}

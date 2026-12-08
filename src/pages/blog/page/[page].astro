@@ -1,0 +1,34 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Pagination from "../../../components/Pagination.astro";
+import PostList from "../../../components/PostList.astro";
+import { PAGE_SIZE, getGuides } from "../../../lib/content";
+import blog from "../../../data/blog.json";
+
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  const pages = Math.ceil(guides.length / PAGE_SIZE);
+  return Array.from({ length: Math.max(0, pages - 1) }, (_, index) => {
+    const page = index + 2;
+    const start = (page - 1) * PAGE_SIZE;
+    return {
+      params: { page: String(page) },
+      props: { page, pages, guides: guides.slice(start, start + PAGE_SIZE) },
+    };
+  });
+}
+
+const { page, pages, guides } = Astro.props;
+---
+
+<Base title={`${blog.title} — page ${page}`} description={blog.lede}>
+  <section class="page-hero shell">
+    <p class="kicker">Blog</p>
+    <h1 class="page-title">{blog.title}</h1>
+    <p class="lede">{blog.lede}</p>
+  </section>
+  <section class="section shell">
+    <PostList guides={guides} />
+    <Pagination page={page} pages={pages} />
+  </section>
+</Base>
