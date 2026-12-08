@@ -1,8 +1,16 @@
 ---
 import Base from "../../layouts/Base.astro";
 import ResourceCard from "../../components/ResourceCard.astro";
-import { LANGUAGE_LABELS, resources } from "../../lib/content";
+import { CATEGORY_LABELS, FORMAT_LABELS, LANGUAGE_LABELS, resources } from "../../lib/content";
 import { withBase } from "../../lib/paths";
+import {
+  absUrl,
+  breadcrumbNode,
+  canonicalUrl,
+  directoryEntryNode,
+  resolveSite,
+  resourceDocumentTitle,
+} from "../../lib/seo";
 
 export function getStaticPaths() {
   return resources.map((resource) => ({
@@ -17,9 +25,43 @@ const related = resources
   .filter((item) => item.id !== resource.id && primary && item.languages.includes(primary))
   .slice(0, 4);
 const description = resource.purpose ? `${resource.purpose} ${resource.description}` : resource.description;
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const topics = [
+  ...resource.categories.map((token) => CATEGORY_LABELS[token] || token),
+  ...resource.formats.map((token) => FORMAT_LABELS[token] || token),
+];
+const schema = [
+  breadcrumbNode(canonical, [
+    { name: "Home", url: absUrl(site, "/") },
+    { name: "Directory", url: absUrl(site, "/resources/") },
+    { name: resource.name, url: canonical },
+  ]),
+  directoryEntryNode({
+    canonical,
+    name: resource.name,
+    description,
+    sameAs: resource.url,
+    image: resource.image ? absUrl(site, resource.image) : undefined,
+    cost: resource.cost,
+    kinds: resource.kinds,
+    languageNames: resource.languages.map((code) => LANGUAGE_LABELS[code] || code),
+    categories: resource.categories,
+    formats: resource.formats,
+    topics,
+  }),
+];
 ---
 
-<Base title={resource.name} description={description} image={resource.image}>
+<Base
+  title={resourceDocumentTitle(resource.name, resource.purpose)}
+  description={description}
+  image={resource.image}
+  imageAlt={resource.imageAlt || resource.name}
+  pageType="ItemPage"
+  mainEntityId={`${canonical}#resource`}
+  schema={schema}
+>
   <article class="page-hero shell">
     <p class="crumbs">
       <a href={withBase("/resources/")}>Directory</a>

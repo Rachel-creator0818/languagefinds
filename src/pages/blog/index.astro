@@ -2,16 +2,29 @@
 import Base from "../../layouts/Base.astro";
 import Pagination from "../../components/Pagination.astro";
 import PostList from "../../components/PostList.astro";
-import { PAGE_SIZE, categories, getGuides } from "../../lib/content";
+import { PAGE_SIZE, categories, getGuides, guideSlug } from "../../lib/content";
 import blog from "../../data/blog.json";
 import { withBase } from "../../lib/paths";
+import { absUrl, canonicalUrl, itemListNode, resolveSite } from "../../lib/seo";
 
 const guides = await getGuides();
 const pages = Math.ceil(guides.length / PAGE_SIZE);
 const pageGuides = guides.slice(0, PAGE_SIZE);
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  itemListNode(
+    canonical,
+    blog.title,
+    pageGuides.map((guide) => ({
+      name: guide.data.title,
+      url: absUrl(site, `/${guideSlug(guide.id)}/`),
+    })),
+  ),
+];
 ---
 
-<Base title={blog.title} description={blog.lede}>
+<Base title={blog.title} description={blog.lede} pageType="CollectionPage" next={pages > 1 ? "/blog/page/2/" : undefined} schema={schema}>
   <section class="page-hero shell">
     <p class="kicker">Blog</p>
     <h1 class="page-title">{blog.title}</h1>

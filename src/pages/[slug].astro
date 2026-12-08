@@ -3,6 +3,7 @@ import { render } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { categories, getGuides, guideSlug } from "../lib/content";
 import { formatDate, withBase } from "../lib/paths";
+import { absUrl, articleNode, breadcrumbNode, canonicalUrl, DEFAULT_SHARE_IMAGE, resolveSite } from "../lib/seo";
 
 export async function getStaticPaths() {
   const guides = await getGuides();
@@ -15,9 +16,47 @@ export async function getStaticPaths() {
 const { guide } = Astro.props;
 const { Content } = await render(guide);
 const labels = new Map(categories.map((category) => [category.slug, category.label]));
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const published = guide.data.date.toISOString();
+const modified = (guide.data.updated ?? guide.data.date).toISOString();
+const sectionSlug = guide.data.categories[0];
+const section = sectionSlug ? labels.get(sectionSlug) || sectionSlug : undefined;
+const crumbs = [
+  { name: "Home", url: absUrl(site, "/") },
+  { name: "Blog", url: absUrl(site, "/blog/") },
+];
+if (sectionSlug && section) {
+  crumbs.push({ name: section, url: absUrl(site, `/category/${sectionSlug}/`) });
+}
+crumbs.push({ name: guide.data.title, url: canonical });
+const image = guide.data.image || DEFAULT_SHARE_IMAGE;
+const schema = [
+  breadcrumbNode(canonical, crumbs),
+  articleNode({
+    site,
+    canonical,
+    title: guide.data.title,
+    description: guide.data.description,
+    published,
+    modified,
+    image: absUrl(site, image),
+    section,
+  }),
+];
 ---
 
-<Base title={guide.data.title} description={guide.data.description} image={guide.data.image}>
+<Base
+  title={guide.data.title}
+  description={guide.data.description}
+  image={guide.data.image}
+  imageAlt={guide.data.title}
+  ogType="article"
+  published={published}
+  modified={modified}
+  mainEntityId={`${canonical}#article`}
+  schema={schema}
+>
   <article class="page-hero narrow">
     <p class="crumbs"><a href={withBase("/blog/")}>Blog</a></p>
     <h1 class="page-title">{guide.data.title}</h1>

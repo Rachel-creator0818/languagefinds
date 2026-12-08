@@ -2,17 +2,36 @@
 import Base from "../layouts/Base.astro";
 import { homePage, resourceById, resources } from "../lib/content";
 import { splitCount, withBase } from "../lib/paths";
+import { absUrl, canonicalUrl, itemListNode, resolveSite, type JsonLdNode } from "../lib/seo";
 
 const home = homePage;
 const heroSource = home.heroLines.join(" ");
 const heroParts = heroSource.includes(". ") ? heroSource.split(". ") : [heroSource];
 const heroLead = heroParts[0].endsWith(".") ? heroParts[0] : `${heroParts[0]}.`;
 const heroRest = heroParts.slice(1).join(". ");
+const homeTitle = heroParts[0].replace(/\.+$/, "");
 const leads = home.featured.slice(0, 3);
 const compact = home.featured.slice(3);
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const featuredItems = home.featured
+  .map((id) => resourceById(id))
+  .filter((item) => item !== undefined)
+  .map((resource) => ({ name: resource.name, url: absUrl(site, `/resources/${resource.id}/`) }));
+const schema: JsonLdNode[] = [
+  itemListNode(
+    canonical,
+    "Languages",
+    home.languages.map((language) => ({ name: language.name, url: absUrl(site, language.href) })),
+    "languages",
+  ),
+];
+if (featuredItems.length) {
+  schema.push(itemListNode(canonical, home.featuredHeading, featuredItems, "featured"));
+}
 ---
 
-<Base title="Home - Language Finds" description={home.description}>
+<Base title={homeTitle} description={home.description} schema={schema}>
   <section class="hero shell">
     <p class="kicker">Language Finds</p>
     <h1>{heroLead}{heroRest && <em>{heroRest}</em>}</h1>
