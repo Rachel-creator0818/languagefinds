@@ -2,8 +2,9 @@
 import Base from "../../../layouts/Base.astro";
 import Pagination from "../../../components/Pagination.astro";
 import PostList from "../../../components/PostList.astro";
-import { PAGE_SIZE, getGuides } from "../../../lib/content";
+import { PAGE_SIZE, getGuides, guideSlug } from "../../../lib/content";
 import blog from "../../../data/blog.json";
+import { absUrl, canonicalUrl, itemListNode, resolveSite } from "../../../lib/seo";
 
 export async function getStaticPaths() {
   const guides = await getGuides();
@@ -19,9 +20,31 @@ export async function getStaticPaths() {
 }
 
 const { page, pages, guides } = Astro.props;
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const start = (page - 1) * PAGE_SIZE;
+const schema = [
+  itemListNode(
+    canonical,
+    `${blog.title}, page ${page}`,
+    guides.map((guide) => ({
+      name: guide.data.title,
+      url: absUrl(site, `/${guideSlug(guide.id)}/`),
+    })),
+    "itemlist",
+    start,
+  ),
+];
 ---
 
-<Base title={`${blog.title} — page ${page}`} description={blog.lede}>
+<Base
+  title={`${blog.title}, page ${page}`}
+  description={blog.lede}
+  pageType="CollectionPage"
+  prev={page > 2 ? `/blog/page/${page - 1}/` : "/blog/"}
+  next={page < pages ? `/blog/page/${page + 1}/` : undefined}
+  schema={schema}
+>
   <section class="page-hero shell">
     <p class="kicker">Blog</p>
     <h1 class="page-title">{blog.title}</h1>

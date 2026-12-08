@@ -5,6 +5,13 @@ import rehypeRaw from "rehype-raw";
 const site = process.env.SITE_URL || "https://languagefinds.com";
 const base = process.env.BASE_PATH || "/";
 
+function absolutePage(path) {
+  const origin = site.replace(/\/$/, "");
+  const prefix = base === "/" ? "" : base.replace(/\/$/, "");
+  const suffix = path.startsWith("/") ? path : `/${path}`;
+  return `${origin}${prefix}${suffix}`;
+}
+
 function rehypePrefixBase() {
   const prefix = base === "/" ? "" : base.replace(/\/$/, "");
   return (tree) => {
@@ -28,7 +35,12 @@ export default defineConfig({
   site,
   base,
   trailingSlash: "always",
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => !page.includes("/submit/") && !page.includes("japanese-vocabulary-quiz.html"),
+      customPages: [absolutePage("/tools/japanese-vocabulary-quiz/")],
+    }),
+  ],
   redirects: {
     "/search/": "/resources/",
     "/feed/": "/feed.xml",

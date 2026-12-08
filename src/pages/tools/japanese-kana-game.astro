@@ -2,12 +2,24 @@
 import Base from "../../layouts/Base.astro";
 import game from "../../data/kana-game.html?raw";
 import { withBase } from "../../lib/paths";
+import { absUrl, canonicalUrl, DEFAULT_SHARE_IMAGE, resolveSite, webApplicationNode } from "../../lib/seo";
 
 const description = "Learn and practise hiragana and katakana, from a single row to real katakana words.";
 const markup = game.replace("<main ", "<div ").replace(/<\/main>\s*$/, "</div>");
+const title = "Japanese Kana Game: Learn & Practice Hiragana and Katakana";
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  webApplicationNode({
+    canonical,
+    name: title,
+    description,
+    image: absUrl(site, DEFAULT_SHARE_IMAGE),
+  }),
+];
 ---
 
-<Base title="Japanese Kana Game" description={description}>
+<Base title={title} description={description} mainEntityId={`${canonical}#app`} schema={schema}>
   <link slot="head" rel="stylesheet" href={withBase("/tools/japanese-kana-game/kana-challenge.css")} />
   <div set:html={markup} />
   <script is:inline src={withBase("/tools/japanese-kana-game/kana-challenge.js")}></script>

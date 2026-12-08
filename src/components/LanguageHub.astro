@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import { languageByCode, resourceById } from "../lib/content";
 import { splitCount, withBase } from "../lib/paths";
+import { absUrl, breadcrumbNode, canonicalUrl, itemListNode, resolveSite } from "../lib/seo";
 
 interface Props {
   code: string;
@@ -11,9 +12,29 @@ const hub = languageByCode(Astro.props.code);
 if (!hub) throw new Error(`Missing language hub ${Astro.props.code}`);
 const featured = hub.featured.map((id) => resourceById(id)).filter((item) => item !== undefined);
 const collection = hub.collection.map((id) => resourceById(id)).filter((item) => item !== undefined);
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  breadcrumbNode(canonical, [
+    { name: "Home", url: absUrl(site, "/") },
+    { name: hub.pageTitle, url: canonical },
+  ]),
+];
+if (collection.length) {
+  schema.push(
+    itemListNode(
+      canonical,
+      hub.collectionTitle,
+      collection.map((resource) => ({
+        name: resource.name,
+        url: absUrl(site, `/resources/${resource.id}/`),
+      })),
+    ),
+  );
+}
 ---
 
-<Base title={hub.pageTitle} description={hub.intro}>
+<Base title={hub.pageTitle} description={hub.intro} pageType="CollectionPage" schema={schema}>
   <section class="page-hero shell">
     <p class="crumbs"><a href={withBase("/#languages")}>Languages</a> · {hub.endonym}</p>
     <p class="kicker">{hub.name}</p>

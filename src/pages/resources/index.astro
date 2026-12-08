@@ -14,12 +14,25 @@ import {
   uiLanguages,
 } from "../../lib/content";
 import { withBase } from "../../lib/paths";
+import { absUrl, canonicalUrl, itemListNode, resolveSite } from "../../lib/seo";
 
 const page = directoryPage;
 const description = page.lede;
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  itemListNode(
+    canonical,
+    page.headline,
+    resources.map((resource) => ({
+      name: resource.name,
+      url: absUrl(site, `/resources/${resource.id}/`),
+    })),
+  ),
+];
 ---
 
-<Base title="Resources" description={description}>
+<Base title={page.headline} description={description} pageType="CollectionPage" schema={schema}>
   <section class="page-hero shell">
     <p class="kicker">Directory</p>
     <h1 class="page-title">{page.headline}</h1>

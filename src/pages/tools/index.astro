@@ -1,14 +1,29 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { withBase } from "../../lib/paths";
+import { absUrl, canonicalUrl, itemListNode, resolveSite } from "../../lib/seo";
 
 const description = "Free language-learning tools and practice games from Language Finds.";
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  itemListNode(canonical, "Tools", [
+    {
+      name: "Japanese Kana Game",
+      url: absUrl(site, "/tools/japanese-kana-game/"),
+    },
+    {
+      name: "Japanese Vocabulary Quiz",
+      url: absUrl(site, "/tools/japanese-vocabulary-quiz/"),
+    },
+  ]),
+];
 ---
 
-<Base title="Tools" description={description}>
+<Base title="Free language-learning tools" description={description} pageType="CollectionPage" schema={schema}>
   <section class="page-hero shell">
     <p class="kicker">Tools</p>
-    <h1 class="page-title">Tools</h1>
+    <h1 class="page-title">Free language-learning tools</h1>
     <p class="lede">{description}</p>
   </section>
   <section class="section shell">

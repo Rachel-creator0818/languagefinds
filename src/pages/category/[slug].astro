@@ -1,8 +1,9 @@
 ---
 import Base from "../../layouts/Base.astro";
 import PostList from "../../components/PostList.astro";
-import { categories, guidesBySlug } from "../../lib/content";
+import { categories, guidesBySlug, guideSlug } from "../../lib/content";
 import { withBase } from "../../lib/paths";
+import { absUrl, breadcrumbNode, canonicalUrl, itemListNode, resolveSite } from "../../lib/seo";
 
 export function getStaticPaths() {
   return categories.map((category) => ({
@@ -14,9 +15,26 @@ export function getStaticPaths() {
 const { category } = Astro.props;
 const bySlug = await guidesBySlug();
 const guides = category.posts.map((slug) => bySlug.get(slug)).filter((guide) => guide !== undefined);
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  breadcrumbNode(canonical, [
+    { name: "Home", url: absUrl(site, "/") },
+    { name: "Blog", url: absUrl(site, "/blog/") },
+    { name: category.label, url: canonical },
+  ]),
+  itemListNode(
+    canonical,
+    `${category.label} guides`,
+    guides.map((guide) => ({
+      name: guide.data.title,
+      url: absUrl(site, `/${guideSlug(guide.id)}/`),
+    })),
+  ),
+];
 ---
 
-<Base title={category.label} description={category.description}>
+<Base title={`${category.label} guides`} description={category.description} pageType="CollectionPage" schema={schema}>
   <section class="page-hero shell">
     <p class="crumbs"><a href={withBase("/blog/")}>Blog</a></p>
     <h1 class="page-title">{category.label}</h1>
