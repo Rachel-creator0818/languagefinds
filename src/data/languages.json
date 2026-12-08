@@ -1,0 +1,463 @@
+[
+  {
+    "code": "ja",
+    "slug": "languages-ja",
+    "name": "Japanese",
+    "endonym": "日本語",
+    "pageTitle": "Japanese Learning Tools",
+    "headline": "Japanese learning tools for your study routine.",
+    "intro": "Japanese learning tools work best when they support a specific part of your routine. Start with a course for sentence patterns, add short audio for listening, and use a dictionary or supported reader when a text becomes difficult.",
+    "searchPlaceholder": "Try shadowing, grammar, or a resource name",
+    "tasks": [
+      {
+        "href": "/resources/?kind=learn&language=ja&category=shadowing#lf-directory",
+        "label": "Shadowing 9"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ja&category=writing#lf-directory",
+        "label": "Writing & feedback 2"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ja&category=grammar#lf-directory",
+        "label": "Grammar practice 15"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ja&category=reading#lf-directory",
+        "label": "Reading 10"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ja&format=youtube#lf-directory",
+        "label": "YouTube channels 4"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ja&format=podcast#lf-directory",
+        "label": "Podcasts 4"
+      }
+    ],
+    "guidanceTitle": "A practical place to start",
+    "guidance": "If you are starting out, NHK Easy Japanese offers short conversations with explanations. For more reading practice, Satori Reader adds support around stories. Speechling offers a listen-and-record workflow: use a small extract rather than trying to shadow a whole lesson at once.",
+    "note": "These are editorial study suggestions. The directory includes access notes; plans, accounts, and paid extras vary by provider.",
+    "featured": [
+      "nhk-easy-japanese",
+      "satori-reader",
+      "speechling"
+    ],
+    "collectionTitle": "Japanese resource collection",
+    "collectionIntro": "24 resources associated with learning Japanese. Open an entry for its introduction, practice suggestion, and official link.",
+    "collection": [
+      "bunpro",
+      "easy-languages",
+      "erin",
+      "irodori",
+      "japanese-ammo",
+      "japanese-with-shun",
+      "japanesepod101",
+      "jisho",
+      "jlpt-sensei",
+      "kanshudo",
+      "langcorrect",
+      "lingq",
+      "maggie-sensei",
+      "marugoto",
+      "miku-real-japanese",
+      "nhk-easy-japanese",
+      "nihongo-con-teppei",
+      "renshuu",
+      "satori-reader",
+      "speechling",
+      "tadoku",
+      "tae-kim",
+      "tofugu",
+      "youglish"
+    ],
+    "headingsSeen": [
+      "Japanese learning tools for your study routine.",
+      "Japanese learning tools work best when they support a specific part of your routine. Start with a course for sentence patterns, add short audio for listening, and use a dictionary or supported reader when a text becomes difficult."
+    ]
+  },
+  {
+    "code": "ko",
+    "slug": "languages-ko",
+    "name": "Korean",
+    "endonym": "한국어",
+    "pageTitle": "Korean Learning Tools",
+    "headline": "Korean learning tools for your study routine.",
+    "intro": "Choose Korean learning tools around the step you need next: understanding the writing system, building sentence patterns, recognizing spoken phrases, or reading with enough support to keep going. A grammar course and a regular source of listening can play different roles in the same routine.",
+    "searchPlaceholder": "Try shadowing, grammar, or a resource name",
+    "tasks": [
+      {
+        "href": "/resources/?kind=learn&language=ko&category=shadowing#lf-directory",
+        "label": "Shadowing 6"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ko&category=writing#lf-directory",
+        "label": "Writing & feedback 5"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ko&category=grammar#lf-directory",
+        "label": "Grammar practice 14"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ko&category=reading#lf-directory",
+        "label": "Reading 8"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ko&format=youtube#lf-directory",
+        "label": "YouTube channels 8"
+      },
+      {
+        "href": "/resources/?kind=learn&language=ko&format=podcast#lf-directory",
+        "label": "Podcasts 3"
+      }
+    ],
+    "guidanceTitle": "A practical place to start",
+    "guidance": "How to Study Korean provides lessons in sequence. Talk To Me In Korean offers structured study with its own access conditions. StoryKorean is a different kind of supplement: choose a story and notice how familiar grammar appears in a longer passage.",
+    "note": "These are editorial study suggestions. The directory includes access notes; plans, accounts, and paid extras vary by provider.",
+    "featured": [
+      "how-to-study-korean",
+      "talk-to-me-in-korean",
+      "storykorean"
+    ],
+    "collectionTitle": "Korean resource collection",
+    "collectionIntro": "20 resources associated with learning Korean. Open an entry for its introduction, practice suggestion, and official link.",
+    "collection": [
+      "ninety-day-korean",
+      "choisusu",
+      "easy-languages",
+      "gobilly-korean",
+      "how-to-study-korean",
+      "key-to-korean",
+      "korean-topik",
+      "korean-wiki-project",
+      "korean-basic-dictionary",
+      "koreanclass101",
+      "langcorrect",
+      "learnkorean24",
+      "lingq",
+      "mirinae",
+      "nuri-sejong",
+      "speechling",
+      "storykorean",
+      "talk-to-me-in-korean",
+      "topik-guide",
+      "youglish"
+    ],
+    "headingsSeen": [
+      "Korean learning tools for your study routine.",
+      "Choose Korean learning tools around the step you need next: understanding the writing system, building sentence patterns, recognizing spoken phrases, or reading with enough support to keep going. A grammar course and a regular source of listening can play different roles in the same routine."
+    ]
+  },
+  {
+    "code": "fr",
+    "slug": "languages-fr",
+    "name": "French",
+    "endonym": "Français",
+    "pageTitle": "French Learning Tools",
+    "headline": "French learning tools for your study routine.",
+    "intro": "French learning tools can help you connect a rule you have studied with something you can hear or read. Keep a grammar reference close, then choose a short audio or video activity at a manageable level. Revisit the same material before adding another resource.",
+    "searchPlaceholder": "Try shadowing, grammar, or a resource name",
+    "tasks": [
+      {
+        "href": "/resources/?kind=learn&language=fr&category=shadowing#lf-directory",
+        "label": "Shadowing 11"
+      },
+      {
+        "href": "/resources/?kind=learn&language=fr&category=writing#lf-directory",
+        "label": "Writing & feedback 5"
+      },
+      {
+        "href": "/resources/?kind=learn&language=fr&category=grammar#lf-directory",
+        "label": "Grammar practice 11"
+      },
+      {
+        "href": "/resources/?kind=learn&language=fr&category=reading#lf-directory",
+        "label": "Reading 11"
+      },
+      {
+        "href": "/resources/?kind=learn&language=fr&format=youtube#lf-directory",
+        "label": "YouTube channels 8"
+      },
+      {
+        "href": "/resources/?kind=learn&language=fr&format=podcast#lf-directory",
+        "label": "Podcasts 7"
+      }
+    ],
+    "guidanceTitle": "A practical place to start",
+    "guidance": "Lawless French is useful when you need an explanation in English. RFI combines learner audio, news, and supporting activities. TV5MONDE offers another route through video-based practice. Pick one item, complete its exercise, and summarize it in your own words.",
+    "note": "These are editorial study suggestions. The directory includes access notes; plans, accounts, and paid extras vary by provider.",
+    "featured": [
+      "lawless-french",
+      "rfi-francais-facile",
+      "tv5monde"
+    ],
+    "collectionTitle": "French resource collection",
+    "collectionIntro": "24 resources associated with learning French. Open an entry for its introduction, practice suggestion, and official link.",
+    "collection": [
+      "coffee-break-languages",
+      "easy-french",
+      "easy-languages",
+      "francais-authentique",
+      "francais-avec-nelly",
+      "francais-avec-pierre",
+      "francaisfacile",
+      "french-today",
+      "frenchpod101",
+      "journaly",
+      "kwiziq-french",
+      "langcorrect",
+      "lawless-french",
+      "rfi-francais-facile",
+      "learn-french-with-alexa",
+      "lingq",
+      "linguno",
+      "piece-of-french",
+      "podcast-francais-facile",
+      "readlang",
+      "speechling",
+      "fable-cottage",
+      "tv5monde",
+      "youglish"
+    ],
+    "headingsSeen": [
+      "French learning tools for your study routine.",
+      "French learning tools can help you connect a rule you have studied with something you can hear or read. Keep a grammar reference close, then choose a short audio or video activity at a manageable level. Revisit the same material before adding another resource."
+    ]
+  },
+  {
+    "code": "en",
+    "slug": "languages-en",
+    "name": "English",
+    "endonym": "English",
+    "pageTitle": "English Learning Tools",
+    "headline": "English learning tools for your study routine.",
+    "intro": "English learning tools range from quick references to full lesson libraries. Choose according to the activity you want to finish today: check a grammar point, listen to a short report, write a paragraph, or read a text that does not require looking up every sentence.",
+    "searchPlaceholder": "Try shadowing, grammar, or a resource name",
+    "tasks": [
+      {
+        "href": "/resources/?kind=learn&language=en&category=shadowing#lf-directory",
+        "label": "Shadowing 15"
+      },
+      {
+        "href": "/resources/?kind=learn&language=en&category=writing#lf-directory",
+        "label": "Writing & feedback 11"
+      },
+      {
+        "href": "/resources/?kind=learn&language=en&category=grammar#lf-directory",
+        "label": "Grammar practice 15"
+      },
+      {
+        "href": "/resources/?kind=learn&language=en&category=reading#lf-directory",
+        "label": "Reading 14"
+      },
+      {
+        "href": "/resources/?kind=learn&language=en&format=youtube#lf-directory",
+        "label": "YouTube channels 10"
+      },
+      {
+        "href": "/resources/?kind=learn&language=en&format=podcast#lf-directory",
+        "label": "Podcasts 9"
+      }
+    ],
+    "guidanceTitle": "A practical place to start",
+    "guidance": "EnglishClub brings reference material and practice into one library. VOA Learning English offers learner-oriented audio and reporting. Breaking News English provides news-based lessons at different levels. You can use one topic for reading, a spoken summary, and a short piece of writing.",
+    "note": "These are editorial study suggestions. The directory includes access notes; plans, accounts, and paid extras vary by provider.",
+    "featured": [
+      "englishclub",
+      "voa-learning-english",
+      "breaking-news-english"
+    ],
+    "collectionTitle": "English resource collection",
+    "collectionIntro": "33 resources associated with learning English. Open an entry for its introduction, practice suggestion, and official link.",
+    "collection": [
+      "all-ears-english",
+      "breaking-news-english",
+      "british-council",
+      "coffee-break-languages",
+      "culips",
+      "easy-languages",
+      "elllo",
+      "englishclub",
+      "engvid",
+      "espresso-english",
+      "hemingway",
+      "journaly",
+      "langcorrect",
+      "language-reactor",
+      "lingq",
+      "linguno",
+      "listen-a-minute",
+      "lukes-english-podcast",
+      "news-in-levels",
+      "perfect-english-grammar",
+      "purdue-owl",
+      "rachels-english",
+      "randall-esl-lab",
+      "readlang",
+      "readtheory",
+      "speechling",
+      "talkenglish",
+      "test-english",
+      "fable-cottage",
+      "tofluency",
+      "voa-learning-english",
+      "write-improve",
+      "youglish"
+    ],
+    "headingsSeen": [
+      "English learning tools for your study routine.",
+      "English learning tools range from quick references to full lesson libraries. Choose according to the activity you want to finish today: check a grammar point, listen to a short report, write a paragraph, or read a text that does not require looking up every sentence."
+    ]
+  },
+  {
+    "code": "es",
+    "slug": "languages-es",
+    "name": "Spanish",
+    "endonym": "Español",
+    "pageTitle": "Spanish Learning Tools",
+    "headline": "Spanish learning tools for your study routine.",
+    "intro": "Spanish learning tools serve different purposes: a structured activity can focus your practice, while learner video and podcasts help you spend more time with the language. Choose material you can follow, then return to a short section to notice useful words and phrases.",
+    "searchPlaceholder": "Try shadowing, grammar, or a resource name",
+    "tasks": [
+      {
+        "href": "/resources/?kind=learn&language=es&category=shadowing#lf-directory",
+        "label": "Shadowing 11"
+      },
+      {
+        "href": "/resources/?kind=learn&language=es&category=writing#lf-directory",
+        "label": "Writing & feedback 5"
+      },
+      {
+        "href": "/resources/?kind=learn&language=es&category=grammar#lf-directory",
+        "label": "Grammar practice 11"
+      },
+      {
+        "href": "/resources/?kind=learn&language=es&category=reading#lf-directory",
+        "label": "Reading 7"
+      },
+      {
+        "href": "/resources/?kind=learn&language=es&format=youtube#lf-directory",
+        "label": "YouTube channels 7"
+      },
+      {
+        "href": "/resources/?kind=learn&language=es&format=podcast#lf-directory",
+        "label": "Podcasts 11"
+      }
+    ],
+    "guidanceTitle": "A practical place to start",
+    "guidance": "ProfeDeELE organizes activities around topics. Dreaming Spanish focuses on listening through video, with access depending on the material. Easy Spanish adds everyday conversations and street interviews. Try retelling a short section before checking what you missed.",
+    "note": "These are editorial study suggestions. The directory includes access notes; plans, accounts, and paid extras vary by provider.",
+    "featured": [
+      "profedeele",
+      "dreaming-spanish",
+      "easy-spanish"
+    ],
+    "collectionTitle": "Spanish resource collection",
+    "collectionIntro": "24 resources associated with learning Spanish. Open an entry for its introduction, practice suggestion, and official link.",
+    "collection": [
+      "coffee-break-languages",
+      "dreaming-spanish",
+      "easy-languages",
+      "easy-spanish",
+      "espanol-automatico",
+      "espanol-con-juan",
+      "espanol-con-maria",
+      "espanolistos",
+      "hoy-hablamos",
+      "journaly",
+      "langcorrect",
+      "lengalia",
+      "lingq",
+      "linguno",
+      "notes-in-spanish",
+      "profedeele",
+      "readlang",
+      "spanish-with-vicente",
+      "spanish411",
+      "spanishpod101",
+      "speechling",
+      "fable-cottage",
+      "todo-claro",
+      "youglish"
+    ],
+    "headingsSeen": [
+      "Spanish learning tools for your study routine.",
+      "Spanish learning tools serve different purposes: a structured activity can focus your practice, while learner video and podcasts help you spend more time with the language. Choose material you can follow, then return to a short section to notice useful words and phrases."
+    ]
+  },
+  {
+    "code": "de",
+    "slug": "languages-de",
+    "name": "German",
+    "endonym": "Deutsch",
+    "pageTitle": "German Learning Tools",
+    "headline": "German learning tools for your study routine.",
+    "intro": "German learning tools are easier to choose when you separate course study from extra practice. Use a course to keep a sequence, a reference to check a difficult structure, and short audio or reading to meet those patterns in context.",
+    "searchPlaceholder": "Try shadowing, grammar, or a resource name",
+    "tasks": [
+      {
+        "href": "/resources/?kind=learn&language=de&category=shadowing#lf-directory",
+        "label": "Shadowing 7"
+      },
+      {
+        "href": "/resources/?kind=learn&language=de&category=writing#lf-directory",
+        "label": "Writing & feedback 6"
+      },
+      {
+        "href": "/resources/?kind=learn&language=de&category=grammar#lf-directory",
+        "label": "Grammar practice 10"
+      },
+      {
+        "href": "/resources/?kind=learn&language=de&category=reading#lf-directory",
+        "label": "Reading 15"
+      },
+      {
+        "href": "/resources/?kind=learn&language=de&format=youtube#lf-directory",
+        "label": "YouTube channels 8"
+      },
+      {
+        "href": "/resources/?kind=learn&language=de&format=podcast#lf-directory",
+        "label": "Podcasts 6"
+      }
+    ],
+    "guidanceTitle": "A practical place to start",
+    "guidance": "DW Learn German provides courses, video, and news-related learning. Goethe-Institut offers a portal of practice resources. Easy German brings everyday conversations into the routine. Choose one lesson or extract and collect a few expressions you can use in a sentence of your own.",
+    "note": "These are editorial study suggestions. The directory includes access notes; plans, accounts, and paid extras vary by provider.",
+    "featured": [
+      "dw",
+      "goethe-deutsch-ueben",
+      "easy-german"
+    ],
+    "collectionTitle": "German resource collection",
+    "collectionIntro": "24 resources associated with learning German. Open an entry for its introduction, practice suggestion, and official link.",
+    "collection": [
+      "coffee-break-languages",
+      "deutsch-mit-marija",
+      "deutsch-mit-rieke",
+      "deutsch-perfekt",
+      "deutsch-to-go",
+      "deutsch-info",
+      "deutschakademie",
+      "deutschlernerblog",
+      "dw",
+      "easy-german",
+      "easy-languages",
+      "easy-deutsch",
+      "herr-antrim",
+      "goethe-deutsch-ueben",
+      "journaly",
+      "langcorrect",
+      "lingq",
+      "linguno",
+      "mein-deutschbuch",
+      "readlang",
+      "slow-german",
+      "speechling",
+      "fable-cottage",
+      "youglish"
+    ],
+    "headingsSeen": [
+      "German learning tools for your study routine.",
+      "German learning tools are easier to choose when you separate course study from extra practice. Use a course to keep a sequence, a reference to check a difficult structure, and short audio or reading to meet those patterns in context."
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "id": "renshuu",
+  "order": 25,
+  "name": "renshuu",
+  "purpose": "Make Japanese review more varied",
+  "description": "A Japanese learning system with vocabulary, kanji, grammar, sentence practice, dictionaries, and games. Curated and user-made study packs let you follow a ready-made path or focus on material you are currently learning.",
+  "audience": "Learners who want review activities beyond turning over flashcards.",
+  "tryThis": "Choose a small study pack that matches your textbook and review it every day for a week.",
+  "accessNotes": [
+    "Free sign-up is offered. Check current Pro features and app conditions before committing."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "vocabulary",
+    "grammar",
+    "listening",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "app",
+    "course"
+  ],
+  "tags": [
+    "Japanese",
+    "App",
+    "Course"
+  ],
+  "url": "https://www.renshuu.org/",
+  "domain": "renshuu.org",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-renshuu.jpg",
+  "imageAlt": "renshuu official page screenshot",
+  "search": "renshuu https://www.renshuu.org/ Make Japanese review more varied A Japanese learning system with vocabulary, kanji, grammar, sentence practice, dictionaries, and games. Curated and user-made study packs let you follow a ready-made path or focus on material you are currently learning. Learners who want review activities beyond turning over flashcards. Choose a small study pack that matches your textbook and review it every day for a week. vocabulary grammar listening reading website app course 日语 日本語 词汇 单词 语法 听力 阅读 应用 软件",
+  "listing": "editorial"
+}

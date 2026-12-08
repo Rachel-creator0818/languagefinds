@@ -1,0 +1,47 @@
+{
+  "id": "talkenglish",
+  "order": 42,
+  "name": "TalkEnglish.com",
+  "purpose": "Practise what to say in everyday situations",
+  "description": "Speaking lessons are arranged around daily life, business, interviews, and basic expressions. Listening lessons and grammar references let you work on understanding and producing the same kinds of sentences.",
+  "audience": "Learners who want practical dialogue patterns for work or everyday life.",
+  "tryThis": "Pick a situation you expect this week and rehearse both sides of a short conversation.",
+  "accessNotes": [
+    "Online speaking lessons are advertised as free. Offline downloads and linked mobile apps have their own conditions."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "speaking",
+    "listening",
+    "pronunciation",
+    "grammar",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "app"
+  ],
+  "tags": [
+    "English",
+    "Course",
+    "App"
+  ],
+  "url": "https://www.talkenglish.com/",
+  "domain": "talkenglish.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-talkenglish.jpg",
+  "imageAlt": "TalkEnglish.com official page screenshot",
+  "search": "TalkEnglish.com https://www.talkenglish.com/ Practise what to say in everyday situations Speaking lessons are arranged around daily life, business, interviews, and basic expressions. Listening lessons and grammar references let you work on understanding and producing the same kinds of sentences. Learners who want practical dialogue patterns for work or everyday life. Pick a situation you expect this week and rehearse both sides of a short conversation. speaking listening pronunciation grammar shadowing website course app 英语 英文 口语 听力 发音 语法 跟读 影子跟读 应用 软件",
+  "listing": "editorial"
+}

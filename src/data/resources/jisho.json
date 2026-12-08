@@ -1,0 +1,42 @@
+{
+  "id": "jisho",
+  "order": 107,
+  "name": "Jisho",
+  "purpose": "Japanese dictionary & kanji lookup",
+  "description": "Find Japanese words, kanji, example sentences, and inflection information.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Public search; optional account.",
+    "Website languages confirmed: English."
+  ],
+  "cost": "public",
+  "costLabel": "Open access",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "dictionary"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Japanese",
+    "Dictionary"
+  ],
+  "url": "https://jisho.org/",
+  "domain": "jisho.org",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-jisho.jpg",
+  "imageAlt": "Jisho homepage screenshot",
+  "search": "Jisho jisho.org Find Japanese words, kanji, example sentences, and inflection information. Public search; optional account. Dictionary Open access 日语 日本語 词典 汉字 字典 查词 にほんご",
+  "listing": "editorial"
+}

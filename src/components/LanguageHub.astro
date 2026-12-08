@@ -1,0 +1,91 @@
+---
+import Base from "../layouts/Base.astro";
+import { languageByCode, resourceById } from "../lib/content";
+import { splitCount, withBase } from "../lib/paths";
+
+interface Props {
+  code: string;
+}
+
+const hub = languageByCode(Astro.props.code);
+if (!hub) throw new Error(`Missing language hub ${Astro.props.code}`);
+const featured = hub.featured.map((id) => resourceById(id)).filter((item) => item !== undefined);
+const collection = hub.collection.map((id) => resourceById(id)).filter((item) => item !== undefined);
+---
+
+<Base title={hub.pageTitle} description={hub.intro}>
+  <section class="page-hero shell">
+    <p class="crumbs"><a href={withBase("/#languages")}>Languages</a> · {hub.endonym}</p>
+    <p class="kicker">{hub.name}</p>
+    <h1 class="page-title">{hub.headline}</h1>
+    <p class="lede">{hub.intro}</p>
+    <form class="search-form" action={withBase("/resources/")} method="get">
+      <input type="hidden" name="kind" value="learn" />
+      <input type="hidden" name="language" value={hub.code} />
+      <input type="search" name="q" placeholder={hub.searchPlaceholder} aria-label={hub.searchPlaceholder} />
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <section class="section shell">
+    <ul class="task-list">
+      {hub.tasks.map((task) => {
+        const parts = splitCount(task.label);
+        return (
+          <li>
+            <a href={withBase(task.href)}>
+              <span>{parts.label}</span>
+              {parts.count && <span class="count">{parts.count}</span>}
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <section class="section shell">
+    <div class="section-head">
+      <div>
+        <h2>{hub.guidanceTitle}</h2>
+        <p class="section-copy">{hub.guidance}</p>
+      </div>
+      <a href={withBase(`/resources/?kind=learn&language=${hub.code}#lf-directory`)}>Filter {hub.name} resources</a>
+    </div>
+    <div class="featured-lead">
+      {featured.map((resource, index) => (
+        <article class:list={["pick", index % 2 === 1 && "reverse"]}>
+          <figure class="shot">
+            <img src={withBase(resource.image)} alt={resource.imageAlt} />
+            <figcaption><span>{resource.domain}</span><span>{resource.captured}</span></figcaption>
+          </figure>
+          <div>
+            <h3>{resource.name}</h3>
+            <p class="purpose">{resource.purpose}</p>
+            <p>{resource.description}</p>
+            {resource.tryThis && <p><strong>Try this:</strong> {resource.tryThis}</p>}
+            <div class="actions">
+              <a href={resource.url} rel="noopener noreferrer" target="_blank">Visit website</a>
+              <a href={withBase(`/resources/#resource-${resource.id}`)}>Study tips & access</a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="muted">{hub.note}</p>
+  </section>
+
+  <section class="section shell">
+    <h2>{hub.collectionTitle}</h2>
+    <p class="section-copy">{hub.collectionIntro}</p>
+    <ul class="name-list">
+      {collection.map((resource) => (
+        <li>
+          <a href={withBase(`/resources/#resource-${resource.id}`)}>
+            <span>{resource.name}</span>
+            <small>{resource.purpose}</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

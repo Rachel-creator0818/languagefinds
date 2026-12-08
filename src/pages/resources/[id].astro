@@ -1,0 +1,62 @@
+---
+import Base from "../../layouts/Base.astro";
+import ResourceCard from "../../components/ResourceCard.astro";
+import { LANGUAGE_LABELS, resources } from "../../lib/content";
+import { withBase } from "../../lib/paths";
+
+export function getStaticPaths() {
+  return resources.map((resource) => ({
+    params: { id: resource.id },
+    props: { resource },
+  }));
+}
+
+const { resource } = Astro.props;
+const primary = resource.languages[0];
+const related = resources
+  .filter((item) => item.id !== resource.id && primary && item.languages.includes(primary))
+  .slice(0, 4);
+const description = resource.purpose ? `${resource.purpose} ${resource.description}` : resource.description;
+---
+
+<Base title={resource.name} description={description} image={resource.image}>
+  <article class="page-hero shell">
+    <p class="crumbs">
+      <a href={withBase("/resources/")}>Directory</a>
+      {primary && <> · {LANGUAGE_LABELS[primary] || primary}</>}
+    </p>
+    <h1 class="page-title">{resource.name}</h1>
+    <p class="purpose">{resource.purpose}</p>
+    <p class="lede">{resource.description}</p>
+    {resource.audience && <p><strong>Good for:</strong> {resource.audience}</p>}
+    <div class="actions">
+      <a class="button" href={resource.url} rel="noopener noreferrer" target="_blank">Visit website</a>
+      <a class="button secondary" href={withBase(`/resources/#resource-${resource.id}`)}>Back to the directory</a>
+    </div>
+    {resource.listing === "paid" && <p class="cost paid">Paid listing</p>}
+  </article>
+  <section class="shell" style="padding-bottom:2rem">
+    <figure class="shot">
+      {resource.image && <img src={withBase(resource.image)} alt={resource.imageAlt || resource.name} />}
+      <figcaption>
+        <span>{resource.domain}</span>
+        <span>{resource.captured}</span>
+      </figcaption>
+    </figure>
+    <div class="tag-row" style="margin-top:1rem">
+      {resource.tags.map((tag) => <span class="tag">{tag}</span>)}
+      <span class="cost">{resource.costLabel}</span>
+    </div>
+    {resource.tryThis && <p><strong>Try this:</strong> {resource.tryThis}</p>}
+    {resource.accessNotes.map((note) => <p>{note}</p>)}
+    <p class="muted">Study tips are editorial suggestions. Plans, accounts, and paid extras vary by provider.</p>
+  </section>
+  {related.length > 0 && (
+    <section class="section shell">
+      <h2>More {LANGUAGE_LABELS[primary] || "related"} resources</h2>
+      <div class="resource-list">
+        {related.map((item) => <ResourceCard resource={item} heading="h3" />)}
+      </div>
+    </section>
+  )}
+</Base>

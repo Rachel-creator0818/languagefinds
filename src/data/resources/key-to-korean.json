@@ -1,0 +1,43 @@
+{
+  "id": "key-to-korean",
+  "order": 20,
+  "name": "Key to Korean",
+  "purpose": "Look up a grammar pattern or organize a study challenge",
+  "description": "An archive of Korean study notes covering verb conjugations, vocabulary, TOPIK preparation, and reading ideas. It is useful for finding a compact explanation or a practical way to structure an independent study session.",
+  "audience": "Self-study learners looking for reference notes rather than a polished course app.",
+  "tryThis": "Choose a conjugation chart and write five sentences using the different endings.",
+  "accessNotes": [
+    "Public archive pages were reviewed. Some posts are older, and the homepage screenshot contains an advertising overlay."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "vocabulary",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "reading"
+  ],
+  "tags": [
+    "Korean",
+    "Reading"
+  ],
+  "url": "https://keytokorean.com/",
+  "domain": "keytokorean.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-key-to-korean.jpg",
+  "imageAlt": "Key to Korean official page screenshot",
+  "search": "Key to Korean https://keytokorean.com/ Look up a grammar pattern or organize a study challenge An archive of Korean study notes covering verb conjugations, vocabulary, TOPIK preparation, and reading ideas. It is useful for finding a compact explanation or a practical way to structure an independent study session. Self-study learners looking for reference notes rather than a polished course app. Choose a conjugation chart and write five sentences using the different endings. grammar vocabulary reading website reading 韩语 한국어 语法 词汇 单词 阅读 阅读",
+  "listing": "editorial"
+}

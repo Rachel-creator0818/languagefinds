@@ -1,0 +1,45 @@
+{
+  "id": "test-english",
+  "order": 81,
+  "name": "Test-English",
+  "purpose": "Practice grammar and skills by level",
+  "description": "Level-based grammar, vocabulary, reading, listening, and writing lessons. Explanations and answer feedback make it useful for understanding why an answer was wrong.",
+  "audience": "Learners who like short exercises and want to target one skill at a time.",
+  "tryThis": "Start with a suitable level and keep a note of recurring mistakes after each exercise.",
+  "accessNotes": [
+    "The official homepage and lesson categories were reviewed; individual tests and current access limits were not fully tested."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "reading",
+    "listening",
+    "writing",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "English",
+    "Course"
+  ],
+  "url": "https://test-english.com/",
+  "domain": "test-english.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-test-english.jpg",
+  "imageAlt": "Test-English official page screenshot",
+  "search": "Test-English Level-based grammar, vocabulary, reading, listening, and writing lessons. Explanations and answer feedback make it useful for understanding why an answer was wrong. 英语分级语法、听读写作练习 Practice grammar and skills by level grammar reading listening writing vocabulary website course Learners who like short exercises and want to target one skill at a time. Start with a suitable level and keep a note of recurring mistakes after each exercise.",
+  "listing": "editorial"
+}

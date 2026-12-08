@@ -1,0 +1,60 @@
+{
+  "id": "youglish",
+  "order": 73,
+  "name": "YouGlish",
+  "purpose": "Hear a phrase in real-world video",
+  "description": "Search a word or phrase and hear it used in video clips. Compare speakers and accents instead of relying on one isolated dictionary recording.",
+  "audience": "Learners who know a word on paper but want to hear its rhythm in a real sentence.",
+  "tryThis": "Choose one short clip, listen again, then imitate the phrase aloud. This is a suggested practice routine, not a built-in shadowing course.",
+  "accessNotes": [
+    "Search and account options are visible; current usage limits have not been verified."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "ja",
+    "ko",
+    "zh",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "pt",
+    "ru",
+    "ar",
+    "nl",
+    "pl",
+    "tr",
+    "uk",
+    "hi",
+    "id",
+    "th",
+    "vi"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "shadowing",
+    "pronunciation",
+    "listening"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Multiple languages",
+    "Shadowing"
+  ],
+  "url": "https://youglish.com/",
+  "domain": "youglish.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-youglish.jpg",
+  "imageAlt": "YouGlish official page screenshot",
+  "search": "YouGlish Search a word or phrase and hear it used in video clips. Compare speakers and accents instead of relying on one isolated dictionary recording. 真实视频例句、发音和影子跟读素材 Hear a phrase in real-world video shadowing pronunciation listening website Learners who know a word on paper but want to hear its rhythm in a real sentence. Choose one short clip, listen again, then imitate the phrase aloud. This is a suggested practice routine, not a built-in shadowing course.",
+  "listing": "editorial"
+}

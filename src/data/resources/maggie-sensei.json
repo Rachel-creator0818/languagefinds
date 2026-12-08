@@ -1,0 +1,45 @@
+{
+  "id": "maggie-sensei",
+  "order": 67,
+  "name": "Maggie Sensei",
+  "purpose": "Learn Japanese nuance through example sentences",
+  "description": "Detailed lessons compare Japanese expressions, verb patterns, idioms, and casual speech. Japanese examples are accompanied by readings, romanization, and English explanations so you can examine both meaning and register.",
+  "audience": "Learners who want examples for a specific nuance or sentence pattern.",
+  "tryThis": "Choose one expression, read the examples, and write a polite and a casual version of your own.",
+  "accessNotes": [
+    "Public lessons are available alongside optional support links. Use this as a reference rather than a complete course."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en",
+    "ja"
+  ],
+  "categories": [
+    "grammar",
+    "vocabulary",
+    "reading",
+    "writing"
+  ],
+  "formats": [
+    "website",
+    "reading"
+  ],
+  "tags": [
+    "Japanese",
+    "Reading"
+  ],
+  "url": "https://maggiesensei.com/",
+  "domain": "maggiesensei.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-maggie-sensei.jpg",
+  "imageAlt": "Maggie Sensei official page screenshot",
+  "search": "Maggie Sensei https://maggiesensei.com/ Learn Japanese nuance through example sentences Detailed lessons compare Japanese expressions, verb patterns, idioms, and casual speech. Japanese examples are accompanied by readings, romanization, and English explanations so you can examine both meaning and register. Learners who want examples for a specific nuance or sentence pattern. Choose one expression, read the examples, and write a polite and a casual version of your own. grammar vocabulary reading writing website reading 日语 日本語 语法 词汇 单词 阅读 写作 作文 阅读",
+  "listing": "editorial"
+}

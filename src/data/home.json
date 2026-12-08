@@ -1,0 +1,214 @@
+{
+  "description": "Find a tool, a course, or a voice you want to keep listening to. Browse by language, choose a study task, and see what each resource is for.",
+  "heroLines": [
+    "Language learning tools. Find your next step."
+  ],
+  "lede": "Find a tool, a course, or a voice you want to keep listening to. Browse by language, choose a study task, and see what each resource is for.",
+  "searchPlaceholder": "Try Japanese shadowing or French podcasts",
+  "searchNote": "120 resources in the complete directory . Start with one that fits your routine.",
+  "languagesHeading": "Which language are you learning?",
+  "languagesLede": "Each language has its own starting points, practice ideas, and resource collection.",
+  "languages": [
+    {
+      "code": "ja",
+      "href": "/languages-ja/",
+      "name": "Japanese",
+      "endonym": "日本語",
+      "countLabel": "Japanese 日本語 · 24 resources",
+      "count": 24
+    },
+    {
+      "code": "ko",
+      "href": "/languages-ko/",
+      "name": "Korean",
+      "endonym": "한국어",
+      "countLabel": "Korean 한국어 · 20 resources",
+      "count": 20
+    },
+    {
+      "code": "fr",
+      "href": "/languages-fr/",
+      "name": "French",
+      "endonym": "Français",
+      "countLabel": "French Français · 24 resources",
+      "count": 24
+    },
+    {
+      "code": "en",
+      "href": "/languages-en/",
+      "name": "English",
+      "endonym": "English",
+      "countLabel": "English English · 33 resources",
+      "count": 33
+    },
+    {
+      "code": "es",
+      "href": "/languages-es/",
+      "name": "Spanish",
+      "endonym": "Español",
+      "countLabel": "Spanish Español · 24 resources",
+      "count": 24
+    },
+    {
+      "code": "de",
+      "href": "/languages-de/",
+      "name": "German",
+      "endonym": "Deutsch",
+      "countLabel": "German Deutsch · 24 resources",
+      "count": 24
+    }
+  ],
+  "practiceHeading": "What would you like to practise?",
+  "practiceLede": "A short listening session, a paragraph of writing, or one grammar point. Choose the activity first.",
+  "practiceExtra": [
+    {
+      "href": "/resources/?kind=learn&cost=free-options#lf-directory",
+      "label": "Free resources & options"
+    },
+    {
+      "href": "/resources/?kind=learn&q=beginner#lf-directory",
+      "label": "For beginners"
+    },
+    {
+      "href": "/resources/?kind=learn&category=vocabulary#lf-directory",
+      "label": "Vocabulary"
+    },
+    {
+      "href": "/resources/?kind=learn&category=speaking#lf-directory",
+      "label": "Speaking"
+    }
+  ],
+  "practiceTasks": [
+    {
+      "href": "/resources/?kind=learn&category=shadowing#lf-directory",
+      "label": "Shadowing"
+    },
+    {
+      "href": "/resources/?kind=learn&category=writing#lf-directory",
+      "label": "Writing & feedback"
+    },
+    {
+      "href": "/resources/?kind=learn&category=grammar#lf-directory",
+      "label": "Grammar practice"
+    },
+    {
+      "href": "/resources/?kind=learn&category=reading#lf-directory",
+      "label": "Reading"
+    },
+    {
+      "href": "/resources/?kind=learn&format=youtube#lf-directory",
+      "label": "YouTube channels"
+    },
+    {
+      "href": "/resources/?kind=learn&format=podcast#lf-directory",
+      "label": "Podcasts"
+    }
+  ],
+  "featuredHeading": "Six resources. Different ways to learn.",
+  "featuredHref": "/resources/#lf-directory",
+  "featuredLinkLabel": "Browse all 120 resources",
+  "featuredNote": "Editorial picks for listening, writing, reading, and review. These are starting points, not a ranked best-of list.",
+  "featured": [
+    "speechling",
+    "langcorrect",
+    "satori-reader",
+    "easy-languages",
+    "rfi-francais-facile",
+    "renshuu"
+  ],
+  "editorialHeading": "Reviews, comparisons & learning guides",
+  "editorialLede": "Read more before you choose a tool, or find a new way to use the resources you already have.",
+  "editorialGroups": [
+    {
+      "title": "Compare your options",
+      "links": [
+        {
+          "href": "/jpdb-vs-anki-japanese/",
+          "title": "jpdb vs Anki for Japanese",
+          "blurb": "Media-based decks or a flexible flashcard system? Compare the workflows and trade-offs.",
+          "action": "Read comparison"
+        },
+        {
+          "href": "/teuida-vs-lingodeer-korean/",
+          "title": "TEUIDA vs LingoDeer for Korean",
+          "blurb": "Speaking scenarios and structured lessons solve different problems. Find a fit for your routine.",
+          "action": "Read comparison"
+        },
+        {
+          "href": "/lingopie-vs-migaku/",
+          "title": "Lingopie vs Migaku for Japanese learners",
+          "blurb": "Compare two ways to turn video into Japanese study.",
+          "action": "Read comparison"
+        },
+        {
+          "href": "/resources/?kind=learn&format=app#lf-directory",
+          "title": "Explore more learning apps",
+          "blurb": "Find alternatives by language and study task in the directory.",
+          "action": "Browse apps"
+        }
+      ]
+    },
+    {
+      "title": "Take a closer look",
+      "links": [
+        {
+          "href": "/renshuu-review/",
+          "title": "renshuu: more than flashcards?",
+          "blurb": "Read the existing review before adding another Japanese study app.",
+          "action": "Read review"
+        },
+        {
+          "href": "/lingopie-japanese-review/",
+          "title": "Lingopie for learning Japanese",
+          "blurb": "Explore how a video-based resource fits a Japanese learning routine.",
+          "action": "Read review"
+        }
+      ]
+    },
+    {
+      "title": "Build your practice",
+      "links": [
+        {
+          "href": "/language-transfer-spanish-too-fast/",
+          "title": "When Language Transfer Spanish feels too fast",
+          "blurb": "Ways to pause, replay, and use supporting material without losing the course’s logic.",
+          "action": "Read guide"
+        },
+        {
+          "href": "/best-japanese-magazines-for-learners/",
+          "title": "Japanese magazines for learners",
+          "blurb": "Find something to read beyond a textbook lesson.",
+          "action": "Read guide"
+        },
+        {
+          "href": "/japanese-podcasts/",
+          "title": "Japanese podcasts by level",
+          "blurb": "Choose an audio source with your current listening level in mind.",
+          "action": "Read guide"
+        },
+        {
+          "href": "/best-youtube-channels-to-learn-korean/",
+          "title": "Korean YouTube channels",
+          "blurb": "Explore channels for Korean study, from explanations to real content.",
+          "action": "Read guide"
+        }
+      ]
+    }
+  ],
+  "routineHeading": "One resource. One small routine.",
+  "routineLede": "You do not need a longer bookmark list to start. Choose a short activity, repeat it, and keep a few expressions you can use again.",
+  "routineLinks": [
+    {
+      "href": "/resources/?kind=learn&category=shadowing#lf-directory",
+      "label": "Listen, record, and compare"
+    },
+    {
+      "href": "/resources/?kind=learn&category=writing#lf-directory",
+      "label": "Write a paragraph and get feedback"
+    },
+    {
+      "href": "/japanese-vocabulary-quiz.html",
+      "label": "Practise Japanese vocabulary here"
+    }
+  ]
+}

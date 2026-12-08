@@ -1,0 +1,43 @@
+{
+  "id": "bunpro",
+  "order": 83,
+  "name": "Bunpro",
+  "purpose": "Review Japanese grammar with spaced repetition",
+  "description": "Japanese grammar and vocabulary study with explanations, example sentences, fill-in-the-blank questions, and spaced repetition. Study paths can be adjusted around other resources.",
+  "audience": "Learners who want a regular grammar review routine.",
+  "tryThis": "Study a small set of grammar points, then use reviews to recall the correct form.",
+  "accessNotes": [
+    "Account, subscription, and trial conditions should be checked on the current official plan. No exact trial duration is promised here."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "vocabulary",
+    "courses"
+  ],
+  "formats": [
+    "website",
+    "app"
+  ],
+  "tags": [
+    "Japanese",
+    "App"
+  ],
+  "url": "https://bunpro.jp/",
+  "domain": "bunpro.jp",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-bunpro.jpg",
+  "imageAlt": "Bunpro official page screenshot",
+  "search": "Bunpro Japanese grammar and vocabulary study with explanations, example sentences, fill-in-the-blank questions, and spaced repetition. Study paths can be adjusted around other resources. 日语语法与词汇间隔复习 Review Japanese grammar with spaced repetition grammar vocabulary courses website app Learners who want a regular grammar review routine. Study a small set of grammar points, then use reviews to recall the correct form.",
+  "listing": "editorial"
+}

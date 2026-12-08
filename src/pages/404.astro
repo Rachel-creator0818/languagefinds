@@ -1,0 +1,16 @@
+---
+import Base from "../layouts/Base.astro";
+import { withBase } from "../lib/paths";
+---
+
+<Base title="Page not found" description="That page is not on Language Finds.">
+  <section class="page-hero shell">
+    <h1 class="page-title">That page is not here.</h1>
+    <p class="lede">Try the directory, a language, or the blog.</p>
+    <p>
+      <a href={withBase("/")}>Home</a> ·
+      <a href={withBase("/resources/")}>Directory</a> ·
+      <a href={withBase("/blog/")}>Blog</a>
+    </p>
+  </section>
+</Base>

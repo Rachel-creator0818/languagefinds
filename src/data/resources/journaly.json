@@ -1,0 +1,48 @@
+{
+  "id": "journaly",
+  "order": 79,
+  "name": "Journaly",
+  "purpose": "Build a writing habit with other learners",
+  "description": "A journaling community where language learners write posts and give feedback. Shared interests help turn writing practice into an ongoing conversation.",
+  "audience": "Learners who enjoy diary entries, essays, and feedback from other people.",
+  "tryThis": "Write about an interest you could discuss again next week, then read and respond to another learner.",
+  "accessNotes": [
+    "The homepage shows membership features. Check the current free and paid boundaries; peer feedback is not guaranteed professional marking."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "zh",
+    "pt",
+    "th"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "writing",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "community"
+  ],
+  "tags": [
+    "Multiple languages",
+    "Community"
+  ],
+  "url": "https://journaly.com/",
+  "domain": "journaly.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-journaly.jpg",
+  "imageAlt": "Journaly official page screenshot",
+  "search": "Journaly A journaling community where language learners write posts and give feedback. Shared interests help turn writing practice into an ongoing conversation. 外语日记、写作反馈和学习社区 Build a writing habit with other learners writing reading website community Learners who enjoy diary entries, essays, and feedback from other people. Write about an interest you could discuss again next week, then read and respond to another learner.",
+  "listing": "editorial"
+}

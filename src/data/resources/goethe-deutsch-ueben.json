@@ -1,0 +1,49 @@
+{
+  "id": "goethe-deutsch-ueben",
+  "order": 70,
+  "name": "Goethe-Institut: Practise German",
+  "purpose": "Find free German practice from Goethe-Institut",
+  "description": "An official collection of German practice materials, including interactive grammar and vocabulary exercises, reading and listening activities, videos, podcasts, games, and apps. Topics include daily life, work, and culture.",
+  "audience": "Learners who want an official starting point and material matched to an interest.",
+  "tryThis": "Choose a daily-life topic and finish one activity before opening another resource.",
+  "accessNotes": [
+    "This page curates free practice. Individual linked apps or services may have separate registration and regional conditions."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "de"
+  ],
+  "categories": [
+    "grammar",
+    "listening",
+    "reading",
+    "vocabulary",
+    "courses"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast",
+    "app",
+    "course"
+  ],
+  "tags": [
+    "German",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://www.goethe.de/de/spr/ueb.html",
+  "domain": "goethe.de",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-goethe-deutsch-ueben.jpg",
+  "imageAlt": "Goethe-Institut: Practise German official page screenshot",
+  "search": "Goethe-Institut: Practise German https://www.goethe.de/de/spr/ueb.html Find free German practice from Goethe-Institut An official collection of German practice materials, including interactive grammar and vocabulary exercises, reading and listening activities, videos, podcasts, games, and apps. Topics include daily life, work, and culture. Learners who want an official starting point and material matched to an interest. Choose a daily-life topic and finish one activity before opening another resource. grammar listening reading vocabulary courses website youtube podcast app course 德语 德文 语法 听力 阅读 词汇 单词 课程 油管 频道 视频 播客 音频 应用 软件",
+  "listing": "editorial"
+}

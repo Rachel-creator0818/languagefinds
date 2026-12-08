@@ -1,0 +1,31 @@
+---
+import Base from "../../layouts/Base.astro";
+import Pagination from "../../components/Pagination.astro";
+import PostList from "../../components/PostList.astro";
+import { PAGE_SIZE, categories, getGuides } from "../../lib/content";
+import blog from "../../data/blog.json";
+import { withBase } from "../../lib/paths";
+
+const guides = await getGuides();
+const pages = Math.ceil(guides.length / PAGE_SIZE);
+const pageGuides = guides.slice(0, PAGE_SIZE);
+---
+
+<Base title={blog.title} description={blog.lede}>
+  <section class="page-hero shell">
+    <p class="kicker">Blog</p>
+    <h1 class="page-title">{blog.title}</h1>
+    <p class="lede">{blog.lede}</p>
+    <div class="chip-row">
+      {categories.map((category) => (
+        <a class="chip" href={withBase(`/category/${category.slug}/`)}>
+          {category.label} ({category.posts.length})
+        </a>
+      ))}
+    </div>
+  </section>
+  <section class="section shell">
+    <PostList guides={pageGuides} />
+    <Pagination page={1} pages={pages} />
+  </section>
+</Base>

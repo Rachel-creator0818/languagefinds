@@ -1,0 +1,42 @@
+{
+  "id": "tadoku",
+  "order": 85,
+  "name": "Tadoku Free Books",
+  "purpose": "Start reading Japanese in small steps",
+  "description": "A collection of free Japanese graded readers with illustrated stories. The official page provides online reading, printable PDFs, and video options for selected books.",
+  "audience": "Beginners building a reading habit and learners who want easier extensive reading.",
+  "tryThis": "Choose a book that feels easy enough to enjoy without checking every word.",
+  "accessNotes": [
+    "Audio and YouTube availability vary by book; follow the site’s use and copyright conditions."
+  ],
+  "cost": "public",
+  "costLabel": "Free books",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "listening"
+  ],
+  "formats": [
+    "website",
+    "reading"
+  ],
+  "tags": [
+    "Japanese",
+    "Reading"
+  ],
+  "url": "https://tadoku.org/japanese/en/free-books-en/",
+  "domain": "tadoku.org",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-tadoku.jpg",
+  "imageAlt": "Tadoku Free Books official page screenshot",
+  "search": "Tadoku Free Books A collection of free Japanese graded readers with illustrated stories. The official page provides online reading, printable PDFs, and video options for selected books. 日语免费分级读物、多读和绘本 Start reading Japanese in small steps reading listening website reading Beginners building a reading habit and learners who want easier extensive reading. Choose a book that feels easy enough to enjoy without checking every word.",
+  "listing": "editorial"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "convertio",
+  "order": 119,
+  "name": "Convertio",
+  "purpose": "Convert files between formats",
+  "description": "Convert documents, images, audio, and video files in your browser.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Files are processed in the cloud; check current free limits.",
+    "Website languages confirmed: Chinese."
+  ],
+  "cost": "check",
+  "costLabel": "Check pricing",
+  "kinds": [
+    "tools"
+  ],
+  "languages": [],
+  "uiLanguages": [
+    "zh"
+  ],
+  "categories": [
+    "conversion",
+    "pdf",
+    "images",
+    "audio"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Files",
+    "Conversion"
+  ],
+  "url": "https://convertio.co/zh/",
+  "domain": "convertio.co",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-convertio.jpg",
+  "imageAlt": "Convertio homepage screenshot",
+  "search": "Convertio convertio.co Convert documents, images, audio, and video files in your browser. Files are processed in the cloud; check current free limits. File conversion Check pricing 文件 格式 转换 文档 图片 音频 视频 OCR",
+  "listing": "editorial"
+}

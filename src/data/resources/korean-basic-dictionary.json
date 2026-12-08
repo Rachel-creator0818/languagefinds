@@ -1,0 +1,43 @@
+{
+  "id": "korean-basic-dictionary",
+  "order": 56,
+  "name": "Korean-English Learners’ Dictionary",
+  "purpose": "Choose a Korean word with its meaning in context",
+  "description": "The National Institute of Korean Language’s learner dictionary offers Korean entries with English translations and category search. It is a useful companion when checking the meaning or pronunciation of a word before using it in writing.",
+  "audience": "Learners who want an official Korean reference alongside a course.",
+  "tryThis": "Look up a word from your draft, check its meaning, and revise the sentence if needed.",
+  "accessNotes": [
+    "The public English dictionary homepage was reviewed. Individual search results and pronunciation playback were not fully tested."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "en",
+    "ko"
+  ],
+  "categories": [
+    "dictionary",
+    "vocabulary",
+    "pronunciation",
+    "writing"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Korean"
+  ],
+  "url": "https://krdict.korean.go.kr/eng/mainAction",
+  "domain": "krdict.korean.go.kr",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-korean-basic-dictionary.jpg",
+  "imageAlt": "Korean-English Learners’ Dictionary official page screenshot",
+  "search": "Korean-English Learners’ Dictionary https://krdict.korean.go.kr/eng/mainAction Choose a Korean word with its meaning in context The National Institute of Korean Language’s learner dictionary offers Korean entries with English translations and category search. It is a useful companion when checking the meaning or pronunciation of a word before using it in writing. Learners who want an official Korean reference alongside a course. Look up a word from your draft, check its meaning, and revise the sentence if needed. dictionary vocabulary pronunciation writing website 韩语 한국어 词典 查词 词汇 单词 发音 写作 作文",
+  "listing": "editorial"
+}

@@ -1,0 +1,7 @@
+/feed /feed.xml 301
+/feed/ /feed.xml 301
+/search /resources/ 301
+/search/ /resources/ 301
+/japanese-vocabulary-quiz.html /tools/japanese-vocabulary-quiz/ 301
+/blog/page/1 /blog/ 301
+/blog/page/1/ /blog/ 301

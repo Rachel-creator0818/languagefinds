@@ -1,0 +1,48 @@
+{
+  "id": "espanol-con-maria",
+  "order": 65,
+  "name": "Español con María",
+  "purpose": "Explore Spanish through Latin American life and culture",
+  "description": "María’s learning site combines a teaching channel and podcast with courses in grammar, conjugation, pronunciation, and listening. Conversation rooms and individual classes add options for learners who want live practice.",
+  "audience": "Learners interested in Latin American Spanish and everyday interaction.",
+  "tryThis": "Choose a short video, repeat a useful exchange, and adapt it for a conversation of your own.",
+  "accessNotes": [
+    "Public channel and podcast material are separate from courses and classes. The screenshot was taken after rejecting optional cookies."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "es"
+  ],
+  "uiLanguages": [
+    "es"
+  ],
+  "categories": [
+    "listening",
+    "speaking",
+    "pronunciation",
+    "grammar",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast",
+    "course"
+  ],
+  "tags": [
+    "Spanish",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://espanolconmaria.com/",
+  "domain": "espanolconmaria.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-espanol-con-maria.jpg",
+  "imageAlt": "Español con María official page screenshot",
+  "search": "Español con María https://espanolconmaria.com/ Explore Spanish through Latin American life and culture María’s learning site combines a teaching channel and podcast with courses in grammar, conjugation, pronunciation, and listening. Conversation rooms and individual classes add options for learners who want live practice. Learners interested in Latin American Spanish and everyday interaction. Choose a short video, repeat a useful exchange, and adapt it for a conversation of your own. listening speaking pronunciation grammar shadowing website youtube podcast course 西语 西班牙语 听力 口语 发音 语法 跟读 影子跟读 油管 频道 视频 播客 音频",
+  "listing": "editorial"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "talk-to-me-in-korean",
+  "order": 97,
+  "name": "Talk To Me In Korean",
+  "purpose": "Build a Korean routine with structured lessons",
+  "description": "Korean study resources covering grammar, expressions, and listening. The official platform brings courses and study products together with its public teaching channels.",
+  "audience": "Korean learners who want guided study and practical everyday language.",
+  "tryThis": "Choose one course level and pair a lesson with a short listening session.",
+  "accessNotes": [
+    "Course subscriptions, books, and public video content have different access conditions."
+  ],
+  "cost": "trial",
+  "costLabel": "Sample lesson + paid subscription",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "courses",
+    "grammar",
+    "listening",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "youtube"
+  ],
+  "tags": [
+    "Korean",
+    "Course",
+    "YouTube"
+  ],
+  "url": "https://talktomeinkorean.com/",
+  "domain": "talktomeinkorean.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-talk-to-me-in-korean.jpg",
+  "imageAlt": "Talk To Me In Korean official page screenshot",
+  "search": "Talk To Me In Korean Korean study resources covering grammar, expressions, and listening. The official platform brings courses and study products together with its public teaching channels. 韩语系统课程、语法、听力和视频频道 Build a Korean routine with structured lessons courses grammar listening speaking website course youtube Korean learners who want guided study and practical everyday language. Choose one course level and pair a lesson with a short listening session.",
+  "listing": "editorial"
+}

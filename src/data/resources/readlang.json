@@ -1,0 +1,52 @@
+{
+  "id": "readlang",
+  "order": 88,
+  "name": "Readlang",
+  "purpose": "Turn reading into vocabulary practice",
+  "description": "Read articles and stories with on-demand translations. The site offers a reading library and a browser workflow for studying texts you choose yourself.",
+  "audience": "Independent readers who want to keep reading instead of switching constantly to a dictionary.",
+  "tryThis": "Read one short text and review a small number of useful words afterwards.",
+  "accessNotes": [
+    "Word, phrase, and AI-related allowances differ by plan. Check current limits before choosing a subscription."
+  ],
+  "cost": "free",
+  "costLabel": "Free + paid plans",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "pt",
+    "ru",
+    "nl"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "vocabulary",
+    "translation"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "extension"
+  ],
+  "tags": [
+    "Multiple languages",
+    "Reading",
+    "Extension"
+  ],
+  "url": "https://readlang.com/",
+  "domain": "readlang.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-readlang.jpg",
+  "imageAlt": "Readlang official page screenshot",
+  "search": "Readlang Read articles and stories with on-demand translations. The site offers a reading library and a browser workflow for studying texts you choose yourself. 外语文章阅读、点击翻译和词汇复习 Turn reading into vocabulary practice reading vocabulary translation website reading extension Independent readers who want to keep reading instead of switching constantly to a dictionary. Read one short text and review a small number of useful words afterwards.",
+  "listing": "editorial"
+}

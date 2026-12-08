@@ -1,0 +1,46 @@
+{
+  "id": "piece-of-french",
+  "order": 57,
+  "name": "Piece of French",
+  "purpose": "Learn French through everyday life videos",
+  "description": "Elsa uses everyday situations and understandable French to build listening confidence. The site links public videos alongside courses that add transcripts, vocabulary, flashcards, and exercises around video content.",
+  "audience": "Learners who enjoy lifestyle videos and want French in context.",
+  "tryThis": "Watch a short scene, note three expressions, and describe a similar moment from your day.",
+  "accessNotes": [
+    "Public YouTube videos are separate from paid course and video-club material."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "vocabulary",
+    "speaking",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "course"
+  ],
+  "tags": [
+    "French",
+    "YouTube",
+    "Course"
+  ],
+  "url": "https://www.pieceoffrench.com/",
+  "domain": "pieceoffrench.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-piece-of-french.jpg",
+  "imageAlt": "Piece of French official page screenshot",
+  "search": "Piece of French https://www.pieceoffrench.com/ Learn French through everyday life videos Elsa uses everyday situations and understandable French to build listening confidence. The site links public videos alongside courses that add transcripts, vocabulary, flashcards, and exercises around video content. Learners who enjoy lifestyle videos and want French in context. Watch a short scene, note three expressions, and describe a similar moment from your day. listening vocabulary speaking shadowing website youtube course 法语 法文 听力 词汇 单词 口语 跟读 影子跟读 油管 频道 视频",
+  "listing": "editorial"
+}

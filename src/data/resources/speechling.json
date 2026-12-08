@@ -1,0 +1,53 @@
+{
+  "id": "speechling",
+  "order": 74,
+  "name": "Speechling",
+  "purpose": "Listen, record, compare, repeat",
+  "description": "Practice speaking with recorded model sentences, your own recordings, and coach feedback. The site also links to dictation, listening, and vocabulary exercises.",
+  "audience": "Learners who want a repeatable speaking routine and feedback on pronunciation.",
+  "tryThis": "Listen to a model sentence, repeat it, and compare your recording before requesting feedback.",
+  "accessNotes": [
+    "An account is needed for coaching. Free feedback has limits; check the current plan rather than assuming unlimited coaching."
+  ],
+  "cost": "free",
+  "costLabel": "Free practice + paid coaching options",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "zh",
+    "ja",
+    "ko",
+    "de",
+    "it",
+    "pt",
+    "ru"
+  ],
+  "uiLanguages": [
+    "zh"
+  ],
+  "categories": [
+    "shadowing",
+    "pronunciation",
+    "listening",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "app"
+  ],
+  "tags": [
+    "Multiple languages",
+    "App"
+  ],
+  "url": "https://speechling.com/",
+  "domain": "speechling.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-speechling.jpg",
+  "imageAlt": "Speechling official page screenshot",
+  "search": "Speechling Practice speaking with recorded model sentences, your own recordings, and coach feedback. The site also links to dictation, listening, and vocabulary exercises. 多语种口语、录音对比和跟读 Listen, record, compare, repeat shadowing pronunciation listening speaking website app Learners who want a repeatable speaking routine and feedback on pronunciation. Listen to a model sentence, repeat it, and compare your recording before requesting feedback.",
+  "listing": "editorial"
+}

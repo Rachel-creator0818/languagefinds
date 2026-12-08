@@ -1,0 +1,47 @@
+{
+  "id": "british-council",
+  "order": 103,
+  "name": "British Council LearnEnglish",
+  "purpose": "Choose English practice by skill and level",
+  "description": "An English resource library combining reading, video, audio, grammar, and interactive exercises. The same official site also explains its separate self-study and teacher-led courses.",
+  "audience": "Learners who want to work on several skills within a structured resource library.",
+  "tryThis": "Choose one skill and a comfortable level, then complete an activity before moving to another topic.",
+  "accessNotes": [
+    "The resource library is free; live classes and self-study course products have separate fees. Some community features require an account."
+  ],
+  "cost": "free",
+  "costLabel": "Free resources + paid courses",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "writing",
+    "grammar",
+    "listening",
+    "speaking",
+    "vocabulary",
+    "courses"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "English",
+    "Course"
+  ],
+  "url": "https://learnenglish.britishcouncil.org/",
+  "domain": "learnenglish.britishcouncil.org",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-british-council.jpg",
+  "imageAlt": "British Council LearnEnglish official page screenshot",
+  "search": "British Council LearnEnglish An English resource library combining reading, video, audio, grammar, and interactive exercises. The same official site also explains its separate self-study and teacher-led courses. 英国文化协会英语听说读写、语法和课程 Choose English practice by skill and level reading writing grammar listening speaking vocabulary courses website course Learners who want to work on several skills within a structured resource library. Choose one skill and a comfortable level, then complete an activity before moving to another topic.",
+  "listing": "editorial"
+}

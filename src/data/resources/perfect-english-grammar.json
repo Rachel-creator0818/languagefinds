@@ -1,0 +1,42 @@
+{
+  "id": "perfect-english-grammar",
+  "order": 80,
+  "name": "Perfect English Grammar",
+  "purpose": "Understand a rule, then practise it",
+  "description": "English grammar explanations, exercises, and PDFs covering tenses, conditionals, reported speech, and more. A separate structured grammar course is also offered.",
+  "audience": "Learners who want to repair a specific grammar gap.",
+  "tryThis": "Choose one tense, read its explanation, and work through the matching exercises.",
+  "accessNotes": [
+    "The homepage distinguishes free materials from the complete grammar system."
+  ],
+  "cost": "free",
+  "costLabel": "Free materials + paid courses",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "writing"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "English",
+    "Course"
+  ],
+  "url": "https://www.perfect-english-grammar.com/",
+  "domain": "perfect-english-grammar.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-perfect-english-grammar.jpg",
+  "imageAlt": "Perfect English Grammar official page screenshot",
+  "search": "Perfect English Grammar English grammar explanations, exercises, and PDFs covering tenses, conditionals, reported speech, and more. A separate structured grammar course is also offered. 英语语法讲解、时态练习和资料 Understand a rule, then practise it grammar writing website course Learners who want to repair a specific grammar gap. Choose one tense, read its explanation, and work through the matching exercises.",
+  "listing": "editorial"
+}

@@ -1,0 +1,35 @@
+---
+import { render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { categories, getGuides, guideSlug } from "../lib/content";
+import { formatDate, withBase } from "../lib/paths";
+
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  return guides.map((guide) => ({
+    params: { slug: guideSlug(guide.id) },
+    props: { guide },
+  }));
+}
+
+const { guide } = Astro.props;
+const { Content } = await render(guide);
+const labels = new Map(categories.map((category) => [category.slug, category.label]));
+---
+
+<Base title={guide.data.title} description={guide.data.description} image={guide.data.image}>
+  <article class="page-hero narrow">
+    <p class="crumbs"><a href={withBase("/blog/")}>Blog</a></p>
+    <h1 class="page-title">{guide.data.title}</h1>
+    <p class="byline">
+      <time datetime={guide.data.date.toISOString()}>{formatDate(guide.data.date)}</time>
+      {guide.data.categories.map((slug) => (
+        <> · <a href={withBase(`/category/${slug}/`)}>{labels.get(slug) || slug}</a></>
+      ))}
+    </p>
+    {guide.data.description && <p class="lede">{guide.data.description}</p>}
+  </article>
+  <div class="narrow prose" style="padding-bottom:3rem">
+    <Content />
+  </div>
+</Base>

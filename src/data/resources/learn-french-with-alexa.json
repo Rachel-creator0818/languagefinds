@@ -1,0 +1,47 @@
+{
+  "id": "learn-french-with-alexa",
+  "order": 45,
+  "name": "Learn French with Alexa",
+  "purpose": "Follow a teacher through French step by step",
+  "description": "Alexa combines video explanations with structured French courses, exercises, quizzes, audio, and live lessons. Public videos and a podcast give you a way to try the teaching style before choosing a full program.",
+  "audience": "Learners who want an approachable teacher and an ordered course path.",
+  "tryThis": "Watch one short grammar lesson and answer its example questions aloud.",
+  "accessNotes": [
+    "Public videos and podcast material are separate from the Complete French Course and exam preparation courses."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "pronunciation",
+    "listening",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast",
+    "course"
+  ],
+  "tags": [
+    "French",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://learnfrenchwithalexa.com/",
+  "domain": "learnfrenchwithalexa.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-learn-french-with-alexa.jpg",
+  "imageAlt": "Learn French with Alexa official page screenshot",
+  "search": "Learn French with Alexa https://learnfrenchwithalexa.com/ Follow a teacher through French step by step Alexa combines video explanations with structured French courses, exercises, quizzes, audio, and live lessons. Public videos and a podcast give you a way to try the teaching style before choosing a full program. Learners who want an approachable teacher and an ordered course path. Watch one short grammar lesson and answer its example questions aloud. grammar pronunciation listening speaking website youtube podcast course 法语 法文 语法 发音 听力 口语 油管 频道 视频 播客 音频",
+  "listing": "editorial"
+}

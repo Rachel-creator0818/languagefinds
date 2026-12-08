@@ -1,0 +1,43 @@
+{
+  "id": "mirinae",
+  "order": 112,
+  "name": "Mirinae",
+  "purpose": "Make sense of Korean sentences",
+  "description": "Explore Korean sentences and their grammar, with lessons and a learning library.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Registration and a trial offer are shown on the website.",
+    "Website languages confirmed: Chinese."
+  ],
+  "cost": "trial",
+  "costLabel": "Trial / paid",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "zh"
+  ],
+  "categories": [
+    "grammar",
+    "courses"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "Korean",
+    "Grammar"
+  ],
+  "url": "https://mirinae.io/",
+  "domain": "mirinae.io",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-mirinae.jpg",
+  "imageAlt": "Mirinae homepage screenshot",
+  "search": "Mirinae mirinae.io Explore Korean sentences and their grammar, with lessons and a learning library. Registration and a trial offer are shown on the website. Grammar Trial / paid 韩语 韩国语 한국어 语法 句子 分析",
+  "listing": "editorial"
+}

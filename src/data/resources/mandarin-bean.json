@@ -1,0 +1,45 @@
+{
+  "id": "mandarin-bean",
+  "order": 87,
+  "name": "Mandarin Bean",
+  "purpose": "Read Chinese with pinyin and audio",
+  "description": "Graded Chinese reading lessons with word translations, pinyin, teacher-recorded audio, and simplified or traditional text. The site also offers grammar practice and HSK preparation.",
+  "audience": "Chinese learners who want supported reading at a chosen difficulty.",
+  "tryThis": "Read a short lesson once with pinyin hidden, then listen and check unfamiliar words.",
+  "accessNotes": [
+    "The free-access statement applies to graded reading lessons; do not assume every extra product is free."
+  ],
+  "cost": "public",
+  "costLabel": "Free graded reading lessons",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "listening",
+    "grammar"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "course"
+  ],
+  "tags": [
+    "Chinese",
+    "Reading",
+    "Course"
+  ],
+  "url": "https://mandarinbean.com/",
+  "domain": "mandarinbean.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-mandarin-bean.jpg",
+  "imageAlt": "Mandarin Bean official page screenshot",
+  "search": "Mandarin Bean Graded Chinese reading lessons with word translations, pinyin, teacher-recorded audio, and simplified or traditional text. The site also offers grammar practice and HSK preparation. 中文分级阅读、拼音、听力和HSK语法 Read Chinese with pinyin and audio reading listening grammar website reading course Chinese learners who want supported reading at a chosen difficulty. Read a short lesson once with pinyin hidden, then listen and check unfamiliar words.",
+  "listing": "editorial"
+}

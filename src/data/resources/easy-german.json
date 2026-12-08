@@ -1,0 +1,45 @@
+{
+  "id": "easy-german",
+  "order": 93,
+  "name": "Easy German",
+  "purpose": "Hear German as it is spoken on the street",
+  "description": "Street interviews and everyday conversations with German and English subtitles. Super Easy German offers slower material, and a separate podcast supports longer listening sessions.",
+  "audience": "Learners who want real voices and everyday topics with subtitle support.",
+  "tryThis": "Watch a short interview, then replay one answer and imitate its phrasing.",
+  "accessNotes": [
+    "Interactive transcripts, exercises, and community features are membership offerings."
+  ],
+  "cost": "free",
+  "costLabel": "Free videos + membership extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "shadowing",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast"
+  ],
+  "tags": [
+    "German",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://www.easygerman.org/",
+  "domain": "easygerman.org",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-easy-german.jpg",
+  "imageAlt": "Easy German official page screenshot",
+  "search": "Easy German Street interviews and everyday conversations with German and English subtitles. Super Easy German offers slower material, and a separate podcast supports longer listening sessions. 德语街访、双语字幕、慢速视频和播客 Hear German as it is spoken on the street listening shadowing speaking website youtube podcast Learners who want real voices and everyday topics with subtitle support. Watch a short interview, then replay one answer and imitate its phrasing.",
+  "listing": "editorial"
+}

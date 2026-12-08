@@ -1,0 +1,68 @@
+{
+  "id": "forvo",
+  "order": 108,
+  "name": "Forvo",
+  "purpose": "Hear how words are pronounced",
+  "description": "Hear words pronounced by speakers around the world, from Japanese to Arabic.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Public search; an account is needed for audio downloads.",
+    "Website languages confirmed: English, German, Spanish, French, Italian, Japanese, Dutch, Polish, Portuguese, Russian, Turkish, Chinese."
+  ],
+  "cost": "public",
+  "costLabel": "Open access",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "ja",
+    "ko",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "it",
+    "zh",
+    "ru",
+    "ar",
+    "nl",
+    "pl",
+    "tr",
+    "uk"
+  ],
+  "uiLanguages": [
+    "en",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "nl",
+    "pl",
+    "pt",
+    "ru",
+    "tr",
+    "zh"
+  ],
+  "categories": [
+    "pronunciation",
+    "dictionary",
+    "listening"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Many languages",
+    "Pronunciation"
+  ],
+  "url": "https://forvo.com/",
+  "domain": "forvo.com",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-forvo.jpg",
+  "imageAlt": "Forvo homepage screenshot",
+  "search": "Forvo forvo.com Hear words pronounced by speakers around the world, from Japanese to Arabic. Public search; an account is needed for audio downloads. Pronunciation Open access 发音 真人 朗读 读音 语言",
+  "listing": "editorial"
+}

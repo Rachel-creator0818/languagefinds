@@ -1,0 +1,69 @@
+[
+  {
+    "slug": "japanese",
+    "label": "Japanese",
+    "description": "Reviews, comparisons, and practical guides for choosing language learning tools.",
+    "posts": [
+      "jpdb-vs-anki-japanese",
+      "lingopie-vs-migaku",
+      "lingopie-japanese-review",
+      "best-japanese-magazines-for-learners",
+      "renshuu-review",
+      "yuyu-japanese-podcast-review",
+      "how-to-learn-japanese-vocabulary",
+      "todaii-japanese-review",
+      "japanese-podcasts"
+    ]
+  },
+  {
+    "slug": "korean",
+    "label": "Korean",
+    "description": "Reviews, comparisons, and practical guides for choosing language learning tools.",
+    "posts": [
+      "teuida-vs-lingodeer-korean",
+      "best-korean-textbooks-for-self-study",
+      "best-streaming-services-to-learn-korean",
+      "how-to-read-korean-faster",
+      "how-to-improve-korean-listening",
+      "best-korean-variety-shows-to-learn-korean",
+      "best-youtube-channels-to-learn-korean",
+      "how-to-learn-korean-vocabulary",
+      "best-korean-learning-books",
+      "best-kdramas-to-learn-korean"
+    ]
+  },
+  {
+    "slug": "french",
+    "label": "French",
+    "description": "Listening, expressions and small discoveries from everyday French.",
+    "posts": [
+      "best-youtube-channels-to-learn-french"
+    ]
+  },
+  {
+    "slug": "english",
+    "label": "English",
+    "description": "Reviews, comparisons, and practical guides for choosing language learning tools.",
+    "posts": [
+      "how-to-improve-english-listening-skills"
+    ]
+  },
+  {
+    "slug": "spanish",
+    "label": "Spanish",
+    "description": "Reviews, comparisons, and practical guides for choosing language learning tools.",
+    "posts": [
+      "language-transfer-spanish-too-fast"
+    ]
+  },
+  {
+    "slug": "learn-better",
+    "label": "Learn Better",
+    "description": "Reviews, comparisons, and practical guides for choosing language learning tools.",
+    "posts": [
+      "best-ai-grammar-checker",
+      "shadowing-for-language-learning",
+      "how-to-use-chatgpt-to-check-grammar"
+    ]
+  }
+]

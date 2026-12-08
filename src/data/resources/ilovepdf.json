@@ -1,0 +1,40 @@
+{
+  "id": "ilovepdf",
+  "order": 116,
+  "name": "iLovePDF",
+  "purpose": "Everyday tools for your PDF files",
+  "description": "Merge, split, compress, and convert PDFs with a collection of browser tools.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "File, batch, and advanced-feature limits vary by plan.",
+    "Website languages confirmed: English."
+  ],
+  "cost": "free",
+  "costLabel": "Free + paid",
+  "kinds": [
+    "tools"
+  ],
+  "languages": [],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "pdf",
+    "conversion"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "PDF",
+    "Documents"
+  ],
+  "url": "https://www.ilovepdf.com/",
+  "domain": "ilovepdf.com",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-ilovepdf.jpg",
+  "imageAlt": "iLovePDF homepage screenshot",
+  "search": "iLovePDF ilovepdf.com Merge, split, compress, and convert PDFs with a collection of browser tools. File, batch, and advanced-feature limits vary by plan. PDF & documents Free + paid 文档 文件 合并 拆分 压缩 转换 编辑",
+  "listing": "editorial"
+}

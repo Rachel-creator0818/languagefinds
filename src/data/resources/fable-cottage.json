@@ -1,0 +1,48 @@
+{
+  "id": "fable-cottage",
+  "order": 90,
+  "name": "The Fable Cottage",
+  "purpose": "Read and listen to familiar tales",
+  "description": "Bilingual retellings of stories for language learners, with audio and animated-story options. Familiar plots let you concentrate on the language rather than an unfamiliar storyline.",
+  "audience": "Learners who enjoy narrative reading and families studying together.",
+  "tryThis": "Choose the same story in your target language and listen after a first reading.",
+  "accessNotes": [
+    "Membership includes additional audio and video. Available languages and media vary by story."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "it"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "listening"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "video"
+  ],
+  "tags": [
+    "Multiple languages",
+    "Reading",
+    "Video"
+  ],
+  "url": "https://www.thefablecottage.com/",
+  "domain": "thefablecottage.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-fable-cottage.jpg",
+  "imageAlt": "The Fable Cottage official page screenshot",
+  "search": "The Fable Cottage Bilingual retellings of stories for language learners, with audio and animated-story options. Familiar plots let you concentrate on the language rather than an unfamiliar storyline. 英法德西意双语故事、音频和动画 Read and listen to familiar tales reading listening website reading video Learners who enjoy narrative reading and families studying together. Choose the same story in your target language and listen after a first reading.",
+  "listing": "editorial"
+}

@@ -1,0 +1,70 @@
+---
+import type { Resource } from "../lib/types";
+import { LANGUAGE_LABELS } from "../lib/content";
+import { withBase } from "../lib/paths";
+
+interface Props {
+  resource: Resource;
+  heading?: "h2" | "h3";
+}
+
+const { resource, heading = "h2" } = Astro.props;
+const Heading = heading;
+const languageNames = resource.languages
+  .map((code) => LANGUAGE_LABELS[code] || code)
+  .slice(0, 4);
+---
+
+<article
+  class="resource-card"
+  id={`resource-${resource.id}`}
+  data-resource
+  data-id={resource.id}
+  data-kind={resource.kinds.join(" ")}
+  data-langs={resource.languages.join(" ")}
+  data-ui={resource.uiLanguages.join(" ")}
+  data-category={resource.categories.join(" ")}
+  data-format={resource.formats.join(" ")}
+  data-cost={resource.cost}
+  data-search={resource.search}
+>
+  <figure class="shot">
+    {resource.image && (
+      <img src={withBase(resource.image)} alt={resource.imageAlt || `${resource.name} screenshot`} loading="lazy" />
+    )}
+    <figcaption>
+      <span>{resource.domain}</span>
+      <span>{resource.captured}</span>
+    </figcaption>
+  </figure>
+  <div class="card-copy">
+    <Heading>
+      <a href={withBase(`/resources/${resource.id}/`)}>{resource.name}</a>
+    </Heading>
+    <p class="purpose">{resource.purpose}</p>
+    <p>{resource.description}</p>
+    {resource.audience && (
+      <p class="audience"><strong>Good for:</strong> {resource.audience}</p>
+    )}
+    <div class="tag-row">
+      {languageNames.map((name) => <span class="tag">{name}</span>)}
+      {resource.tags.filter((tag) => !languageNames.includes(tag)).slice(0, 3).map((tag) => <span class="tag">{tag}</span>)}
+    </div>
+    <p>
+      {resource.listing === "paid" ? (
+        <span class="cost paid">Paid listing</span>
+      ) : (
+        <span class="cost">{resource.costLabel}</span>
+      )}
+    </p>
+    <div class="actions">
+      <a href={resource.url} rel="noopener noreferrer" target="_blank">Visit website</a>
+      <a href={withBase(`/resources/${resource.id}/`)}>Details</a>
+    </div>
+    <details>
+      <summary>Study tips & access</summary>
+      {resource.tryThis && <p><strong>Try this:</strong> {resource.tryThis}</p>}
+      {resource.accessNotes.map((note) => <p>{note}</p>)}
+    </details>
+  </div>
+</article>

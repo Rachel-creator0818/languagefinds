@@ -1,0 +1,45 @@
+{
+  "id": "kanshudo",
+  "order": 19,
+  "name": "Kanshudo",
+  "purpose": "Connect kanji, words, and grammar in one study system",
+  "description": "Kanshudo combines dictionaries, lessons, readings, games, and spaced-repetition flashcards. Its study recommendations and progress tracking are intended to help you review Japanese as connected skills rather than isolated lists.",
+  "audience": "Self-study learners who want organized kanji and vocabulary review.",
+  "tryThis": "Review a small word set, then read a passage where those words appear.",
+  "accessNotes": [
+    "Free use requires a login and has caps on some features. Pro access is separate."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "vocabulary",
+    "grammar",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "Japanese",
+    "Course",
+    "Reading"
+  ],
+  "url": "https://www.kanshudo.com/",
+  "domain": "kanshudo.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-kanshudo.jpg",
+  "imageAlt": "Kanshudo official page screenshot",
+  "search": "Kanshudo https://www.kanshudo.com/ Connect kanji, words, and grammar in one study system Kanshudo combines dictionaries, lessons, readings, games, and spaced-repetition flashcards. Its study recommendations and progress tracking are intended to help you review Japanese as connected skills rather than isolated lists. Self-study learners who want organized kanji and vocabulary review. Review a small word set, then read a passage where those words appear. vocabulary grammar reading website course reading 日语 日本語 词汇 单词 语法 阅读 阅读",
+  "listing": "editorial"
+}

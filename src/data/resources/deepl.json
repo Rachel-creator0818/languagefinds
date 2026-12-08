@@ -1,0 +1,59 @@
+{
+  "id": "deepl",
+  "order": 113,
+  "name": "DeepL",
+  "purpose": "Translate text & documents",
+  "description": "Translate text and documents between languages, with a free text translator.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Document translation and other features have separate limits.",
+    "Website languages confirmed: Chinese."
+  ],
+  "cost": "free",
+  "costLabel": "Free + paid",
+  "kinds": [
+    "learn",
+    "tools"
+  ],
+  "languages": [
+    "zh",
+    "en",
+    "ja",
+    "ko",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "it",
+    "ru",
+    "ar",
+    "id",
+    "vi",
+    "nl",
+    "pl",
+    "tr",
+    "uk"
+  ],
+  "uiLanguages": [
+    "zh"
+  ],
+  "categories": [
+    "translation",
+    "writing"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Many languages",
+    "Translation"
+  ],
+  "url": "https://www.deepl.com/translator",
+  "domain": "deepl.com",
+  "captured": "Homepage · cookie notice visible",
+  "image": "/media/uploads/2026/10/lf-directory-deepl.jpg",
+  "imageAlt": "DeepL homepage screenshot",
+  "search": "DeepL deepl.com Translate text and documents between languages, with a free text translator. Document translation and other features have separate limits. Translation Free + paid 翻译 翻訳 翻譯 翻译器 中文 英语 日语 韩语 法语 德语 西语 印度尼西亚 印尼 越南",
+  "listing": "editorial"
+}

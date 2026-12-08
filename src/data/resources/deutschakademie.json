@@ -1,0 +1,44 @@
+{
+  "id": "deutschakademie",
+  "order": 34,
+  "name": "DeutschAkademie Grammar Trainer",
+  "purpose": "Work through German grammar by level or topic",
+  "description": "A free online grammar trainer with exercises organized from A1 to C1 and by grammar topic. The learning hub also links grammar explanations, exam practice, an introductory audio course, and downloadable reference tables.",
+  "audience": "Learners who want targeted practice with cases, tenses, or sentence patterns.",
+  "tryThis": "Choose a weak grammar topic and explain your mistakes after completing a short exercise set.",
+  "accessNotes": [
+    "The online learning hub advertises free material. Taught language-school courses are separate paid services. The screenshot uses essential cookies only."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "de"
+  ],
+  "categories": [
+    "grammar",
+    "listening",
+    "reading",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "course"
+  ],
+  "tags": [
+    "German",
+    "Course"
+  ],
+  "url": "https://www.deutschakademie.de/online-deutschkurs/",
+  "domain": "deutschakademie.de",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-deutschakademie.jpg",
+  "imageAlt": "DeutschAkademie Grammar Trainer official page screenshot",
+  "search": "DeutschAkademie Grammar Trainer https://www.deutschakademie.de/online-deutschkurs/ Work through German grammar by level or topic A free online grammar trainer with exercises organized from A1 to C1 and by grammar topic. The learning hub also links grammar explanations, exam practice, an introductory audio course, and downloadable reference tables. Learners who want targeted practice with cases, tenses, or sentence patterns. Choose a weak grammar topic and explain your mistakes after completing a short exercise set. grammar listening reading speaking website course 德语 德文 语法 听力 阅读 口语",
+  "listing": "editorial"
+}

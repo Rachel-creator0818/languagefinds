@@ -1,0 +1,47 @@
+{
+  "id": "engvid",
+  "order": 24,
+  "name": "engVid",
+  "purpose": "Get a teacher’s explanation of a specific problem",
+  "description": "An English video lesson library with multiple teachers, topics, and difficulty labels. Lessons cover practical grammar, essay writing, everyday expressions, and the connected speech that makes real conversations difficult to follow.",
+  "audience": "Learners who understand a rule better when a teacher explains examples.",
+  "tryThis": "Watch one writing lesson and revise a paragraph using just that lesson’s advice.",
+  "accessNotes": [
+    "Lessons are publicly viewable. Teacher services or products linked from lessons are separate."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "writing",
+    "speaking",
+    "listening",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "course"
+  ],
+  "tags": [
+    "English",
+    "YouTube",
+    "Course"
+  ],
+  "url": "https://www.engvid.com/",
+  "domain": "engvid.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-engvid.jpg",
+  "imageAlt": "engVid official page screenshot",
+  "search": "engVid https://www.engvid.com/ Get a teacher’s explanation of a specific problem An English video lesson library with multiple teachers, topics, and difficulty labels. Lessons cover practical grammar, essay writing, everyday expressions, and the connected speech that makes real conversations difficult to follow. Learners who understand a rule better when a teacher explains examples. Watch one writing lesson and revise a paragraph using just that lesson’s advice. grammar writing speaking listening vocabulary website youtube course 英语 英文 语法 写作 作文 口语 听力 词汇 单词 油管 频道 视频",
+  "listing": "editorial"
+}

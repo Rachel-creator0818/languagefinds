@@ -1,0 +1,60 @@
+{
+  "id": "lingq",
+  "order": 72,
+  "name": "LingQ",
+  "purpose": "Keep reading, listening, and saving words in context",
+  "description": "LingQ combines a multilingual content library with audio, text, word tracking, and content-import tools. It lets you build a learning routine around books, videos, and topics you actually want to understand.",
+  "audience": "Learners who want longer reading and listening sessions with vocabulary support.",
+  "tryThis": "Choose a short lesson, listen while reading, and return to the words you marked the next day.",
+  "accessNotes": [
+    "Account and paid-plan limits apply, especially to saved words and imports. The screenshot shows the Chinese homepage. Imports may depend on third-party access."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "ja",
+    "ko",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "pt",
+    "zh",
+    "ru",
+    "ar",
+    "nl",
+    "pl",
+    "tr"
+  ],
+  "uiLanguages": [
+    "zh"
+  ],
+  "categories": [
+    "reading",
+    "listening",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "app",
+    "extension"
+  ],
+  "tags": [
+    "Multilingual",
+    "Reading",
+    "App"
+  ],
+  "url": "https://www.lingq.com/zh-cn/",
+  "domain": "lingq.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-lingq.jpg",
+  "imageAlt": "LingQ official page screenshot",
+  "search": "LingQ https://www.lingq.com/zh-cn/ Keep reading, listening, and saving words in context LingQ combines a multilingual content library with audio, text, word tracking, and content-import tools. It lets you build a learning routine around books, videos, and topics you actually want to understand. Learners who want longer reading and listening sessions with vocabulary support. Choose a short lesson, listen while reading, and return to the words you marked the next day. reading listening vocabulary shadowing website reading app extension 英语 英文 日语 日本語 韩语 한국어 法语 法文 德语 德文 西语 西班牙语 阅读 听力 词汇 单词 跟读 影子跟读 阅读 应用 软件",
+  "listing": "editorial"
+}

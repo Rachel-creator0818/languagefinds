@@ -1,0 +1,46 @@
+{
+  "id": "francaisfacile",
+  "order": 21,
+  "name": "FrançaisFacile.com",
+  "purpose": "Drill a French rule until it becomes familiar",
+  "description": "A large French learning site with lessons, spelling and grammar exercises, vocabulary activities, and member forums. Its reference tools help you move between studying a rule and checking how to use it.",
+  "audience": "Learners who like lots of short, targeted exercises.",
+  "tryThis": "Choose one spelling or grammar exercise and write down why each correction is needed.",
+  "accessNotes": [
+    "The site describes its learning resources as free. Member activities and forums may require an account."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "fr"
+  ],
+  "categories": [
+    "grammar",
+    "writing",
+    "vocabulary",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "community"
+  ],
+  "tags": [
+    "French",
+    "Course",
+    "Community"
+  ],
+  "url": "https://www.francaisfacile.com/",
+  "domain": "francaisfacile.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-francaisfacile.jpg",
+  "imageAlt": "FrançaisFacile.com official page screenshot",
+  "search": "FrançaisFacile.com https://www.francaisfacile.com/ Drill a French rule until it becomes familiar A large French learning site with lessons, spelling and grammar exercises, vocabulary activities, and member forums. Its reference tools help you move between studying a rule and checking how to use it. Learners who like lots of short, targeted exercises. Choose one spelling or grammar exercise and write down why each correction is needed. grammar writing vocabulary reading website course community 法语 法文 语法 写作 作文 词汇 单词 阅读 社区 论坛",
+  "listing": "editorial"
+}

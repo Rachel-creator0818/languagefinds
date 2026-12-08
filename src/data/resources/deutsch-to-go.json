@@ -1,0 +1,44 @@
+{
+  "id": "deutsch-to-go",
+  "order": 64,
+  "name": "Deutsch-to-go",
+  "purpose": "Fit a short German listening task into your day",
+  "description": "Short German audio texts are organized into easier, medium, and harder groups. Listening and vocabulary questions, together with readable texts, make each topic suitable for a focused comprehension session.",
+  "audience": "Learners who want short audio with a specific follow-up task.",
+  "tryThis": "Listen without reading, answer the questions, then use the text to review missed words.",
+  "accessNotes": [
+    "Personal website use is described as free. The site prohibits downloading its audio and has separate licensing rules for reuse."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "de"
+  ],
+  "categories": [
+    "listening",
+    "reading",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "reading"
+  ],
+  "tags": [
+    "German",
+    "Reading"
+  ],
+  "url": "https://www.deutsch-to-go.de/",
+  "domain": "deutsch-to-go.de",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-deutsch-to-go.jpg",
+  "imageAlt": "Deutsch-to-go official page screenshot",
+  "search": "Deutsch-to-go https://www.deutsch-to-go.de/ Fit a short German listening task into your day Short German audio texts are organized into easier, medium, and harder groups. Listening and vocabulary questions, together with readable texts, make each topic suitable for a focused comprehension session. Learners who want short audio with a specific follow-up task. Listen without reading, answer the questions, then use the text to review missed words. listening reading vocabulary shadowing website reading 德语 德文 听力 阅读 词汇 单词 跟读 影子跟读 阅读",
+  "listing": "editorial"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "du-chinese",
+  "order": 89,
+  "name": "Du Chinese",
+  "purpose": "Learn Chinese through graded stories",
+  "description": "Chinese stories and articles with native-speaker audio, word meanings, translations, grammar help, and saved vocabulary. Available on the web, iOS, and Android.",
+  "audience": "Chinese learners who want sustained reading and listening on mobile or desktop.",
+  "tryThis": "Choose a story at a comfortable level and listen again after reading the chapter.",
+  "accessNotes": [
+    "A free chapter is offered on the homepage; full-library access and current plans should be checked separately."
+  ],
+  "cost": "free",
+  "costLabel": "Free chapters + subscription options",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "listening",
+    "grammar",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "app"
+  ],
+  "tags": [
+    "Chinese",
+    "Reading",
+    "App"
+  ],
+  "url": "https://duchinese.net/",
+  "domain": "duchinese.net",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-du-chinese.jpg",
+  "imageAlt": "Du Chinese official page screenshot",
+  "search": "Du Chinese Chinese stories and articles with native-speaker audio, word meanings, translations, grammar help, and saved vocabulary. Available on the web, iOS, and Android. 中文分级故事、听读和词汇学习 Learn Chinese through graded stories reading listening grammar vocabulary website reading app Chinese learners who want sustained reading and listening on mobile or desktop. Choose a story at a comfortable level and listen again after reading the chapter.",
+  "listing": "editorial"
+}

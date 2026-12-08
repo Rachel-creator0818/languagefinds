@@ -1,0 +1,44 @@
+{
+  "id": "culips",
+  "order": 98,
+  "name": "Culips English Podcast",
+  "purpose": "Learn everyday English through conversations",
+  "description": "Podcast lessons about everyday expressions and natural English conversation. The site groups episodes into series so you can choose a style of listening practice.",
+  "audience": "Learners who want conversational English and repeat listening rather than news alone.",
+  "tryThis": "Choose a short conversation and replay a few useful exchanges before trying them aloud.",
+  "accessNotes": [
+    "Public episodes and membership study guides have different access conditions; check what is included in each episode."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "shadowing",
+    "vocabulary",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "podcast"
+  ],
+  "tags": [
+    "English",
+    "Podcast"
+  ],
+  "url": "https://esl.culips.com/",
+  "domain": "esl.culips.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-culips.jpg",
+  "imageAlt": "Culips English Podcast official page screenshot",
+  "search": "Culips English Podcast Podcast lessons about everyday expressions and natural English conversation. The site groups episodes into series so you can choose a style of listening practice. 日常英语播客、表达、听力和跟读 Learn everyday English through conversations listening shadowing vocabulary speaking website podcast Learners who want conversational English and repeat listening rather than news alone. Choose a short conversation and replay a few useful exchanges before trying them aloud.",
+  "listing": "editorial"
+}

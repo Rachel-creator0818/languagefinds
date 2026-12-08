@@ -1,0 +1,47 @@
+{
+  "id": "deutsch-info",
+  "order": 4,
+  "name": "deutsch.info",
+  "purpose": "Learn German with explanations in different languages",
+  "description": "A multilingual German learning platform with courses from A1 to B2, grammar explanations, audio-visual materials, games, and a media library. Practical information about life in Germany and Austria adds context to the lessons.",
+  "audience": "Beginners and intermediate learners who want guided study and everyday context.",
+  "tryThis": "Complete one course section and use its new grammar in three personal sentences.",
+  "accessNotes": [
+    "The platform advertises free learning and registration. The screenshot shows its English interface."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "de"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "courses",
+    "grammar",
+    "reading",
+    "listening",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "German",
+    "Course",
+    "Reading"
+  ],
+  "url": "https://deutsch.info/",
+  "domain": "deutsch.info",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-deutsch-info.jpg",
+  "imageAlt": "deutsch.info official page screenshot",
+  "search": "deutsch.info https://deutsch.info/ Learn German with explanations in different languages A multilingual German learning platform with courses from A1 to B2, grammar explanations, audio-visual materials, games, and a media library. Practical information about life in Germany and Austria adds context to the lessons. Beginners and intermediate learners who want guided study and everyday context. Complete one course section and use its new grammar in three personal sentences. courses grammar reading listening vocabulary website course reading 德语 德文 课程 语法 阅读 听力 词汇 单词 阅读",
+  "listing": "editorial"
+}

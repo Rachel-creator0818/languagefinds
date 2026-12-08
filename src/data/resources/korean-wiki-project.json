@@ -1,0 +1,46 @@
+{
+  "id": "korean-wiki-project",
+  "order": 50,
+  "name": "Korean Wiki Project",
+  "purpose": "Explore a community-built Korean reference",
+  "description": "A collaborative reference covering Hangeul, grammar, vocabulary, idioms, proverbs, and slang. The site also links to drills and interactive learning material, making it useful when you need a second explanation of a pattern.",
+  "audience": "Learners who can compare references and check examples carefully.",
+  "tryThis": "Look up one pattern you met in a lesson and compare its examples with your textbook.",
+  "accessNotes": [
+    "The site explicitly says many articles are incomplete. Community contributions vary in coverage; cross-check important points."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "vocabulary",
+    "reading",
+    "pronunciation"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "community"
+  ],
+  "tags": [
+    "Korean",
+    "Reading",
+    "Community"
+  ],
+  "url": "https://www.koreanwikiproject.com/wiki/Main_Page",
+  "domain": "koreanwikiproject.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-korean-wiki-project.jpg",
+  "imageAlt": "Korean Wiki Project official page screenshot",
+  "search": "Korean Wiki Project https://www.koreanwikiproject.com/wiki/Main_Page Explore a community-built Korean reference A collaborative reference covering Hangeul, grammar, vocabulary, idioms, proverbs, and slang. The site also links to drills and interactive learning material, making it useful when you need a second explanation of a pattern. Learners who can compare references and check examples carefully. Look up one pattern you met in a lesson and compare its examples with your textbook. grammar vocabulary reading pronunciation website reading community 韩语 한국어 语法 词汇 单词 阅读 发音 阅读 社区 论坛",
+  "listing": "editorial"
+}

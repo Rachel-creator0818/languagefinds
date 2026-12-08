@@ -1,0 +1,50 @@
+{
+  "id": "langcorrect",
+  "order": 78,
+  "name": "LangCorrect",
+  "purpose": "Write and exchange corrections",
+  "description": "Publish writing in a language you are learning and exchange corrections with other learners. The focus is producing your own sentences and learning from feedback.",
+  "audience": "Learners who want people to respond to their writing rather than only an automated checker.",
+  "tryThis": "Write a short diary entry with one question about a phrase you are unsure of.",
+  "accessNotes": [
+    "An account is needed to participate; correction timing and availability depend on the community."
+  ],
+  "cost": "public",
+  "costLabel": "Free peer correction community",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en",
+    "ja",
+    "ko",
+    "zh",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "pt"
+  ],
+  "uiLanguages": [
+    "zh"
+  ],
+  "categories": [
+    "writing",
+    "grammar"
+  ],
+  "formats": [
+    "website",
+    "community"
+  ],
+  "tags": [
+    "Multiple languages",
+    "Community"
+  ],
+  "url": "https://langcorrect.com/",
+  "domain": "langcorrect.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-langcorrect.jpg",
+  "imageAlt": "LangCorrect official page screenshot",
+  "search": "LangCorrect Publish writing in a language you are learning and exchange corrections with other learners. The focus is producing your own sentences and learning from feedback. 多语种写作互改社区 Write and exchange corrections writing grammar website community Learners who want people to respond to their writing rather than only an automated checker. Write a short diary entry with one question about a phrase you are unsure of.",
+  "listing": "editorial"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "rfi-francais-facile",
+  "order": 9,
+  "name": "Le français facile avec RFI",
+  "purpose": "Use the news for French listening and reading",
+  "description": "RFI combines learner podcasts, the Journal en français facile, and exercises organized by level. News, culture, vocabulary, and bilingual series offer alternatives to a traditional course dialogue.",
+  "audience": "Learners who want regular French audio and a task to work on afterward.",
+  "tryThis": "Listen to a short extract, check the supporting text, and retell one news item aloud.",
+  "accessNotes": [
+    "Public learning pages were reviewed. The screenshot was taken after rejecting optional cookies."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "fr"
+  ],
+  "categories": [
+    "listening",
+    "reading",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "podcast",
+    "reading"
+  ],
+  "tags": [
+    "French",
+    "Podcast",
+    "Reading"
+  ],
+  "url": "https://francaisfacile.rfi.fr/fr/",
+  "domain": "francaisfacile.rfi.fr",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-rfi-francais-facile.jpg",
+  "imageAlt": "Le français facile avec RFI official page screenshot",
+  "search": "Le français facile avec RFI https://francaisfacile.rfi.fr/fr/ Use the news for French listening and reading RFI combines learner podcasts, the Journal en français facile, and exercises organized by level. News, culture, vocabulary, and bilingual series offer alternatives to a traditional course dialogue. Learners who want regular French audio and a task to work on afterward. Listen to a short extract, check the supporting text, and retell one news item aloud. listening reading vocabulary shadowing website podcast reading 法语 法文 听力 阅读 词汇 单词 跟读 影子跟读 播客 音频 阅读",
+  "listing": "editorial"
+}

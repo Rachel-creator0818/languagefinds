@@ -1,0 +1,45 @@
+{
+  "id": "easy-french",
+  "order": 106,
+  "name": "Easy French",
+  "purpose": "French conversations with bilingual subtitles",
+  "description": "Street interviews and everyday topics with French and English subtitles, plus slower Super Easy videos. A separate podcast offers longer conversations about life in France.",
+  "audience": "French learners who want real conversations with support for understanding them.",
+  "tryThis": "Start with a Super Easy video, then try one short answer from a street interview.",
+  "accessNotes": [
+    "Interactive transcripts, vocabulary helpers, and extra study material are member features. The screenshot is the official network page."
+  ],
+  "cost": "free",
+  "costLabel": "Free videos + membership extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "speaking",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "podcast"
+  ],
+  "tags": [
+    "French",
+    "YouTube",
+    "Podcast"
+  ],
+  "url": "https://www.easy-languages.org/easy-french",
+  "domain": "easy-languages.org",
+  "captured": "Official page · notices visible",
+  "image": "/media/uploads/2026/10/lf-directory-easy-french.jpg",
+  "imageAlt": "Easy French official page screenshot",
+  "search": "Easy French Street interviews and everyday topics with French and English subtitles, plus slower Super Easy videos. A separate podcast offers longer conversations about life in France. 法语街访、双语字幕、慢速视频和播客 French conversations with bilingual subtitles listening speaking shadowing website youtube podcast French learners who want real conversations with support for understanding them. Start with a Super Easy video, then try one short answer from a street interview.",
+  "listing": "editorial"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "satori-reader",
+  "order": 84,
+  "name": "Satori Reader",
+  "purpose": "Read Japanese stories with detailed support",
+  "description": "Stories and articles with audio, contextual definitions, grammar notes, and adjustable kanji or furigana. The service is designed to support the move into intermediate Japanese reading.",
+  "audience": "Intermediate learners who find unsupported native reading too slow.",
+  "tryThis": "Read one episode, listen to its narration, and revisit the grammar notes for difficult sentences.",
+  "accessNotes": [
+    "Web and mobile options are visible. Check the current sample catalogue and subscription access."
+  ],
+  "cost": "check",
+  "costLabel": "Check current pricing",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "listening",
+    "grammar",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "app"
+  ],
+  "tags": [
+    "Japanese",
+    "Reading",
+    "App"
+  ],
+  "url": "https://www.satorireader.com/",
+  "domain": "satorireader.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-satori-reader.jpg",
+  "imageAlt": "Satori Reader official page screenshot",
+  "search": "Satori Reader Stories and articles with audio, contextual definitions, grammar notes, and adjustable kanji or furigana. The service is designed to support the move into intermediate Japanese reading. 中级日语故事阅读、注音、音频和语法注释 Read Japanese stories with detailed support reading listening grammar vocabulary shadowing website reading app Intermediate learners who find unsupported native reading too slow. Read one episode, listen to its narration, and revisit the grammar notes for difficult sentences.",
+  "listing": "editorial"
+}

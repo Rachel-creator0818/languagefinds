@@ -1,0 +1,27 @@
+---
+import type { Guide } from "../lib/content";
+import { categories, guideSlug } from "../lib/content";
+import { formatDate, withBase } from "../lib/paths";
+
+interface Props {
+  guides: Guide[];
+}
+
+const { guides } = Astro.props;
+const labels = new Map(categories.map((category) => [category.slug, category.label]));
+---
+
+<div class="guide-grid">
+  {guides.map((guide) => {
+    const slug = guideSlug(guide.id);
+    const category = guide.data.categories[0];
+    return (
+      <a class="guide-card" href={withBase(`/${slug}/`)}>
+        <span class="meta">{category ? labels.get(category) || category : "Guide"}</span>
+        <h2>{guide.data.title}</h2>
+        <time datetime={guide.data.date.toISOString()}>{formatDate(guide.data.date)}</time>
+        {guide.data.description && <p>{guide.data.description}</p>}
+      </a>
+    );
+  })}
+</div>

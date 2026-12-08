@@ -1,0 +1,100 @@
+---
+import Base from "../../layouts/Base.astro";
+import ResourceCard from "../../components/ResourceCard.astro";
+import {
+  CATEGORY_LABELS,
+  COST_OPTIONS,
+  FORMAT_LABELS,
+  LANGUAGE_LABELS,
+  directoryPage,
+  formats,
+  practiceCategories,
+  resources,
+  studyLanguages,
+  uiLanguages,
+} from "../../lib/content";
+import { withBase } from "../../lib/paths";
+
+const page = directoryPage;
+const description = page.lede;
+---
+
+<Base title="Resources" description={description}>
+  <section class="page-hero shell">
+    <p class="kicker">Directory</p>
+    <h1 class="page-title">{page.headline}</h1>
+    <p class="lede">{page.lede}</p>
+    <p class="section-copy">{page.practice}</p>
+  </section>
+
+  <section class="section shell" id="lf-directory" data-directory>
+    <form class="filters" data-filters action={withBase("/resources/")} method="get">
+      <label class="field search">
+        Search directory
+        <input type="search" name="q" placeholder="Search by name, language, or task." />
+      </label>
+      <label class="field">
+        What you need
+        <select name="kind">
+          <option value="all">All resources</option>
+          <option value="learn">Language learning</option>
+          <option value="tools">Everyday tools</option>
+        </select>
+      </label>
+      <label class="field">
+        Task
+        <select name="category">
+          <option value="all">Any task</option>
+          {practiceCategories.map((token) => <option value={token}>{CATEGORY_LABELS[token] || token}</option>)}
+        </select>
+      </label>
+      <label class="field">
+        Study language
+        <select name="language">
+          <option value="all">Any language</option>
+          {studyLanguages.map((code) => <option value={code}>{LANGUAGE_LABELS[code] || code}</option>)}
+        </select>
+      </label>
+      <label class="field">
+        Website language
+        <select name="ui">
+          <option value="all">Any interface</option>
+          {uiLanguages.map((code) => <option value={code}>{LANGUAGE_LABELS[code] || code}</option>)}
+        </select>
+      </label>
+      <label class="field">
+        Access & pricing
+        <select name="cost">
+          <option value="all">Any access</option>
+          {COST_OPTIONS.map((option) => <option value={option.value}>{option.label}</option>)}
+        </select>
+      </label>
+      <label class="field">
+        Resource format
+        <select name="format">
+          <option value="all">Any format</option>
+          {formats.map((token) => <option value={token}>{FORMAT_LABELS[token] || token}</option>)}
+        </select>
+      </label>
+      <button type="submit">Search</button>
+    </form>
+    <div class="results-bar">
+      <p><span data-count>{resources.length} resources</span> · updated {page.updated}</p>
+      <button class="linkish" type="button" data-clear>Clear filters</button>
+    </div>
+    <p class="section-copy">{page.note}</p>
+    <noscript>
+      <p>All resources are listed below. Turn on JavaScript to use search and filters.</p>
+    </noscript>
+    <div class="empty" data-empty hidden>
+      <h2>{page.emptyTitle}</h2>
+      <p>{page.emptyCopy}</p>
+    </div>
+    <div class="resource-list">
+      {resources.map((resource) => <ResourceCard resource={resource} />)}
+    </div>
+  </section>
+  <script>
+    import "../../scripts/directory.ts";
+  </script>
+</Base>

@@ -1,0 +1,20 @@
+{
+  "title": "Resources",
+  "headline": "The complete resource directory.",
+  "lede": "Tools, courses, reading, YouTube channels, and podcasts. Find something for the way you want to learn.",
+  "practice": "See the website, learn who it suits, and pick a way to practise. Browse by skill, language, or format.",
+  "paths": [
+    {
+      "label": "Build your study routine",
+      "detail": "Shadowing, writing, grammar, reading, and listening"
+    },
+    {
+      "label": "Get something done",
+      "detail": "Translate, write, edit images, and work with files"
+    }
+  ],
+  "note": "Combine a skill with a language or format. Study tips and suitability are editorial suggestions; access notes distinguish free resources from paid extras.",
+  "updated": "22 Oct 2026",
+  "emptyTitle": "No resources match yet.",
+  "emptyCopy": "Try a broader task or language, or clear the filters to see the full collection."
+}

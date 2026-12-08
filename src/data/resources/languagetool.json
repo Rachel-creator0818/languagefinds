@@ -1,0 +1,64 @@
+{
+  "id": "languagetool",
+  "order": 114,
+  "name": "LanguageTool",
+  "purpose": "Grammar, spelling & writing help",
+  "description": "Check spelling, grammar, punctuation, and style across a range of languages.",
+  "audience": "",
+  "tryThis": "",
+  "accessNotes": [
+    "Advanced suggestions and rewriting may require Premium.",
+    "Website languages confirmed: English, German, Spanish, Dutch, French, Russian, Italian, Portuguese, Ukrainian, Polish."
+  ],
+  "cost": "free",
+  "costLabel": "Free + paid",
+  "kinds": [
+    "learn",
+    "tools"
+  ],
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "zh",
+    "ja",
+    "ru",
+    "ar",
+    "nl",
+    "pl",
+    "uk"
+  ],
+  "uiLanguages": [
+    "en",
+    "de",
+    "es",
+    "nl",
+    "fr",
+    "ru",
+    "it",
+    "pt",
+    "uk",
+    "pl"
+  ],
+  "categories": [
+    "writing",
+    "grammar"
+  ],
+  "formats": [
+    "website"
+  ],
+  "tags": [
+    "Many languages",
+    "Writing"
+  ],
+  "url": "https://languagetool.org/",
+  "domain": "languagetool.org",
+  "captured": "Homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-languagetool.jpg",
+  "imageAlt": "LanguageTool homepage screenshot",
+  "search": "LanguageTool languagetool.org Check spelling, grammar, punctuation, and style across a range of languages. Advanced suggestions and rewriting may require Premium. Writing Free + paid 写作 语法 拼写 校对 改写 润色 grammar",
+  "listing": "editorial"
+}

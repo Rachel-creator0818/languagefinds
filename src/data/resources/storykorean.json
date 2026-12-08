@@ -1,0 +1,44 @@
+{
+  "id": "storykorean",
+  "order": 38,
+  "name": "StoryKorean",
+  "purpose": "Read Korean through traditional stories",
+  "description": "Korean stories are adapted and translated for learners, with beginner and intermediate selections on the homepage. Short plots make it easier to keep reading and meet vocabulary again in a memorable context.",
+  "audience": "Learners who want a reading habit after learning Hangeul.",
+  "tryThis": "Read one paragraph without translating, check the support text, and summarize it in Korean.",
+  "accessNotes": [
+    "Featured free stories are marked on the site. Website and mobile-app access may differ; check additional story access."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "reading",
+    "vocabulary"
+  ],
+  "formats": [
+    "website",
+    "reading",
+    "app"
+  ],
+  "tags": [
+    "Korean",
+    "Reading",
+    "App"
+  ],
+  "url": "https://storykorean.com/",
+  "domain": "storykorean.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-storykorean.jpg",
+  "imageAlt": "StoryKorean official page screenshot",
+  "search": "StoryKorean https://storykorean.com/ Read Korean through traditional stories Korean stories are adapted and translated for learners, with beginner and intermediate selections on the homepage. Short plots make it easier to keep reading and meet vocabulary again in a memorable context. Learners who want a reading habit after learning Hangeul. Read one paragraph without translating, check the support text, and summarize it in Korean. reading vocabulary website reading app 韩语 한국어 阅读 词汇 单词 阅读 应用 软件",
+  "listing": "editorial"
+}

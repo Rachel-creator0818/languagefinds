@@ -1,0 +1,35 @@
+---
+import Base from "../layouts/Base.astro";
+
+const description = "Paid directory listings are not open yet. This page is where a submission will be collected later. Nothing is charged.";
+---
+
+<Base title="Submit a listing" description={description}>
+  <article class="page-hero narrow">
+    <p class="kicker">Listings</p>
+    <h1 class="page-title">Submit a resource</h1>
+    <p class="lede">{description}</p>
+    <p>
+      Language Finds still chooses every public entry editorially. When paid listings open, a submission will land here, get reviewed, and then be added as a resource file with <code>listing</code> set to <code>paid</code>. No payment provider is connected on this page.
+    </p>
+    <form class="disabled-form stack" aria-disabled="true">
+      <fieldset disabled>
+        <legend>Future submission</legend>
+        <label class="field">Resource name<input type="text" name="name" /></label>
+        <label class="field">Official URL<input type="url" name="url" /></label>
+        <label class="field">Languages<input type="text" name="languages" placeholder="Japanese, Korean" /></label>
+        <label class="field">What it helps you practise<input type="text" name="categories" placeholder="Listening, writing" /></label>
+        <label class="field">Short description<textarea name="description"></textarea></label>
+        <label class="field">Contact email<input type="email" name="email" /></label>
+        <label class="field">
+          Listing type
+          <select name="tier">
+            <option>Standard</option>
+            <option>Featured</option>
+          </select>
+        </label>
+        <button class="button" type="button">Submissions are closed</button>
+      </fieldset>
+    </form>
+  </article>
+</Base>

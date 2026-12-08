@@ -1,0 +1,46 @@
+{
+  "id": "erin",
+  "order": 13,
+  "name": "Erin’s Challenge! I Can Speak Japanese",
+  "purpose": "Hear Japanese in everyday scenes",
+  "description": "A Japan Foundation video library built around school, home, shops, travel, and other situations. Basic and advanced skits, key phrases, vocabulary activities, and cultural sections let you revisit the same setting from several angles.",
+  "audience": "Learners who like seeing a conversation happen rather than only reading it.",
+  "tryThis": "Watch a basic skit, repeat the key phrase, and try the advanced version afterward.",
+  "accessNotes": [
+    "The official contents library is public. Media playback and downloadable materials were not fully tested."
+  ],
+  "cost": "public",
+  "costLabel": "Free learning resources",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "listening",
+    "speaking",
+    "vocabulary",
+    "shadowing"
+  ],
+  "formats": [
+    "website",
+    "video",
+    "course"
+  ],
+  "tags": [
+    "Japanese",
+    "Video",
+    "Course"
+  ],
+  "url": "https://www.erin.jpf.go.jp/en/",
+  "domain": "erin.jpf.go.jp",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-erin.jpg",
+  "imageAlt": "Erin’s Challenge! I Can Speak Japanese official page screenshot",
+  "search": "Erin’s Challenge! I Can Speak Japanese https://www.erin.jpf.go.jp/en/ Hear Japanese in everyday scenes A Japan Foundation video library built around school, home, shops, travel, and other situations. Basic and advanced skits, key phrases, vocabulary activities, and cultural sections let you revisit the same setting from several angles. Learners who like seeing a conversation happen rather than only reading it. Watch a basic skit, repeat the key phrase, and try the advanced version afterward. listening speaking vocabulary shadowing website video course 日语 日本語 听力 口语 词汇 单词 跟读 影子跟读",
+  "listing": "editorial"
+}

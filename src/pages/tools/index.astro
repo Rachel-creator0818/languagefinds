@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import { withBase } from "../../lib/paths";
+
+const description = "Free language-learning tools and practice games from Language Finds.";
+---
+
+<Base title="Tools" description={description}>
+  <section class="page-hero shell">
+    <p class="kicker">Tools</p>
+    <h1 class="page-title">Tools</h1>
+    <p class="lede">{description}</p>
+  </section>
+  <section class="section shell">
+    <div class="tool-grid">
+      <a class="tool-card" href={withBase("/tools/japanese-kana-game/")}>
+        <h2>Japanese Kana Game</h2>
+        <p>Learn and practise hiragana and katakana. Go from recognizing individual characters to reading real katakana words.</p>
+      </a>
+      <a class="tool-card" href={withBase("/tools/japanese-vocabulary-quiz/")}>
+        <h2>Japanese Vocabulary Quiz</h2>
+        <p>Study JLPT vocabulary in focused 20-word units, review words before you forget them, and test meanings, readings, and kanji from N5 to N1.</p>
+      </a>
+    </div>
+  </section>
+</Base>

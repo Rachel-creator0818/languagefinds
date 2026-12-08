@@ -1,0 +1,47 @@
+{
+  "id": "rachels-english",
+  "order": 92,
+  "name": "Rachel’s English",
+  "purpose": "Hear the details of American English",
+  "description": "Video lessons on American English sounds, linking, rhythm, and real conversation. The official site connects the free YouTube library with a separate accent-training course.",
+  "audience": "English learners who want to hear why natural speech sounds different from written words.",
+  "tryThis": "Pick one linking or sound lesson and imitate the same short phrase several times.",
+  "accessNotes": [
+    "The free video library and paid academy are separate. No result or accent-change timeline is guaranteed."
+  ],
+  "cost": "free",
+  "costLabel": "Free videos + paid academy",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "en"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "pronunciation",
+    "shadowing",
+    "listening",
+    "speaking"
+  ],
+  "formats": [
+    "website",
+    "youtube",
+    "course",
+    "podcast"
+  ],
+  "tags": [
+    "English",
+    "YouTube",
+    "Course"
+  ],
+  "url": "https://rachelsenglish.com/",
+  "domain": "rachelsenglish.com",
+  "captured": "Official page · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-rachels-english.jpg",
+  "imageAlt": "Rachel’s English official page screenshot",
+  "search": "Rachel’s English Video lessons on American English sounds, linking, rhythm, and real conversation. The official site connects the free YouTube library with a separate accent-training course. 美式英语发音、连读、口语和跟读频道 Hear the details of American English pronunciation shadowing listening speaking website youtube course podcast English learners who want to hear why natural speech sounds different from written words. Pick one linking or sound lesson and imitate the same short phrase several times.",
+  "listing": "editorial"
+}

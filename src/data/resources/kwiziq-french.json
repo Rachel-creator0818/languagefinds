@@ -1,0 +1,46 @@
+{
+  "id": "kwiziq-french",
+  "order": 27,
+  "name": "Kwiziq French",
+  "purpose": "Find and revisit the gaps in your French",
+  "description": "Kwiziq uses a level test, short quizzes, feedback, and a personalized study plan to organize French learning. It is suited to systematic review when you know some French but repeatedly miss particular rules.",
+  "audience": "Learners who want a plan built around their weak points.",
+  "tryThis": "Take a short quiz, study one explanation for a mistake, and write an example before retrying.",
+  "accessNotes": [
+    "Free registration is offered; testing allowances and additional practice depend on the current plan."
+  ],
+  "cost": "free",
+  "costLabel": "Free options + paid extras",
+  "kinds": [
+    "learn"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "uiLanguages": [
+    "en"
+  ],
+  "categories": [
+    "grammar",
+    "writing",
+    "listening",
+    "reading"
+  ],
+  "formats": [
+    "website",
+    "course",
+    "reading"
+  ],
+  "tags": [
+    "French",
+    "Course",
+    "Reading"
+  ],
+  "url": "https://french.kwiziq.com/",
+  "domain": "french.kwiziq.com",
+  "captured": "Official homepage · 22 Oct 2026",
+  "image": "/media/uploads/2026/10/lf-directory-kwiziq-french.jpg",
+  "imageAlt": "Kwiziq French official page screenshot",
+  "search": "Kwiziq French https://french.kwiziq.com/ Find and revisit the gaps in your French Kwiziq uses a level test, short quizzes, feedback, and a personalized study plan to organize French learning. It is suited to systematic review when you know some French but repeatedly miss particular rules. Learners who want a plan built around their weak points. Take a short quiz, study one explanation for a mistake, and write an example before retrying. grammar writing listening reading website course reading 法语 法文 语法 写作 作文 听力 阅读 阅读",
+  "listing": "editorial"
+}
