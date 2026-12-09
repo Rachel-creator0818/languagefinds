@@ -27,10 +27,11 @@ const related = resources
 const description = resource.purpose ? `${resource.purpose} ${resource.description}` : resource.description;
 const site = resolveSite(Astro.site);
 const canonical = canonicalUrl(site, Astro.url.pathname);
-const topics = [
-  ...resource.categories.map((token) => CATEGORY_LABELS[token] || token),
-  ...resource.formats.map((token) => FORMAT_LABELS[token] || token),
-];
+const studyLanguageList = resource.languages.map((code) => LANGUAGE_LABELS[code] || code);
+const uiLanguageList = resource.uiLanguages.map((code) => LANGUAGE_LABELS[code] || code);
+const categoryList = resource.categories.map((token) => CATEGORY_LABELS[token] || token);
+const formatList = resource.formats.map((token) => FORMAT_LABELS[token] || token);
+const topics = [...categoryList, ...formatList];
 const schema = [
   breadcrumbNode(canonical, [
     { name: "Home", url: absUrl(site, "/") },
@@ -77,7 +78,7 @@ const schema = [
     </div>
     {resource.listing === "paid" && <p class="cost paid">Paid listing</p>}
   </article>
-  <section class="shell" style="padding-bottom:2rem">
+  <section class="shell detail-body">
     <figure class="shot">
       {resource.image && <img src={withBase(resource.image)} alt={resource.imageAlt || resource.name} />}
       <figcaption>
@@ -85,13 +86,71 @@ const schema = [
         <span>{resource.captured}</span>
       </figcaption>
     </figure>
-    <div class="tag-row" style="margin-top:1rem">
+
+    <dl class="facts-grid" aria-label="Resource overview">
+      {studyLanguageList.length > 0 && (
+        <div>
+          <dt>Study languages</dt>
+          <dd>{studyLanguageList.join(", ")}</dd>
+        </div>
+      )}
+      {uiLanguageList.length > 0 && (
+        <div>
+          <dt>Interface language</dt>
+          <dd>{uiLanguageList.join(", ")}</dd>
+        </div>
+      )}
+      {categoryList.length > 0 && (
+        <div>
+          <dt>Best used for</dt>
+          <dd>{categoryList.join(", ")}</dd>
+        </div>
+      )}
+      {formatList.length > 0 && (
+        <div>
+          <dt>Format</dt>
+          <dd>{formatList.join(", ")}</dd>
+        </div>
+      )}
+      <div>
+        <dt>Access & pricing</dt>
+        <dd>{resource.costLabel}</dd>
+      </div>
+      <div>
+        <dt>Official site</dt>
+        <dd><a href={resource.url} rel="noopener noreferrer" target="_blank">{resource.domain}</a></dd>
+      </div>
+    </dl>
+
+    <div class="detail-notes prose">
+      {resource.audience && (
+        <div>
+          <h2>Who {resource.name} fits best</h2>
+          <p>{resource.audience}</p>
+        </div>
+      )}
+      {resource.tryThis && (
+        <div>
+          <h2>A practical way to try it</h2>
+          <p>{resource.tryThis}</p>
+        </div>
+      )}
+      {resource.accessNotes.length > 0 && (
+        <div>
+          <h2>Access & pricing notes</h2>
+          {resource.accessNotes.map((note) => <p>{note}</p>)}
+        </div>
+      )}
+    </div>
+
+    <div class="tag-row" style="margin-top:1.25rem">
       {resource.tags.map((tag) => <span class="tag">{tag}</span>)}
       <span class="cost">{resource.costLabel}</span>
     </div>
-    {resource.tryThis && <p><strong>Try this:</strong> {resource.tryThis}</p>}
-    {resource.accessNotes.map((note) => <p>{note}</p>)}
-    <p class="muted">Study tips are editorial suggestions. Plans, accounts, and paid extras vary by provider.</p>
+    <p class="muted" style="margin-top:1rem">
+      Study tips are editorial suggestions. Plans, accounts, and paid extras vary by provider.
+      See our <a href={withBase("/disclosure/")}>editorial & affiliate disclosure</a>.
+    </p>
   </section>
   {related.length > 0 && (
     <section class="section shell">

@@ -1,0 +1,54 @@
+---
+import Base from "../layouts/Base.astro";
+import { withBase } from "../lib/paths";
+import { absUrl, breadcrumbNode, canonicalUrl, resolveSite } from "../lib/seo";
+
+const email = "akilately@gmail.com";
+const updated = "December 2026";
+const title = "Affiliate & Editorial Disclosure";
+const description =
+  "How Language Finds is funded, how affiliate links and Featured listings work, and how we keep editorial reviews independent.";
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  breadcrumbNode(canonical, [
+    { name: "Home", url: absUrl(site, "/") },
+    { name: title, url: canonical },
+  ]),
+];
+---
+
+<Base title={title} description={description} schema={schema}>
+  <article class="page-hero narrow">
+    <h1 class="page-title">Affiliate & Editorial Disclosure</h1>
+    <p class="lede">
+      Transparency matters when you are deciding where to spend your study time and money. Here is how Language Finds supports itself and where we draw the line.
+    </p>
+    <p class="muted">Last updated: {updated}</p>
+  </article>
+
+  <section class="section narrow prose">
+    <h2>Affiliate links</h2>
+    <p>
+      Some outbound links on Language Finds—including links in our reviews, comparisons, learning guides, and resource directory—may be affiliate links. If you click one of those links and sign up or make a purchase, Language Finds may earn a small commission at no extra cost to you.
+    </p>
+    <p>
+      We only link to tools, courses, and resources that we believe are genuinely useful for language learners. Many entries in the directory are free public resources with no affiliate program at all.
+    </p>
+
+    <h2>Featured listings</h2>
+    <p>
+      Tool makers can submit their product for a free manual review or pay a one-time fee for a Featured placement via our <a href={withBase("/submit/")}>Submit</a> page. Featured placements receive priority review and clearly labeled placement in the directory.
+    </p>
+
+    <h2>Editorial independence</h2>
+    <p>
+      <strong>Ratings, reviews, and recommendations are never paid for.</strong> Featured placements are always clearly labeled, and affiliate relationships never guarantee a positive review or higher ranking. Study tips, pros, and trade-offs are written from a learner’s perspective so you can decide whether a tool fits your routine.
+    </p>
+
+    <h2>Questions or corrections</h2>
+    <p>
+      If you notice outdated pricing, an unclear disclosure, or a broken link, please email <a href={`mailto:${email}`}>{email}</a> or visit the <a href={withBase("/contact/")}>Contact</a> page.
+    </p>
+  </section>
+</Base>

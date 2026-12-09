@@ -1,0 +1,64 @@
+---
+import Base from "../layouts/Base.astro";
+import { withBase } from "../lib/paths";
+import { absUrl, breadcrumbNode, canonicalUrl, resolveSite } from "../lib/seo";
+
+const email = "akilately@gmail.com";
+const updated = "December 2026";
+const title = "Privacy Policy";
+const description =
+  "How Language Finds handles website data, outbound links, email inquiries, and third-party checkout pages.";
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  breadcrumbNode(canonical, [
+    { name: "Home", url: absUrl(site, "/") },
+    { name: title, url: canonical },
+  ]),
+];
+---
+
+<Base title={title} description={description} schema={schema}>
+  <article class="page-hero narrow">
+    <h1 class="page-title">Privacy Policy</h1>
+    <p class="lede">
+      Language Finds is a static editorial directory. We do not run user accounts, require sign-ins, or sell personal data.
+    </p>
+    <p class="muted">Last updated: {updated}</p>
+  </article>
+
+  <section class="section narrow prose">
+    <h2>1. Information we collect</h2>
+    <p>
+      Browsing Language Finds does not require registration or personal details. We only receive personal information that you voluntarily send to us—for example, when you email <a href={`mailto:${email}`}>{email}</a> or submit a resource through our <a href={withBase("/submit/")}>Submit</a> page.
+    </p>
+    <p>
+      That information typically includes your name or contact email, your resource URL, and the description you choose to share. We use it solely to review submissions, publish or update directory entries, and reply to your inquiry.
+    </p>
+
+    <h2>2. Hosting and server logs</h2>
+    <p>
+      This website is hosted on Cloudflare Pages. Like most web hosts, Cloudflare may automatically process standard technical request data (such as IP address, browser type, referring URL, and requested pages) to deliver the site securely, prevent abuse, and keep the service reliable.
+    </p>
+
+    <h2>3. Payments and third-party checkout</h2>
+    <p>
+      If you purchase a Featured placement through our <a href={withBase("/submit/")}>Submit</a> page, payment processing is handled by a third-party checkout provider (Waffo). Language Finds never sees, processes, or stores your full payment card details. Please review the checkout provider’s own privacy policy before completing a purchase.
+    </p>
+
+    <h2>4. External websites and affiliate links</h2>
+    <p>
+      Language Finds links to third-party language learning tools, courses, podcasts, and publishers. Once you leave languagefinds.com, those websites operate under their own privacy policies and cookie practices. Some outbound links may be affiliate links that use cookies or referral parameters to attribute a referral; see our <a href={withBase("/disclosure/")}>Affiliate & editorial disclosure</a> for details.
+    </p>
+
+    <h2>5. Data retention and your rights</h2>
+    <p>
+      We keep email correspondence and submission details only as long as needed to maintain the directory or communicate with you. You may request access to, correction of, or deletion of any personal information you sent us at any time by emailing <a href={`mailto:${email}`}>{email}</a>.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For privacy questions or deletion requests, contact <a href={`mailto:${email}`}>{email}</a> or visit the <a href={withBase("/contact/")}>Contact</a> page.
+    </p>
+  </section>
+</Base>

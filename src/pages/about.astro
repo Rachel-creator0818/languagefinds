@@ -1,23 +1,60 @@
 ---
 import Base from "../layouts/Base.astro";
+import { resources } from "../lib/content";
 import { withBase } from "../lib/paths";
+import { absUrl, breadcrumbNode, canonicalUrl, resolveSite } from "../lib/seo";
 
-const description = "Language learning tools, thoughtful reviews, and small ways to practise with real content.";
+const email = "akilately@gmail.com";
+const description =
+  "Language Finds is an independent directory of language learning tools, thoughtful reviews, and practical study routines for self-learners.";
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  breadcrumbNode(canonical, [
+    { name: "Home", url: absUrl(site, "/") },
+    { name: "About", url: canonical },
+  ]),
+];
 ---
 
-<Base title="About" description={description} pageType="AboutPage">
+<Base title="About" description={description} pageType="AboutPage" schema={schema}>
   <article class="page-hero narrow">
-    <p class="kicker">About</p>
     <h1 class="page-title">Find, understand, practise, remember.</h1>
-    <p class="lede">{description}</p>
-    <p>
-      Find a tool, a course, or a voice you want to keep listening to. Browse by language, choose a study task, and see what each resource is for.
-    </p>
-    <p>
-      Editorial picks are starting points, not a ranked best-of list. Study tips and suitability are editorial suggestions. The directory includes access notes; plans, accounts, and paid extras vary by provider.
-    </p>
-    <p>
-      <a href={withBase("/resources/")}>Open the directory</a> · <a href={withBase("/blog/")}>Read the blog</a>
+    <p class="lede">
+      Language Finds is an independent directory of {resources.length} language learning tools, podcasts, courses, and everyday study sites—built to help self-learners choose one resource they will actually stick with.
     </p>
   </article>
+
+  <section class="section narrow prose">
+    <h2>Why Language Finds exists</h2>
+    <p>
+      Most language learners do not suffer from a shortage of apps—they suffer from bookmark overload. It is easy to collect twenty tabs and still not know what to practise for fifteen minutes today.
+    </p>
+    <p>
+      Language Finds organizes resources by <strong>language</strong>, <strong>study task</strong> (shadowing, listening, reading, writing, grammar, vocabulary), <strong>format</strong>, and <strong>access model</strong>, paired with plain-language notes on who each resource fits and a concrete way to try it.
+    </p>
+
+    <h2>How resources are chosen and described</h2>
+    <ul>
+      <li><strong>Task-first curation:</strong> Editorial picks are starting points for specific routines, not a ranked “top 10” hype list.</li>
+      <li><strong>Real screenshots and access notes:</strong> Every entry notes what you actually see on the official site and whether free tiers, public materials, or trials are available.</li>
+      <li><strong>Learner-focused reviews:</strong> Long-form reviews and comparisons on the <a href={withBase("/blog/")}>Blog</a> look at workflow trade-offs so you can avoid paying for tools that duplicate what you already use.</li>
+    </ul>
+
+    <h2>How the site is supported</h2>
+    <p>
+      Language Finds is reader-supported through clearly labeled Featured listings on our <a href={withBase("/submit/")}>Submit</a> page and occasional affiliate links. Ratings, reviews, and recommendations are never paid for. Read our full <a href={withBase("/disclosure/")}>Affiliate & editorial disclosure</a>.
+    </p>
+
+    <h2>Get in touch</h2>
+    <p>
+      Spotted an outdated link, want to suggest a resource, or have a partnership question? Email <a href={`mailto:${email}`}>{email}</a> or visit the <a href={withBase("/contact/")}>Contact</a> page.
+    </p>
+    <p>
+      <a href={withBase("/resources/")}>Open the directory</a> ·
+      <a href={withBase("/blog/")}>Read the blog</a> ·
+      <a href={withBase("/submit/")}>Submit a resource</a> ·
+      <a href={withBase("/privacy/")}>Privacy policy</a>
+    </p>
+  </section>
 </Base>

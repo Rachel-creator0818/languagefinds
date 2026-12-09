@@ -1,0 +1,49 @@
+---
+import Base from "../layouts/Base.astro";
+import { withBase } from "../lib/paths";
+import { absUrl, breadcrumbNode, canonicalUrl, resolveSite } from "../lib/seo";
+
+const email = "akilately@gmail.com";
+const title = "Contact";
+const description =
+  "Get in touch with Language Finds for resource corrections, listing questions, editorial feedback, or partnership inquiries.";
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  breadcrumbNode(canonical, [
+    { name: "Home", url: absUrl(site, "/") },
+    { name: title, url: canonical },
+  ]),
+];
+---
+
+<Base title={title} description={description} schema={schema}>
+  <article class="page-hero narrow">
+    <h1 class="page-title">Contact Language Finds</h1>
+    <p class="lede">
+      Have a correction for an existing listing, a question about submitting your tool, or a partnership inquiry? Reach out directly by email.
+    </p>
+  </article>
+
+  <section class="section narrow prose">
+    <h2>Direct email</h2>
+    <p>
+      Write to <a href={`mailto:${email}`}>{email}</a>. Messages are read by the editor and typically answered within 2–3 business days.
+    </p>
+
+    <h2>What to include</h2>
+    <ul>
+      <li><strong>Directory updates or broken links:</strong> Share the resource URL on Language Finds and what changed (pricing, access, or official domain).</li>
+      <li><strong>New resource submissions:</strong> Use the <a href={withBase("/submit/")}>Submit a resource</a> page to choose between a free editorial review or a one-time Featured placement.</li>
+      <li><strong>Affiliate or partnership inquiries:</strong> Include your product URL, target languages, and program details.</li>
+      <li><strong>Editorial feedback:</strong> Let us know if a study tip, review, or comparison could be clearer or more accurate.</li>
+    </ul>
+
+    <h2>Related pages</h2>
+    <p>
+      <a href={withBase("/about/")}>About Language Finds</a> ·
+      <a href={withBase("/disclosure/")}>Affiliate & editorial disclosure</a> ·
+      <a href={withBase("/privacy/")}>Privacy policy</a>
+    </p>
+  </section>
+</Base>
