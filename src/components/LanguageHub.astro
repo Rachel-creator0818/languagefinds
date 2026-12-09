@@ -86,7 +86,7 @@ if (collection.length) {
             {resource.tryThis && <p><strong>Try this:</strong> {resource.tryThis}</p>}
             <div class="actions">
               <a href={resource.url} rel="noopener noreferrer" target="_blank">Visit website</a>
-              <a href={withBase(`/resources/#resource-${resource.id}`)}>Study tips & access</a>
+              <a href={withBase(`/resources/${resource.id}/`)}>Study tips & access</a>
             </div>
           </div>
         </article>
@@ -101,7 +101,7 @@ if (collection.length) {
     <ul class="name-list">
       {collection.map((resource) => (
         <li>
-          <a href={withBase(`/resources/#resource-${resource.id}`)}>
+          <a href={withBase(`/resources/${resource.id}/`)}>
             <span>{resource.name}</span>
             <small>{resource.purpose}</small>
           </a>
