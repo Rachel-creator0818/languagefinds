@@ -33,7 +33,6 @@ if (featuredItems.length) {
 
 <Base title={homeTitle} description={home.description} schema={schema}>
   <section class="hero shell">
-    <p class="kicker">Language Finds</p>
     <h1>{heroLead}{heroRest && <em>{heroRest}</em>}</h1>
     <p class="lede">{home.lede}</p>
     <form class="search-form" action={withBase("/resources/")} method="get">
@@ -45,7 +44,7 @@ if (featuredItems.length) {
     </p>
   </section>
 
-  <section class="section shell" id="languages">
+  <section class="section home-band shell" id="languages">
     <div class="section-head">
       <div>
         <h2>{home.languagesHeading}</h2>
@@ -55,20 +54,22 @@ if (featuredItems.length) {
     <div class="language-grid">
       {home.languages.map((language) => (
         <a class="language-card" href={withBase(language.href)}>
-          <strong>{language.name}</strong>
-          {language.endonym !== language.name && <span class="endonym">{language.endonym}</span>}
-          <span>{language.count} resources</span>
+          <div class="language-card-top">
+            <strong>{language.name}</strong>
+            {language.endonym !== language.name && <span class="endonym">{language.endonym}</span>}
+          </div>
+          <span class="language-card-count">{language.count} resources</span>
         </a>
       ))}
     </div>
   </section>
 
-  <section class="section shell">
+  <section class="section home-band shell">
     <div class="task-layout">
-      <div>
+      <div class="task-intro">
         <h2>{home.practiceHeading}</h2>
         <p class="section-copy">{home.practiceLede}</p>
-        <div class="chip-row" style="margin-top:1rem">
+        <div class="chip-row">
           {home.practiceExtra.map((link) => <a class="chip" href={withBase(link.href)}>{link.label}</a>)}
         </div>
       </div>
@@ -79,7 +80,7 @@ if (featuredItems.length) {
             <li>
               <a href={withBase(task.href)}>
                 <span>{parts.label}</span>
-                {parts.count && <span class="count">{parts.count}</span>}
+                {parts.count ? <span class="count">{parts.count}</span> : <span class="row-arrow" aria-hidden="true">→</span>}
               </a>
             </li>
           );
@@ -88,12 +89,14 @@ if (featuredItems.length) {
     </div>
   </section>
 
-  <section class="section shell" id="picks">
+  <section class="section home-band shell" id="picks">
     <div class="section-head">
-      <h2>{home.featuredHeading}</h2>
-      <a href={withBase(home.featuredHref)}>{home.featuredLinkLabel}</a>
+      <div>
+        <h2>{home.featuredHeading}</h2>
+        <p class="section-copy">{home.featuredNote}</p>
+      </div>
+      <a class="section-link" href={withBase(home.featuredHref)}>{home.featuredLinkLabel}</a>
     </div>
-    <p class="section-copy">{home.featuredNote}</p>
     <div class="featured-lead">
       {leads.map((id, index) => {
         const resource = resourceById(id);
@@ -108,9 +111,9 @@ if (featuredItems.length) {
               <h3>{resource.name}</h3>
               <p class="purpose">{resource.purpose}</p>
               <p>{resource.description}</p>
-              {resource.tryThis && <p><strong>Try this:</strong> {resource.tryThis}</p>}
+              {resource.tryThis && <p class="try-this"><strong>Try this:</strong> {resource.tryThis}</p>}
               <div class="actions">
-                <a href={resource.url} rel="noopener noreferrer" target="_blank">Visit website</a>
+                <a class="button secondary" href={resource.url} rel="noopener noreferrer" target="_blank">Visit website</a>
                 <a href={withBase(`/resources/#resource-${resource.id}`)}>Study tips & access</a>
               </div>
             </div>
@@ -130,13 +133,13 @@ if (featuredItems.length) {
         );
       })}
     </div>
-    <p class="section-copy" style="margin-top:1.4rem">
+    <p class="directory-footnote">
       Looking for something else? Combine language, task, format, and access in the directory.
-      <a href={withBase("/resources/")}> Open the full directory</a>
+      <a href={withBase("/resources/")}>Open the full directory →</a>
     </p>
   </section>
 
-  <section class="section shell" id="guides">
+  <section class="section home-band shell" id="guides">
     <div class="section-head">
       <div>
         <h2>{home.editorialHeading}</h2>
@@ -151,7 +154,7 @@ if (featuredItems.length) {
             <a href={withBase(link.href)}>
               <strong>{link.title}</strong>
               <span>{link.blurb}</span>
-              <span class="action-label">{link.action}</span>
+              <span class="action-label">{link.action} →</span>
             </a>
           ))}
         </div>
@@ -160,11 +163,18 @@ if (featuredItems.length) {
   </section>
 
   <section class="shell routine">
-    <h2>{home.routineHeading}</h2>
-    <p>{home.routineLede}</p>
-    <ul>
+    <div class="routine-copy">
+      <h2>{home.routineHeading}</h2>
+      <p>{home.routineLede}</p>
+    </div>
+    <ul class="routine-links">
       {home.routineLinks.map((link) => (
-        <li><a href={withBase(link.href)}>{link.label}</a></li>
+        <li>
+          <a href={withBase(link.href)}>
+            <span>{link.label}</span>
+            <span class="row-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
       ))}
     </ul>
   </section>
