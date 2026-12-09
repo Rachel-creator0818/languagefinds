@@ -37,7 +37,7 @@ export default defineConfig({
   trailingSlash: "always",
   integrations: [
     sitemap({
-      filter: (page) => !page.includes("/submit/") && !page.includes("japanese-vocabulary-quiz.html"),
+      filter: (page) => !page.includes("japanese-vocabulary-quiz.html"),
       customPages: [absolutePage("/tools/japanese-vocabulary-quiz/")],
     }),
   ],
