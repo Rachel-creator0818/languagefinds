@@ -415,15 +415,149 @@ details p { color: var(--body); }
 .disabled-form { opacity: 0.72; }
 .disabled-form .field { margin-bottom: 0.7rem; }
 
+.submit-tiers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+}
+.tier-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.75rem 1.85rem;
+  border-radius: 16px;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+}
+.tier-card.featured {
+  background: white;
+  border-color: var(--plum);
+  box-shadow: 0 12px 32px rgba(71, 52, 65, 0.08);
+}
+.tier-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.tier-card h2 { font-size: 1.65rem; }
+.tier-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: var(--blush);
+  color: var(--clay);
+  font-size: 0.76rem;
+  font-weight: 650;
+}
+.tier-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  margin: 0.55rem 0 0;
+}
+.tier-price strong {
+  font-family: var(--serif);
+  font-size: 2.25rem;
+  font-weight: 400;
+  line-height: 1;
+}
+.tier-price span { color: var(--muted); font-size: 0.9rem; }
+.tier-summary { margin: 0; color: var(--body); }
+.tier-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.45rem;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+.tier-action {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  display: grid;
+  gap: 0.6rem;
+  justify-items: start;
+}
+.tier-note { margin: 0; color: var(--muted); font-size: 0.85rem; }
+
+.submit-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  gap: 2.25rem;
+  align-items: start;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--line);
+}
+.submit-intro h2 { font-size: clamp(1.75rem, 3vw, 2.25rem); }
+.submit-form {
+  padding: 1.75rem;
+  border-radius: 16px;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+}
+.submit-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+.submit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 0.35rem;
+}
+.submit-actions .muted { margin: 0; }
+
+.editorial-policy {
+  margin-block: 0.5rem 3rem;
+  padding: 1.15rem 1.4rem;
+  border-radius: 14px;
+  background: var(--blush);
+  color: var(--ink);
+  font-size: 0.94rem;
+}
+.editorial-policy p { margin: 0; }
+
+.paid-banner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  align-items: baseline;
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-radius: 14px;
+  background: var(--sage);
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.detail-submit-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  margin-block: 1rem 3rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: 16px;
+  background: var(--blush);
+}
+.detail-submit-cta h2 { font-size: 1.45rem; }
+.detail-submit-cta p { margin: 0.35rem 0 0; }
+
 @media (max-width: 900px) {
   .language-grid, .card-grid, .guide-grid, .tool-grid, .editorial-groups, .filters { grid-template-columns: 1fr 1fr; }
-  .task-layout, .pick, .resource-card, .footer-panel { grid-template-columns: 1fr; }
+  .task-layout, .pick, .resource-card, .footer-panel, .submit-tiers, .submit-layout { grid-template-columns: 1fr; }
   .pick.reverse .pick-copy, .resource-card:nth-child(even) .card-copy { order: 0; }
   .footer-links { justify-content: flex-start; }
   .hero h1 { max-width: 14ch; }
+  .detail-submit-cta { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 640px) {
-  .language-grid, .card-grid, .guide-grid, .tool-grid, .editorial-groups, .filters { grid-template-columns: 1fr; }
+  .language-grid, .card-grid, .guide-grid, .tool-grid, .editorial-groups, .filters, .submit-row { grid-template-columns: 1fr; }
   .search-form { flex-direction: column; }
   .section-head, .results-bar, .footer-bottom { flex-direction: column; align-items: flex-start; }
 }

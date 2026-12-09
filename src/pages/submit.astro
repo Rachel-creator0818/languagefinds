@@ -1,35 +1,209 @@
 ---
 import Base from "../layouts/Base.astro";
+import { absUrl, breadcrumbNode, canonicalUrl, resolveSite } from "../lib/seo";
 
-const description = "Paid directory listings are not open yet. This page is where a submission will be collected later. Nothing is charged.";
+const FEATURED_CHECKOUT_URL =
+  "https://pancake.waffo.ai/store/snapatoo-i30puk9s/product/PROD_1i8oKToRuA4w3fiQK6xpaO?type=onetime&currency=USD";
+const FEATURED_PRICE = "$19";
+const SUBMIT_EMAIL = "akilately@gmail.com";
+
+const title = "Submit a resource";
+const description =
+  "Submit your language learning tool, course, or podcast to Language Finds. Choose a free manual listing or a one-time $19 Featured placement.";
+const site = resolveSite(Astro.site);
+const canonical = canonicalUrl(site, Astro.url.pathname);
+const schema = [
+  breadcrumbNode(canonical, [
+    { name: "Home", url: absUrl(site, "/") },
+    { name: title, url: canonical },
+  ]),
+];
 ---
 
-<Base title="Submit a listing" description={description} robots="noindex, follow">
-  <article class="page-hero narrow">
-    <p class="kicker">Listings</p>
-    <h1 class="page-title">Submit a resource</h1>
-    <p class="lede">{description}</p>
-    <p>
-      Language Finds still chooses every public entry editorially. When paid listings open, a submission will land here, get reviewed, and then be added as a resource file with <code>listing</code> set to <code>paid</code>. No payment provider is connected on this page.
+<Base title={title} description={description} schema={schema}>
+  <section class="page-hero shell">
+    <h1 class="page-title">Submit a language resource</h1>
+    <p class="lede">
+      Share a tool, course, podcast, or reading site with learners browsing Language Finds. Every entry is reviewed by hand before publishing.
     </p>
-    <form class="disabled-form stack" aria-disabled="true">
-      <fieldset disabled>
-        <legend>Future submission</legend>
-        <label class="field">Resource name<input type="text" name="name" /></label>
-        <label class="field">Official URL<input type="url" name="url" /></label>
-        <label class="field">Languages<input type="text" name="languages" placeholder="Japanese, Korean" /></label>
-        <label class="field">What it helps you practise<input type="text" name="categories" placeholder="Listening, writing" /></label>
-        <label class="field">Short description<textarea name="description"></textarea></label>
-        <label class="field">Contact email<input type="email" name="email" /></label>
+  </section>
+
+  <section class="section shell">
+    <div class="submit-tiers">
+      <article class="tier-card">
+        <div class="tier-head">
+          <h2>Free listing</h2>
+          <p class="tier-price"><strong>$0</strong> <span>Manual review</span></p>
+        </div>
+        <p class="tier-summary">
+          For useful language resources you want included in the directory.
+        </p>
+        <ul class="tier-list">
+          <li>Manual editorial review for learner fit</li>
+          <li>Dedicated resource page in the directory</li>
+          <li>Tagged by language, study task, format, and access</li>
+          <li>Standard review queue</li>
+        </ul>
+        <div class="tier-action">
+          <a class="button secondary" href="#submission-form" data-pick-tier="free">Submit for free</a>
+        </div>
+      </article>
+
+      <article class="tier-card featured">
+        <div class="tier-head">
+          <div class="tier-title-row">
+            <h2>Featured placement</h2>
+            <span class="tier-badge">Launch price</span>
+          </div>
+          <p class="tier-price"><strong>{FEATURED_PRICE}</strong> <span>One-time payment</span></p>
+        </div>
+        <p class="tier-summary">
+          Priority review and clearly labeled placement for makers who want faster visibility.
+        </p>
+        <ul class="tier-list">
+          <li>Priority editorial review within 48 hours</li>
+          <li>Clearly labeled Featured placement in the directory</li>
+          <li>Dedicated resource page with direct link and study notes</li>
+          <li>One-time fee with no recurring subscription</li>
+        </ul>
+        <div class="tier-action">
+          {FEATURED_CHECKOUT_URL ? (
+            <a class="button" href={FEATURED_CHECKOUT_URL} rel="noopener noreferrer" target="_blank">
+              Get Featured — {FEATURED_PRICE}
+            </a>
+          ) : (
+            <a class="button" href="#submission-form" data-pick-tier="featured">
+              Get Featured — {FEATURED_PRICE}
+            </a>
+          )}
+          <p class="tier-note">
+            {FEATURED_CHECKOUT_URL
+              ? "Complete checkout and send your tool details below to receive confirmation."
+              : "Submit your details below and we will reply with the checkout link and confirmation."}
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section shell" id="submission-form">
+    <div class="paid-banner" data-paid-banner hidden>
+      <strong>Payment received — thank you!</strong>
+      <span>Please send your resource details below so we can review and publish your Featured listing within 48 hours.</span>
+    </div>
+    <div class="submit-layout">
+      <div class="submit-intro">
+        <h2>Resource details</h2>
+        <p class="section-copy">
+          Fill in the basics below so we can verify access, pricing, and how learners actually use your resource.
+        </p>
+        <p class="muted">
+          Prefer email? Send the same details directly to <a href={`mailto:${SUBMIT_EMAIL}`}>{SUBMIT_EMAIL}</a>.
+        </p>
+      </div>
+
+      <form class="submit-form stack" data-submit-form data-submit-email={SUBMIT_EMAIL}>
         <label class="field">
-          Listing type
-          <select name="tier">
-            <option>Standard</option>
-            <option>Featured</option>
+          Listing tier
+          <select name="tier" data-tier-select>
+            <option value="Free listing ($0 — manual review)">Free listing ($0 — manual review)</option>
+            <option value={`Featured placement (${FEATURED_PRICE} one-time)`}>
+              Featured placement ({FEATURED_PRICE} one-time)
+            </option>
           </select>
         </label>
-        <button class="button" type="button">Submissions are closed</button>
-      </fieldset>
-    </form>
-  </article>
+        <label class="field">
+          Resource name
+          <input type="text" name="name" required placeholder="e.g. Satori Reader" />
+        </label>
+        <label class="field">
+          Official URL
+          <input type="url" name="url" required placeholder="https://example.com" />
+        </label>
+        <div class="submit-row">
+          <label class="field">
+            Study languages
+            <input type="text" name="languages" required placeholder="Japanese, Korean, Spanish" />
+          </label>
+          <label class="field">
+            What it helps learners practise
+            <input type="text" name="categories" placeholder="Listening, shadowing, reading" />
+          </label>
+        </div>
+        <label class="field">
+          Short description
+          <textarea
+            name="description"
+            required
+            placeholder="What does it do, who is it best for, and what is free vs. paid?"
+          ></textarea>
+        </label>
+        <label class="field">
+          Contact email
+          <input type="email" name="email" required placeholder="you@example.com" />
+        </label>
+        <div class="submit-actions">
+          <button class="button" type="submit">Send submission</button>
+          <p class="muted" data-submit-status aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="shell editorial-policy" aria-label="Editorial independence">
+    <p>
+      <strong>Editorial independence:</strong> Ratings, reviews, and recommendations are never paid for. Featured placements are always clearly labeled.
+    </p>
+  </section>
+
+  <script>
+    const form = document.querySelector<HTMLFormElement>("[data-submit-form]");
+    const tierSelect = document.querySelector<HTMLSelectElement>("[data-tier-select]");
+    const status = document.querySelector<HTMLElement>("[data-submit-status]");
+    const paidBanner = document.querySelector<HTMLElement>("[data-paid-banner]");
+
+    if (new URLSearchParams(window.location.search).get("paid") === "1") {
+      if (paidBanner) paidBanner.hidden = false;
+      if (tierSelect) tierSelect.selectedIndex = 1;
+    }
+
+    document.querySelectorAll<HTMLElement>("[data-pick-tier]").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        if (!tierSelect) return;
+        const choice = trigger.dataset.pickTier;
+        tierSelect.selectedIndex = choice === "featured" ? 1 : 0;
+      });
+    });
+
+    form?.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const email = form.dataset.submitEmail || "akilately@gmail.com";
+      const tier = String(data.get("tier") || "");
+      const name = String(data.get("name") || "").trim();
+      const url = String(data.get("url") || "").trim();
+      const languages = String(data.get("languages") || "").trim();
+      const categories = String(data.get("categories") || "").trim();
+      const description = String(data.get("description") || "").trim();
+      const contact = String(data.get("email") || "").trim();
+
+      const subject = `[Language Finds Submission] ${name} — ${tier}`;
+      const body = [
+        `Tier: ${tier}`,
+        `Resource name: ${name}`,
+        `Official URL: ${url}`,
+        `Study languages: ${languages}`,
+        `Practice focus: ${categories || "N/A"}`,
+        `Contact email: ${contact}`,
+        "",
+        "Description:",
+        description,
+      ].join("\n");
+
+      if (status) {
+        status.textContent = `Opening your email client to send "${name}" to ${email}.`;
+      }
+      window.location.href = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
 </Base>
